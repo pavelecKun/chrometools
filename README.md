@@ -49,6 +49,16 @@
       Acceso rápido a enlaces oficiales, correos públicos, escuelas, producciones y agenda cultural de la Universidad de las Artes (UArtes) de Ecuador.
     </td>
   </tr>
+  <tr>
+    <td align="center" width="90">
+      <img src="docket-notes/icons/icon128.png" width="56" alt="Docket Notes" />
+    </td>
+    <td>
+      <strong>Docket Notes</strong> (<code>docket-notes/</code>) — <code>v1.0.0</code><br />
+      Panel minimalista de notitas pastel en pantalla completa y barra lateral (<em>Side Panel</em>) con almacenamiento local en el navegador.
+      (<a href="docket-notes/README.md">Ver documentación</a>)
+    </td>
+  </tr>
 </table>
 
 > **Nota:** La carpeta `_desde-comet/save-chatgpt-to-obsidian/` contiene una extensión externa de referencia importada para consulta.
@@ -112,4 +122,4 @@ Ilustraciones personalizadas integradas en **Modo Enfocado** (`focus-reader/icon
 1. Clona o descarga este repositorio.
 2. Abre `chrome://extensions` (en Google Chrome) o `edge://extensions` (en Microsoft Edge).
 3. Activa el **Modo de desarrollador** (*Developer mode*).
-4. Haz clic en **Cargar descomprimida** (*Load unpacked*) y selecciona la carpeta de la extensión que deseas instalar (por ejemplo, `focus-reader`, `gemini-sidebar`, `subtitle-extractor` o `uartes-directorio`).
+4. Haz clic en **Cargar descomprimida** (*Load unpacked*) y selecciona la carpeta de la extensión que deseas instalar (por ejemplo, `focus-reader`, `gemini-sidebar`, `subtitle-extractor`, `uartes-directorio` o `docket-notes`).
