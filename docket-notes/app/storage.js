@@ -1,4 +1,5 @@
 export const STORAGE_KEY = 'docket_notes';
+export const SYNC_META_KEY = 'docket_notes_sync_meta';
 
 export const PALETTE = Object.freeze({
   amber: '#FFD571',
@@ -96,6 +97,43 @@ async function readFromArea(area) {
   const result = await area.get(STORAGE_KEY);
   const raw = result?.[STORAGE_KEY];
   return Array.isArray(raw) ? raw : null;
+}
+
+async function writeSyncMeta(area, meta) {
+  if (!area || typeof area.set !== 'function') {
+    return;
+  }
+  try {
+    await area.set({ [SYNC_META_KEY]: meta });
+  } catch {
+    // Ignore local metadata write errors.
+  }
+}
+
+/**
+ * Loads local sync metadata indicating whether a previous sync write fell back to local.
+ * @param {{ local?: { get: Function } }} [storageAreaProvider]
+ * @returns {Promise<{ pendingSync: boolean, reason: string | null }>}
+ */
+export async function loadSyncMeta(storageAreaProvider) {
+  const provider = resolveStorageProvider(storageAreaProvider);
+  const area = provider?.local;
+  if (!area || typeof area.get !== 'function') {
+    return { pendingSync: false, reason: null };
+  }
+  try {
+    const result = await area.get(SYNC_META_KEY);
+    const meta = result?.[SYNC_META_KEY];
+    if (meta && typeof meta === 'object' && !Array.isArray(meta)) {
+      return {
+        pendingSync: Boolean(meta.pendingSync),
+        reason: typeof meta.reason === 'string' ? meta.reason : null,
+      };
+    }
+  } catch {
+    // Fall back to default sync metadata when local read fails.
+  }
+  return { pendingSync: false, reason: null };
 }
 
 /**
@@ -247,6 +285,18 @@ export async function loadNotes(storageAreaProvider) {
     return [];
   }
 
+  const meta = await loadSyncMeta(provider);
+  if (meta.pendingSync) {
+    try {
+      const localNotes = await readFromArea(provider.local);
+      if (localNotes !== null) {
+        return sortNotes(sanitizeNotesForPersistence(localNotes));
+      }
+    } catch {
+      // Fall back below if local storage read fails.
+    }
+  }
+
   try {
     const syncNotes = await readFromArea(provider.sync);
     if (syncNotes && syncNotes.length > 0) {
@@ -256,9 +306,13 @@ export async function loadNotes(storageAreaProvider) {
     // Fall back to local storage when sync fails.
   }
 
-  const localNotes = await readFromArea(provider.local);
-  if (localNotes && localNotes.length > 0) {
-    return sortNotes(sanitizeNotesForPersistence(localNotes));
+  try {
+    const localNotes = await readFromArea(provider.local);
+    if (localNotes && localNotes.length > 0) {
+      return sortNotes(sanitizeNotesForPersistence(localNotes));
+    }
+  } catch {
+    // Return empty array when local storage fails.
   }
 
   return [];
@@ -279,20 +333,25 @@ export async function saveNotes(notes, storageAreaProvider) {
   }
 
   if (provider.local && typeof provider.local.set === 'function') {
-    await provider.local.set({ [STORAGE_KEY]: cleanNotes });
+    try {
+      await provider.local.set({ [STORAGE_KEY]: cleanNotes });
+    } catch {
+      // Continue to sync write even if local storage write fails.
+    }
   }
 
   if (!provider.sync || typeof provider.sync.set !== 'function') {
+    await writeSyncMeta(provider.local, { pendingSync: true, reason: 'unavailable' });
     return { synced: false, reason: 'unavailable' };
   }
 
   try {
     await provider.sync.set({ [STORAGE_KEY]: cleanNotes });
+    await writeSyncMeta(provider.local, { pendingSync: false, reason: null });
     return { synced: true };
   } catch (error) {
-    if (isQuotaError(error)) {
-      return { synced: false, reason: 'quota' };
-    }
-    return { synced: false, reason: 'error' };
+    const reason = isQuotaError(error) ? 'quota' : 'error';
+    await writeSyncMeta(provider.local, { pendingSync: true, reason });
+    return { synced: false, reason };
   }
 }

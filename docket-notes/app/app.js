@@ -1,7 +1,9 @@
 import {
   PALETTE,
   STORAGE_KEY,
+  SYNC_META_KEY,
   loadNotes,
+  loadSyncMeta,
   saveNotes,
   createNoteRecord,
   updateNoteRecord,
@@ -14,6 +16,7 @@ import { formatNoteDate, filterNotes } from './helpers.js';
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const ENTER_ANIMATION_FALLBACK_MS = 350;
 const LEAVE_ANIMATION_FALLBACK_MS = 240;
+const ERROR_BANNER_TIMEOUT_MS = 6000;
 
 const btnAdd = document.getElementById('btn-add');
 const quickColors = document.getElementById('quick-colors');
@@ -27,6 +30,9 @@ const emptyState = document.getElementById('empty-state');
 const emptyStateTitle = emptyState?.querySelector('.empty-state-title') ?? null;
 const emptyStateHint = emptyState?.querySelector('.empty-state-hint') ?? null;
 const syncBanner = document.getElementById('sync-banner');
+const errorBanner = document.getElementById('error-banner');
+const errorBannerText = document.getElementById('error-banner-text');
+const btnDismissError = document.getElementById('btn-dismiss-error');
 
 const noteModal = document.getElementById('note-modal');
 const modalCard = document.getElementById('modal-card');
@@ -46,6 +52,7 @@ let notes = [];
 let enteringNoteId = null;
 let activeSaves = 0;
 let syncQuotaFallback = false;
+let errorBannerTimerId = null;
 const pendingDeleteIds = new Set();
 
 const modalState = {
@@ -125,21 +132,45 @@ function updateExpandButtonVisibility() {
   btnExpand.hidden = isFullMode || window.innerWidth > 540;
 }
 
+function applySyncBannerState() {
+  if (!syncBanner) {
+    return;
+  }
+  syncBanner.hidden = !syncQuotaFallback;
+}
+
+function hideErrorBanner() {
+  if (errorBannerTimerId !== null) {
+    window.clearTimeout(errorBannerTimerId);
+    errorBannerTimerId = null;
+  }
+  if (errorBanner) {
+    errorBanner.hidden = true;
+  }
+  if (errorBannerText) {
+    errorBannerText.textContent = '';
+  }
+}
+
+function showErrorBanner(message) {
+  if (!errorBanner || !errorBannerText) {
+    return;
+  }
+  if (errorBannerTimerId !== null) {
+    window.clearTimeout(errorBannerTimerId);
+  }
+  errorBannerText.textContent = message;
+  errorBanner.hidden = false;
+  errorBannerTimerId = window.setTimeout(hideErrorBanner, ERROR_BANNER_TIMEOUT_MS);
+}
+
 function updateSyncBanner(saveResult) {
   if (saveResult?.synced === false && saveResult.reason === 'quota') {
     syncQuotaFallback = true;
   } else if (saveResult?.synced === true) {
     syncQuotaFallback = false;
   }
-
-  if (!syncBanner) {
-    return;
-  }
-  if (syncQuotaFallback) {
-    syncBanner.hidden = false;
-  } else if (saveResult?.synced === true) {
-    syncBanner.hidden = true;
-  }
+  applySyncBannerState();
 }
 
 async function persistNotes() {
@@ -280,7 +311,10 @@ function createNoteCardElement(note) {
 
 function renderNotes() {
   const query = searchInput?.value ?? '';
-  const visibleNotes = filterNotes(notes, query);
+  const activeNotes = pendingDeleteIds.size > 0
+    ? notes.filter((note) => !pendingDeleteIds.has(note.id))
+    : notes;
+  const visibleNotes = filterNotes(activeNotes, query);
 
   const fragment = document.createDocumentFragment();
   for (const note of visibleNotes) {
@@ -288,7 +322,7 @@ function renderNotes() {
   }
 
   notesGrid.replaceChildren(fragment);
-  updateEmptyState(notes.length, visibleNotes.length);
+  updateEmptyState(activeNotes.length, visibleNotes.length);
 }
 
 async function toggleCardPin(noteId) {
@@ -299,7 +333,12 @@ async function toggleCardPin(noteId) {
 
   notes = sortNotes(updateNoteRecord(notes, noteId, { pinned: !target.pinned }));
   renderNotes();
-  await persistNotes();
+  try {
+    await persistNotes();
+  } catch (error) {
+    console.error('Failed to persist pin state:', error);
+    showErrorBanner('Could not save note changes to storage.');
+  }
 }
 
 function applyModalColor(color) {
@@ -310,7 +349,6 @@ function applyModalColor(color) {
 
   for (const dot of modalColors.querySelectorAll('[data-color]')) {
     const selected = dot.dataset.color === resolved;
-    dot.classList.toggle('is-selected', selected);
     dot.classList.toggle('is-active', selected);
     dot.setAttribute('aria-pressed', String(selected));
   }
@@ -424,7 +462,12 @@ async function handleModalSave() {
 
   closeModal();
   renderNotes();
-  await persistNotes();
+  try {
+    await persistNotes();
+  } catch (error) {
+    console.error('Failed to save note:', error);
+    showErrorBanner('Could not save note to storage.');
+  }
 }
 
 function waitForCardLeave(card) {
@@ -468,8 +511,14 @@ async function confirmDeleteNote(noteId) {
   try {
     await waitForCardLeave(card);
     notes = deleteNoteRecord(notes, noteId);
-    await persistNotes();
+    pendingDeleteIds.delete(noteId);
     renderNotes();
+    try {
+      await persistNotes();
+    } catch (error) {
+      console.error('Failed to persist note deletion:', error);
+      showErrorBanner('Could not save note deletion to storage.');
+    }
   } finally {
     pendingDeleteIds.delete(noteId);
   }
@@ -495,6 +544,8 @@ async function handleImportFile(event) {
     return;
   }
 
+  hideErrorBanner();
+
   try {
     const text = await file.text();
     const parsed = JSON.parse(text);
@@ -510,6 +561,10 @@ async function handleImportFile(event) {
     await persistNotes();
   } catch (error) {
     console.error('Failed to import Docket Notes backup:', error);
+    const message = error instanceof SyntaxError
+      ? 'Invalid JSON file: please select a valid Docket Notes backup.'
+      : 'Invalid backup file: expected a JSON array of notes with non-empty content.';
+    showErrorBanner(message);
   } finally {
     input.value = '';
   }
@@ -633,9 +688,16 @@ function bindEvents() {
   });
 
   window.addEventListener('resize', updateExpandButtonVisibility);
+  btnDismissError?.addEventListener('click', hideErrorBanner);
 
   if (globalThis.chrome?.storage?.onChanged?.addListener) {
     globalThis.chrome.storage.onChanged.addListener((changes, areaName) => {
+      if (areaName === 'local' && Object.hasOwn(changes, SYNC_META_KEY) && activeSaves === 0) {
+        const meta = changes[SYNC_META_KEY]?.newValue;
+        syncQuotaFallback = Boolean(meta?.pendingSync && meta?.reason === 'quota');
+        applySyncBannerState();
+      }
+
       if (!Object.hasOwn(changes, STORAGE_KEY) || activeSaves > 0) {
         return;
       }
@@ -659,7 +721,10 @@ function bindEvents() {
 async function init() {
   updateExpandButtonVisibility();
   bindEvents();
-  notes = await loadNotes();
+  const [syncMeta, loadedNotes] = await Promise.all([loadSyncMeta(), loadNotes()]);
+  syncQuotaFallback = Boolean(syncMeta.pendingSync && syncMeta.reason === 'quota');
+  applySyncBannerState();
+  notes = loadedNotes;
   renderNotes();
 }
 

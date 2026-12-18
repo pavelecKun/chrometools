@@ -2,9 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   STORAGE_KEY,
+  SYNC_META_KEY,
   PALETTE,
   sortNotes,
   loadNotes,
+  loadSyncMeta,
   saveNotes,
   createNoteRecord,
   updateNoteRecord,
@@ -36,6 +38,7 @@ function createMockStorageArea(initialData = {}, options = {}) {
 
 test('constants expose expected STORAGE_KEY and PALETTE hex values', () => {
   assert.equal(STORAGE_KEY, 'docket_notes');
+  assert.equal(SYNC_META_KEY, 'docket_notes_sync_meta');
   assert.deepEqual(PALETTE, {
     amber: '#FFD571',
     coral: '#FF9E7D',
@@ -219,4 +222,68 @@ test('validateImportedNotes normalizes unknown colors to amber and throws on non
   assert.throws(() => validateImportedNotes(['not-an-object']));
   assert.throws(() => validateImportedNotes([{ content: '   ', color: 'amber' }]));
   assert.throws(() => validateImportedNotes([{ content: 123, color: 'amber' }]));
+});
+
+test('loadNotes prefers newer local notes (including empty array) over stale sync snapshot after quota fallback', async () => {
+  const olderSyncNote = createNoteRecord({ content: 'Older sync note', color: 'amber', pinned: false }, 1000);
+  const newerLocalNote = createNoteRecord({ content: 'Newer local note', color: 'cyan', pinned: true }, 2000);
+
+  const local = createMockStorageArea();
+  const sync = createMockStorageArea(
+    { [STORAGE_KEY]: [olderSyncNote] },
+    { setError: new Error('QUOTA_BYTES quota exceeded') }
+  );
+
+  const saveResult = await saveNotes([newerLocalNote], { local, sync });
+  assert.deepEqual(saveResult, { synced: false, reason: 'quota' });
+
+  const meta = await loadSyncMeta({ local, sync });
+  assert.deepEqual(meta, { pendingSync: true, reason: 'quota' });
+
+  const loaded = await loadNotes({ local, sync });
+  assert.deepEqual(loaded, [newerLocalNote]);
+
+  // Deleting all notes while still in quota fallback must return [] instead of stale sync snapshot.
+  const deleteAllResult = await saveNotes([], { local, sync });
+  assert.deepEqual(deleteAllResult, { synced: false, reason: 'quota' });
+  const loadedAfterDeleteAll = await loadNotes({ local, sync });
+  assert.deepEqual(loadedAfterDeleteAll, []);
+});
+
+test('subsequent successful saveNotes clears pendingSync metadata', async () => {
+  const local = createMockStorageArea();
+  let shouldFailSync = true;
+  const syncStore = {};
+  const sync = {
+    async get(key) {
+      return key in syncStore ? { [key]: structuredClone(syncStore[key]) } : {};
+    },
+    async set(items) {
+      if (shouldFailSync) {
+        throw new Error('QUOTA_BYTES quota exceeded');
+      }
+      Object.assign(syncStore, structuredClone(items));
+    },
+  };
+
+  const note = createNoteRecord({ content: 'Recovered note', color: 'lime', pinned: false }, 3000);
+  await saveNotes([note], { local, sync });
+  assert.deepEqual(await loadSyncMeta({ local, sync }), { pendingSync: true, reason: 'quota' });
+
+  shouldFailSync = false;
+  const retryResult = await saveNotes([note], { local, sync });
+  assert.deepEqual(retryResult, { synced: true });
+  assert.deepEqual(await loadSyncMeta({ local, sync }), { pendingSync: false, reason: null });
+  assert.deepEqual(syncStore[STORAGE_KEY], [note]);
+});
+
+test('loadNotes handles local.get throwing without rejecting unhandled', async () => {
+  const local = createMockStorageArea({}, { getError: new Error('local storage corrupted') });
+  const sync = createMockStorageArea({});
+
+  const loaded = await loadNotes({ local, sync });
+  assert.deepEqual(loaded, []);
+
+  const meta = await loadSyncMeta({ local, sync });
+  assert.deepEqual(meta, { pendingSync: false, reason: null });
 });

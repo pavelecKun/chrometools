@@ -81,6 +81,8 @@ textarea:focus-visible {
   padding: 24px 12px 22px;
   background: var(--color-bg);
   border-right: 1px solid var(--color-border);
+  overflow-y: auto;
+  overflow-x: hidden;
   z-index: 10;
 }
 
@@ -321,9 +323,51 @@ textarea:focus-visible {
   line-height: 1.4;
 }
 
+.error-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #FEF2F2;
+  border: 1px solid #FECACA;
+  color: #991B1B;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.error-banner-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.error-banner-close {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: #991B1B;
+  font-size: 18px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 150ms ease;
+}
+
+.error-banner-close:hover {
+  background: rgba(153, 27, 27, 0.1);
+}
+
 .page-title {
   margin: 0 0 22px;
-  font-size: 32px;
+  font-size: 40px;
   font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.15;
@@ -664,7 +708,9 @@ textarea:focus-visible {
 
 .modal-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
   gap: 8px;
   margin-left: auto;
 }
@@ -746,7 +792,7 @@ textarea:focus-visible {
   }
 
   .page-title {
-    font-size: 26px;
+    font-size: 32px;
     margin-bottom: 16px;
   }
 
