@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "Salva le conversazioni di ChatGPT in Obsidian con un clic. Esporta le conversazioni di ChatGPT con immagini",
+      "message": "Salva le conversazioni di ChatGPT in Obsidian con un clic. Esporta le conversazioni di ChatGPT con immagini"
+   },
+   "extensionName": {
+      "description": "ChatGPT download to Obsidian with images",
+      "message": "Download ChatGPT to Obsidian con immagini"
+   }
+}

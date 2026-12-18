@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "Опис розширення (українська)",
+      "message": "Експортуйте розмови ChatGPT в Markdown для Obsidian одним кліком (групові чати, пакетний експорт, завантаження зображень)."
+   },
+   "extensionName": {
+      "description": "Назва розширення (українська)",
+      "message": "Експорт ChatGPT в Obsidian (Markdown)"
+   }
+}

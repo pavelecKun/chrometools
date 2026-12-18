@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "ವಿಸ್ತರಣೆಯ ವಿವರಣೆ (ಕನ್ನಡ)",
+      "message": "ಒಂದು ಕ್ಲಿಕ್‌ನಲ್ಲಿ ChatGPT ಸಂಭಾಷಣೆಗಳನ್ನು Obsidian ಗೆ ಬಳಸಬಹುದಾದ Markdown ಆಗಿ ರಫ್ತು/ಉಳಿಸಿ (ಗುಂಪು ಚಾಟ್‌ಗಳು, ಬ್ಯಾಚ್ ರಫ್ತು, ಚಿತ್ರ ಡೌನ್‌ಲೋಡ್)."
+   },
+   "extensionName": {
+      "description": "ವಿಸ್ತರಣೆಯ ಹೆಸರು (ಕನ್ನಡ)",
+      "message": "ChatGPT → Obsidian (ಮಾರ್ಕ್‌ಡೌನ್)"
+   }
+}

@@ -1,0 +1,68 @@
+/* Player control bar button (.ytp-right-controls) */
+.ytp-button.gl-yt-player-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  opacity: 0.92;
+  transition: opacity 150ms ease-out, transform 150ms ease-out;
+}
+
+.ytp-button.gl-yt-player-btn:hover {
+  opacity: 1;
+}
+
+.ytp-button.gl-yt-player-btn svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+/* Watch page action toolbar button (#top-level-buttons-computed) */
+.gl-yt-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  margin-left: 8px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--yt-spec-badge-chip-background, rgba(0, 0, 0, 0.05));
+  color: var(--yt-spec-text-primary, #0f0f0f);
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 150ms ease-out, transform 150ms ease-out;
+}
+
+.gl-yt-watch-btn:hover {
+  background: var(--yt-spec-button-chip-background-hover, rgba(0, 0, 0, 0.1));
+}
+
+.gl-yt-watch-btn:active {
+  transform: scale(0.98);
+}
+
+.gl-yt-watch-btn svg {
+  width: 18px;
+  height: 18px;
+  color: #4f46e5;
+  flex-shrink: 0;
+}
+
+html[dark] .gl-yt-watch-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #f1f1f1;
+}
+
+html[dark] .gl-yt-watch-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+html[dark] .gl-yt-watch-btn svg {
+  color: #818cf8;
+}

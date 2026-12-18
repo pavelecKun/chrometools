@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "Speichern Sie ChatGPT-Gespräche mit einem Klick in Obsidian. Exportieren Sie ChatGPT-Gespräche",
+      "message": "Speichern Sie ChatGPT-Gespräche mit einem Klick in Obsidian. Exportieren Sie ChatGPT-Gespräche"
+   },
+   "extensionName": {
+      "description": "ChatGPT Exporter to Obsidian",
+      "message": "ChatGPT Exporter to Obsidian"
+   }
+}

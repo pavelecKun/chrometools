@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "Descrição da extensão (pt-PT)",
+      "message": "Exporte conversas do ChatGPT para Markdown compatível com o Obsidian com um clique (chats de grupo, exportação em lote, descarregar imagens)."
+   },
+   "extensionName": {
+      "description": "Nome da extensão (pt-PT)",
+      "message": "Exportar ChatGPT para Obsidian (Markdown)"
+   }
+}

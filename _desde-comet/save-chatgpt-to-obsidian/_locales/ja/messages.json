@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "拡張機能の説明（日本語）",
+      "message": "ChatGPTの会話をObsidian向けMarkdownとしてワンクリックで保存（グループチャット／一括エクスポート／画像保存）。"
+   },
+   "extensionName": {
+      "description": "拡張機能名（日本語）",
+      "message": "ChatGPT → Obsidian（Markdown）"
+   }
+}

@@ -1,0 +1,10 @@
+{
+   "extensionDescription": {
+      "description": "擴充功能描述（繁體中文）",
+      "message": "一鍵將 ChatGPT 對話儲存為 Obsidian 可用的 Markdown（支援群組聊天／批次／圖片）"
+   },
+   "extensionName": {
+      "description": "擴充功能名稱（繁體中文）",
+      "message": "ChatGPT 匯出到 Obsidian（Markdown）"
+   }
+}

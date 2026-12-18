@@ -1,0 +1,1 @@
+.popup-container{justify-content:center;align-items:center;min-height:100vh;padding-bottom:10px;display:flex}@keyframes fadeInOut{0%{opacity:0;transform:translateY(10px)}10%{opacity:1;transform:translateY(0)}90%{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-10px)}}.animate-fade-in-out{animation:2s ease-in-out forwards fadeInOut}

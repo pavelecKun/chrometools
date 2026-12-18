@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Modo Enfocado</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500&display=swap" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      --fr-bg: #f8f9fa;
+      --fr-surface: #ffffff;
+      --fr-surface-2: #f1f3f5;
+      --fr-border: rgba(24, 24, 27, 0.08);
+      --fr-border-strong: rgba(24, 24, 27, 0.12);
+      --fr-text: #212529;
+      --fr-text-secondary: #495057;
+      --fr-muted: #6c757d;
+      --fr-accent: #047857;
+      --fr-danger: #b91c1c;
+
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      font-family: "Google Sans", "Product Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--fr-bg);
+      color: var(--fr-text);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand-icon {
+      width: 20px;
+      height: 20px;
+      display: block;
+      flex-shrink: 0;
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--fr-text);
+    }
+    .kbd {
+      font-family: ui-monospace, monospace;
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--fr-border-strong);
+      background: var(--fr-surface);
+      color: var(--fr-muted);
+    }
+    .primary-btn {
+      width: 100%;
+      height: 36px;
+      padding: 0 12px;
+      border: 1px solid var(--fr-text);
+      border-radius: 8px;
+      background: var(--fr-text);
+      color: var(--fr-bg);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: opacity 120ms ease;
+    }
+    .primary-btn:hover { opacity: 0.9; }
+    .section {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--fr-border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+    label {
+      color: var(--fr-text-secondary);
+      font-weight: 400;
+    }
+    select {
+      height: 32px;
+      padding: 0 8px;
+      border-radius: 8px;
+      border: 1px solid var(--fr-border-strong);
+      background: var(--fr-surface);
+      font-family: inherit;
+      font-size: 12px;
+      color: var(--fr-text);
+      cursor: pointer;
+      transition: background-color 120ms ease;
+    }
+    select:hover {
+      background: var(--fr-surface-2);
+    }
+    .footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--fr-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--fr-muted);
+    }
+    .link-btn {
+      background: none;
+      border: none;
+      border-radius: 6px;
+      color: var(--fr-accent);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 4px 6px;
+      transition: background-color 120ms ease;
+    }
+    .link-btn:hover {
+      background: var(--fr-surface-2);
+      text-decoration: underline;
+    }
+    button:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--fr-accent);
+      outline-offset: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <img src="../icons/simbolo.svg" class="brand-icon" width="20" height="20" alt="" aria-hidden="true" />
+      <div class="title">Modo Enfocado</div>
+    </div>
+    <span class="kbd">Alt+R</span>
+  </div>
+
+  <button id="toggle-btn" class="primary-btn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+    <span>Activar lectura enfocada</span>
+  </button>
+
+  <div class="section">
+    <div class="row">
+      <label for="theme">Tema</label>
+      <select id="theme">
+        <option value="light">Claro</option>
+        <option value="sepia">Sepia</option>
+        <option value="dark">Oscuro</option>
+        <option value="night">Noche</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="lineFocus">Enfoque de línea</label>
+      <select id="lineFocus">
+        <option value="0">Desactivado</option>
+        <option value="1">1 línea</option>
+        <option value="3">3 líneas</option>
+        <option value="5">5 líneas</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="ttsEngine">Motor de lectura</label>
+      <select id="ttsEngine">
+        <option value="webspeech">Local (Microsoft / Google)</option>
+        <option value="azure">Microsoft Azure Neural</option>
+        <option value="google">Google Cloud Neural2 / Chirp</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Limpia barras laterales y anuncios</span>
+    <button id="options-btn" class="link-btn">Opciones</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

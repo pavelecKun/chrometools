@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Extractor de Subtítulos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      --se-bg: #ffffff;
+      --se-surface: #f7f7f8;
+      --se-surface-hover: #efefef;
+      --se-border: rgba(17, 17, 19, 0.08);
+      --se-border-strong: rgba(17, 17, 19, 0.14);
+      --se-text: #111113;
+      --se-text-secondary: #52525b;
+      --se-text-muted: #71717a;
+      --se-accent: #c2410c;
+      --se-accent-bg: rgba(234, 88, 12, 0.08);
+
+      width: 100%;
+      min-width: 340px;
+      height: 100vh;
+      margin: 0;
+      padding: 16px;
+      font-family: "Google Sans", "Product Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--se-bg);
+      color: var(--se-text);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow: hidden;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--se-border);
+    }
+    .brand {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--se-text);
+    }
+    .badge {
+      font-size: 12px;
+      color: var(--se-text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .video-title {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--se-text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    label {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--se-text-secondary);
+    }
+    select, input[type="text"] {
+      width: 100%;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--se-border-strong);
+      background: var(--se-bg);
+      font-family: inherit;
+      font-size: 13px;
+      color: var(--se-text);
+    }
+    select:focus, input[type="text"]:focus {
+      outline: none;
+      border-color: var(--se-accent);
+    }
+    .search-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      color: var(--se-text-muted);
+      pointer-events: none;
+      display: flex;
+    }
+    .search-wrap input { padding-left: 36px; }
+    .export-bar {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .export-bar select { flex: 1; }
+    .btn {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--se-border-strong);
+      background: var(--se-bg);
+      color: var(--se-text);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background-color 120ms ease;
+    }
+    .btn:hover { background: var(--se-surface); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--se-text);
+      border-color: var(--se-text);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #27272a; border-color: #27272a; }
+    .transcript-box {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      background: var(--se-surface);
+      border: 1px solid var(--se-border);
+      border-radius: 12px;
+      padding: 8px;
+    }
+    .cue-item {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 13px;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: background-color 120ms ease;
+    }
+    .cue-item:hover { background: var(--se-surface-hover); }
+    .cue-time {
+      flex-shrink: 0;
+      width: 44px;
+      font-size: 12px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--se-accent);
+      background: var(--se-accent-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .cue-text { color: var(--se-text); }
+    .empty-state {
+      padding: 32px 16px;
+      text-align: center;
+      color: var(--se-text-muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--se-text-muted);
+    }
+    .status-ok { color: var(--se-accent); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">Subtítulos</div>
+    <span class="badge" id="cue-count">0 líneas</span>
+  </div>
+
+  <div class="video-title" id="video-title">Detectando video</div>
+
+  <div class="controls">
+    <div class="control-group">
+      <label for="track-select">Pista</label>
+      <select id="track-select" disabled>
+        <option>Cargando</option>
+      </select>
+    </div>
+    <div class="control-group">
+      <label for="translate-select">Traducir a</label>
+      <select id="translate-select" disabled>
+        <option value="">Original</option>
+        <option value="es">Español</option>
+        <option value="en">English</option>
+        <option value="pt">Português</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <span class="search-icon">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+    </span>
+    <input type="text" id="search-input" placeholder="Buscar" disabled />
+  </div>
+
+  <div class="transcript-box" id="transcript-box">
+    <div class="empty-state">Buscando subtítulos disponibles</div>
+  </div>
+
+  <div class="export-bar">
+    <select id="format-select" disabled>
+      <option value="srt">.SRT (SubRip)</option>
+      <option value="vtt">.VTT (WebVTT)</option>
+      <option value="txt_timestamps">.TXT (con tiempos)</option>
+      <option value="txt_plain">.TXT (texto limpio)</option>
+      <option value="md">.MD (Markdown)</option>
+      <option value="csv">.CSV (Excel)</option>
+      <option value="json">.JSON</option>
+    </select>
+    <button id="copy-btn" class="btn" disabled>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <span>Copiar</span>
+    </button>
+    <button id="download-btn" class="btn btn-primary" disabled>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+      <span>Descargar</span>
+    </button>
+  </div>
+
+  <div class="footer">
+    <span>Clic en una línea para ir al minuto</span>
+    <span id="status-msg"></span>
+  </div>
+
+  <script src="../lib/parser.js"></script>
+  <script src="../lib/exporters.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

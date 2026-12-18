@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Lateral</title>
+  <link rel="stylesheet" href="../assets/fa/css/fontawesome.min.css">
+  <link rel="stylesheet" href="../assets/fa/css/solid.min.css">
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="../icons/icon48.png" alt="" width="20" height="20">
+      <span>Gemini Lateral</span>
+    </div>
+    <div class="topbar-actions">
+      <button id="btn-new" class="icon-btn" title="Nueva conversación" aria-label="Nueva conversación">
+        <i class="fa-solid fa-plus" aria-hidden="true"></i>
+      </button>
+      <button id="btn-settings" class="icon-btn" title="Configuración" aria-label="Configuración">
+        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <section class="context-card" id="context-card">
+    <div class="context-row">
+      <img id="ctx-favicon" class="favicon" alt="" width="16" height="16">
+      <div class="ctx-text">
+        <div id="ctx-title" class="ctx-title">Cargando pestaña...</div>
+        <div id="ctx-meta" class="ctx-meta"></div>
+      </div>
+      <button id="btn-refresh" class="icon-btn small" title="Volver a leer la página" aria-label="Volver a leer la página">
+        <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="context-toggles">
+      <label class="toggle">
+        <input type="checkbox" id="opt-use-page" checked>
+        <span>Usar contexto de la página</span>
+      </label>
+      <label class="toggle" id="yt-toggle-wrap" hidden>
+        <input type="checkbox" id="opt-use-video" checked>
+        <span>Analizar video de YouTube</span>
+      </label>
+    </div>
+  </section>
+
+  <div id="banner" class="banner" hidden role="status"></div>
+
+  <main id="messages" class="messages" aria-live="polite">
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon" aria-hidden="true">
+        <i class="fa-solid fa-wand-magic-sparkles"></i>
+      </div>
+      <h2>Asistente contextual de página</h2>
+      <p>Lee el artículo activo o analiza videos de YouTube directamente desde la barra lateral.</p>
+    </div>
+  </main>
+
+  <div class="quick-actions" id="quick-actions" role="toolbar" aria-label="Acciones rápidas">
+    <button type="button" data-prompt="Resume esta página de forma clara y concisa, con un párrafo introductorio y luego viñetas con lo más importante.">
+      <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+      <span>Resumir</span>
+    </button>
+    <button type="button" data-prompt="Extrae los puntos clave e ideas principales en una lista numerada.">
+      <i class="fa-solid fa-list-check" aria-hidden="true"></i>
+      <span>Puntos clave</span>
+    </button>
+    <button type="button" data-prompt="Explica el contenido como si yo fuera principiante, con ejemplos sencillos.">
+      <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+      <span>Explicar</span>
+    </button>
+    <button type="button" data-prompt="Traduce al español el contenido principal, conservando la estructura.">
+      <i class="fa-solid fa-language" aria-hidden="true"></i>
+      <span>Traducir</span>
+    </button>
+    <button type="button" data-prompt="Genera 5 preguntas de repaso (con sus respuestas) sobre este contenido.">
+      <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+      <span>Preguntas</span>
+    </button>
+  </div>
+
+  <form id="composer" class="composer">
+    <textarea id="input" rows="1" placeholder="Pregunta sobre esta página..." title="Enter para enviar, Shift+Enter para nueva línea"></textarea>
+    <button type="submit" id="btn-send" class="send-btn" title="Enviar" aria-label="Enviar">
+      <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+    </button>
+    <button type="button" id="btn-stop" class="send-btn stop" title="Detener" aria-label="Detener" hidden>
+      <i class="fa-solid fa-stop" aria-hidden="true"></i>
+    </button>
+  </form>
+
+  <script src="markdown.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

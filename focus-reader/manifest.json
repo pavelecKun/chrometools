@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Modo Enfocado",
+  "version": "1.0.0",
+  "description": "Modo Enfocado sin distracciones para leer páginas web limpias, con enfoque de líneas estilo Lector Inmersivo y motores de lectura de Microsoft.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "contextMenus",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://*.tts.speech.microsoft.com/*",
+    "https://texttospeech.googleapis.com/*",
+    "https://translate.googleapis.com/*",
+    "https://api.mymemory.translated.net/*",
+    "https://*.churchofjesuschrist.org/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Modo Enfocado (Alt+R)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "options/options.html",
+  "commands": {
+    "toggle-focus-mode": {
+      "suggested_key": {
+        "default": "Alt+R",
+        "mac": "Alt+R"
+      },
+      "description": "Activar o desactivar Modo Enfocado en la pestaña actual"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content/reader.css", "fonts/*", "icons/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
