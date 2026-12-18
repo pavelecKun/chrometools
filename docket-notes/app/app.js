@@ -44,6 +44,8 @@ const defaultDeleteIconNodes = btnModalDelete
 
 let notes = [];
 let enteringNoteId = null;
+let activeSaves = 0;
+let syncQuotaFallback = false;
 const pendingDeleteIds = new Set();
 
 const modalState = {
@@ -124,10 +126,16 @@ function updateExpandButtonVisibility() {
 }
 
 function updateSyncBanner(saveResult) {
+  if (saveResult?.synced === false && saveResult.reason === 'quota') {
+    syncQuotaFallback = true;
+  } else if (saveResult?.synced === true) {
+    syncQuotaFallback = false;
+  }
+
   if (!syncBanner) {
     return;
   }
-  if (saveResult?.synced === false && saveResult.reason === 'quota') {
+  if (syncQuotaFallback) {
     syncBanner.hidden = false;
   } else if (saveResult?.synced === true) {
     syncBanner.hidden = true;
@@ -135,9 +143,14 @@ function updateSyncBanner(saveResult) {
 }
 
 async function persistNotes() {
-  const result = await saveNotes(notes);
-  updateSyncBanner(result);
-  return result;
+  activeSaves += 1;
+  try {
+    const result = await saveNotes(notes);
+    updateSyncBanner(result);
+    return result;
+  } finally {
+    activeSaves -= 1;
+  }
 }
 
 function updateEmptyState(totalCount, filteredCount) {
@@ -502,6 +515,21 @@ async function handleImportFile(event) {
   }
 }
 
+async function resolveChangedNotes(change, areaName) {
+  if (Array.isArray(change?.newValue)) {
+    try {
+      return validateImportedNotes(change.newValue);
+    } catch {
+      // Fall back to loading from the storage provider when newValue is malformed.
+    }
+  }
+
+  const provider = syncQuotaFallback || areaName === 'local'
+    ? { local: globalThis.chrome?.storage?.local }
+    : undefined;
+  return loadNotes(provider);
+}
+
 function bindEvents() {
   btnAdd.addEventListener('click', (event) => {
     event.stopPropagation();
@@ -607,12 +635,17 @@ function bindEvents() {
   window.addEventListener('resize', updateExpandButtonVisibility);
 
   if (globalThis.chrome?.storage?.onChanged?.addListener) {
-    globalThis.chrome.storage.onChanged.addListener((changes) => {
-      if (!Object.hasOwn(changes, STORAGE_KEY)) {
+    globalThis.chrome.storage.onChanged.addListener((changes, areaName) => {
+      if (!Object.hasOwn(changes, STORAGE_KEY) || activeSaves > 0) {
         return;
       }
+      if (syncQuotaFallback && areaName === 'sync') {
+        return;
+      }
+
+      const change = changes[STORAGE_KEY];
       void (async () => {
-        const reloaded = await loadNotes();
+        const reloaded = await resolveChangedNotes(change, areaName);
         if (JSON.stringify(reloaded) === JSON.stringify(notes)) {
           return;
         }
