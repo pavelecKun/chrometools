@@ -1,6 +1,6 @@
 {
-  "version": 1797759435,
-  "updatedAt": "2026-12-20T09:37:15.840793+00:00",
+  "version": 1797785283,
+  "updatedAt": "2026-12-20T16:48:03.255405+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -195,6 +195,148 @@
       "tipo": "fondo_concursable",
       "institucion": "IFCI Ecuador",
       "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-3e5fcf30ab",
+      "titulo": "Se realizó la charla junto a la Asociación de Supervisión Musical de Habla Hispana (ASM)",
+      "disciplinas": [
+        "musica",
+        "cine"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "El martes 15 de diciembre, Ibermúsicas y la Asociación de Supervisión Musical de Habla Hispana (ASM) llevaron adelante un encuentro virtual abierto sobre sincronización musical, en el marco del ciclo “Claves para sincronizar: cómo aumentar las posibilidades de",
+      "url_oficial": "https://www.ibermusicas.org/index.php/se-realizo-la-charla-junto-a-la-asociacion-de-supervision-musical-de-habla-hispana-asm/?utm_source=rss&utm_medium=rss&utm_campaign=se-realizo-la-charla-junto-a-la-asociacion-de-supervision-musical-de-habla-hispana-asm",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-9db718876d",
+      "titulo": "15 años, miles de músicas y un mapa que sigue creciendo",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "Cerramos un año muy especial para Ibermúsicas. En 2026 celebramos 15 años de cooperación musical iberoamericana y lo hicimos ampliando nuestra comunidad, nuestras alianzas y las oportunidades para las músicas de la región. Guatemala se convirtió en nuestro 17.",
+      "url_oficial": "https://www.ibermusicas.org/index.php/15-anos-miles-de-musicas-y-un-mapa-que-sigue-creciendo/?utm_source=rss&utm_medium=rss&utm_campaign=15-anos-miles-de-musicas-y-un-mapa-que-sigue-creciendo",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-9417d38ced",
+      "titulo": "Desde Colombia llega el lanzamiento de “Ila, Entretejidos de los Andes”, el nuevo álbum musical infantil de Ila, la niña tejedora, vol 2",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "Desde sus inicios como una obra de teatro musical con títeres, “Ila, la niña tejedora” dio voz y música al invaluable legado de las mujeres artesanas de Nariño. La obra ha recorrido escenarios importantes y ha sido reconocida internacionalmente, demostrando el",
+      "url_oficial": "https://www.ibermusicas.org/index.php/desde-colombia-llega-el-lanzamiento-de-ila-entretejidos-de-los-andes-el-nuevo-album-musical-infantil-de-ila-la-nina-tejedora-vol-2/?utm_source=rss&utm_medium=rss&utm_campaign=desde-colombia-llega-el-lanzamiento-de-ila-entretejidos-de-los-andes-el-nuevo-album-musical-infantil-de-ila-la-nina-tejedora-vol-2",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-363bfe0a56",
+      "titulo": "Desde Venezuela se presenta Sonoridades profundas: La flauta como voz del patrimonio musical de Yaracuy",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "“Sonoridades profundas: La flauta como voz del patrimonio musical de Yaracuy” es la proyección de una labor de indagación creadora. Un proyecto virtual de difusión y proyección de la música yaracuyana a través de la flauta traversa interpretada como instrument",
+      "url_oficial": "https://www.ibermusicas.org/index.php/desde-venezuela-se-presenta-sonoridades-profundas-la-flauta-como-voz-del-patrimonio-musical-de-yaracuy/?utm_source=rss&utm_medium=rss&utm_campaign=desde-venezuela-se-presenta-sonoridades-profundas-la-flauta-como-voz-del-patrimonio-musical-de-yaracuy",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-f10825e525",
+      "titulo": "Gonçalo Narciso de Portugal y Belén Pasqualini de Argentina presentan “Fango”",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "“Fango” es un diálogo sonoro entre Argentina y Portugal que une dos universos musicales de dos grandes capitales: Lisboa y Buenos Aires. Tras la fructífera colaboración que dio vida al álbum “Mina de Aljustrel”, la cantante, compositora y letrista argentina Be",
+      "url_oficial": "https://www.ibermusicas.org/index.php/goncalo-narciso-de-portugal-y-belen-pasqualini-de-argentina-presentan-fango/?utm_source=rss&utm_medium=rss&utm_campaign=goncalo-narciso-de-portugal-y-belen-pasqualini-de-argentina-presentan-fango",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-bbe8437961",
+      "titulo": "La agrupación brasileña PianOrquestra realizará una gira por China",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "En el contexto del Año Cultural Brasil-China 2026 y con producción local de Starlink Art Digital International Media Limited, el grupo brasileño PianOrquestra realizará cuatro presentaciones en China. PianOrquestra se destaca por la originalidad y calidad de u",
+      "url_oficial": "https://www.ibermusicas.org/index.php/la-agrupacion-brasilena-pianorquestra-realizara-una-gira-por-china/?utm_source=rss&utm_medium=rss&utm_campaign=la-agrupacion-brasilena-pianorquestra-realizara-una-gira-por-china",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-baaa3e4d2e",
+      "titulo": "Le damos la bienvenida a Guatemala como nuevo miembro pleno del Programa Ibermúsicas",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "La incorporación de la República de Guatemala como nuevo miembro pleno de Ibermúsicas representa un paso fundamental para seguir fortaleciendo la integración regional, el diálogo intercultural y el desarrollo de los ecosistemas musicales de Iberoamérica. Con l",
+      "url_oficial": "https://www.ibermusicas.org/index.php/le-damos-la-bienvenida-a-guatemala-como-nuevo-miembro-pleno-del-programa-ibermusicas-2/?utm_source=rss&utm_medium=rss&utm_campaign=le-damos-la-bienvenida-a-guatemala-como-nuevo-miembro-pleno-del-programa-ibermusicas-2",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-136a425654",
+      "titulo": "Le damos la bienvenida a Guatemala como nuevo miembro pleno del Programa Ibermúsicas",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "La incorporación de la República de Guatemala como nuevo miembro pleno de Ibermúsicas representa un paso fundamental para seguir fortaleciendo la integración regional, el diálogo intercultural y el desarrollo de los ecosistemas musicales de Iberoamérica. Con l",
+      "url_oficial": "https://www.ibermusicas.org/index.php/le-damos-la-bienvenida-a-guatemala-como-nuevo-miembro-pleno-del-programa-ibermusicas/?utm_source=rss&utm_medium=rss&utm_campaign=le-damos-la-bienvenida-a-guatemala-como-nuevo-miembro-pleno-del-programa-ibermusicas",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-716bf7dc12",
+      "titulo": "Ibermúsicas Global: una plataforma para conectar proyectos, mercados y oportunidades",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "Ibermúsicas Global es una herramienta abierta al sector musical durante todo el año, creada para ampliar redes profesionales, favorecer la circulación internacional y generar nuevas oportunidades de desarrollo para artistas, proyectos, empresas e instituciones",
+      "url_oficial": "https://www.ibermusicas.org/index.php/ibermusicas-global-una-plataforma-para-conectar-proyectos-mercados-y-oportunidades/?utm_source=rss&utm_medium=rss&utm_campaign=ibermusicas-global-una-plataforma-para-conectar-proyectos-mercados-y-oportunidades",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
+      "destacado": false
+    },
+    {
+      "id": "ibermusicas-convocatorias-fdeb0f6ea2",
+      "titulo": "Restan pocos días para completar el cuestionario de Tejiendo Equidad en cartografiadegenero.org",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Iberoamérica",
+      "resumen": "El estudio Tejiendo Equidad: Cartografía de Género en la Gestión Cultural Iberoamericana, iniciativa llevada a cabo por los tres Programas Iberoamericanos, impulsada por la Secretaría General Iberoamericana y la Agencia Española de Cooperación Internacional y ",
+      "url_oficial": "https://www.ibermusicas.org/index.php/queda-un-mes-para-completar-el-cuestionario-de-tejiendo-equidad-en-cartografiadegenero-org-2/?utm_source=rss&utm_medium=rss&utm_campaign=queda-un-mes-para-completar-el-cuestionario-de-tejiendo-equidad-en-cartografiadegenero-org-2",
+      "tipo": "fondo_concursable",
+      "institucion": "Ibermúsicas",
+      "alcance": "Internacional",
       "destacado": false
     }
   ],
@@ -471,126 +613,6 @@
       "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/04/la-conferencia-performatica-dislocar-la-practica-traslado-la-investigacion-hacia-el-cuerpo-el-gesto-y-los-sentidos/",
       "fuente": "Universidad de las Artes (UArtes)",
       "fecha": "2026-12-04"
-    },
-    {
-      "id": "cce-noticias-b290e19789",
-      "titulo": "Especialista en Proyectos",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "Cronograma de proceso ✅ Apertura y cierre de convocatoria: desde el 29 de abril hasta el 15 de mayo de 2026. ✅ Comunicación de resultados: 22 de mayo. ✅ Ingreso de documentación de personal seleccionado: 26 de mayo. ✅ Inicio de labores: 01 de junio de 2026. 👉 ",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/especialista-en-proyectos/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2026-04-13"
-    },
-    {
-      "id": "cce-noticias-16c110ca97",
-      "titulo": "CONCURSO TÉCNICO DE SONIDO Y AUDIO",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "CONCURSO TÉCNICO DE SONIDO Y AUDIO",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concurso-tecnico-de-sonido-y-audio/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-10-22"
-    },
-    {
-      "id": "cce-noticias-64985f37fb",
-      "titulo": "concurso de merecimientos Carchi",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "concurso de merecimientos Carchi",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concurso-de-merecimientos-carchi/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-10-01"
-    },
-    {
-      "id": "cce-noticias-f5798f8e88",
-      "titulo": "LA CASA DE LA CULTURA ECUATORIANA FORTALECE VÍNCULOS CON UNIVERSIDADES PARA IMPULSAR LA FORMACIÓN CULTURAL",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "LA CASA DE LA CULTURA ECUATORIANA FORTALECE VÍNCULOS CON UNIVERSIDADES PARA IMPULSAR LA FORMACIÓN CULTURAL En el marco de un proceso de fortalecimiento de vínculos interinstitucionales, la Sede Nacional de la Casa de la Cultura Ecuatoriana (CCE) mantuvo reunio",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/la-casa-de-la-cultura-ecuatoriana-fortalece-vinculos-con-universidades-para-impulsar-la-formacion-cultural/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-09-30"
-    },
-    {
-      "id": "cce-noticias-fc3af4e80e",
-      "titulo": "concursodemerecimientos8",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "concursodemerecimientos8",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemerecimientos8/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-08-22"
-    },
-    {
-      "id": "cce-noticias-aff72e2d20",
-      "titulo": "concursodemeritos6",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "concursodemeritos6",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemeritos6/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-08-21"
-    },
-    {
-      "id": "cce-noticias-eced18e8a6",
-      "titulo": "cursodemeritos5",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "cursodemeritos5",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/cursodemeritos5/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-07-18"
-    },
-    {
-      "id": "cce-noticias-399d8bb74f",
-      "titulo": "concursodemertitos5",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "concursodemertitos5",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemertitos5/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-07-17"
-    },
-    {
-      "id": "cce-noticias-008f8ca8c6",
-      "titulo": "publicaciones",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "publicaciones",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/publicaciones/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-05-30"
-    },
-    {
-      "id": "cce-noticias-97700059a9",
-      "titulo": "concursodemeritos4",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "BASES DEL PROCESO DE SELECCIÓN CERRADO Puesto Técnico de Mantenimiento Unidad Administrativa Dirección Administrativa Salario $ 826,00 Régimen Laboral Código de Trabajo Los candidatos deberán cumplir con el siguiente perfil: Instrucción Formal Tecnológico Supe",
-      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemeritos4/",
-      "fuente": "Casa de la Cultura Ecuatoriana",
-      "fecha": "2025-05-16"
     }
   ],
   "servicios": [
