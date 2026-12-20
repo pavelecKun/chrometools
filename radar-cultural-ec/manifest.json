@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Radar Cultural Ecuador — Musicantes",
+  "version": "1.0.0",
+  "description": "Noticias culturales, agenda de eventos, servicios, becas, doctorados y fondos concursables del Ecuador en barra lateral y pantalla completa.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://pavelecKun.github.io/*",
+    "https://raw.githubusercontent.com/*",
+    "https://musicantes.ec/*",
+    "https://*.musicantes.ec/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Abrir Radar Cultural Ecuador",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "app/index.html"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+C",
+        "mac": "Alt+C"
+      },
+      "description": "Abrir Radar Cultural Ecuador en la barra lateral"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

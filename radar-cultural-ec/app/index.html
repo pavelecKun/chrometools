@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Cultural Ecuador — Musicantes</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-title">Radar Cultural Ecuador</span>
+          <span class="brand-sub" id="syncStatus">Musicantes · Catálogo cultural</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="favoritesFilterBtn" title="Ver solo guardados">
+          <span aria-hidden="true">★</span>
+          <span class="btn-label">Guardados</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="Cambiar tema (Claro / Sepia / Oscuro)">
+          <span id="themeIcon" aria-hidden="true">◐</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="refreshBtn" title="Actualizar desde servidor Musicantes">
+          <span aria-hidden="true">↻</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="settingsBtn" title="Configurar servidor Musicantes">
+          <span aria-hidden="true">⚙</span>
+        </button>
+
+        <button type="button" class="primary-pill" id="fullscreenBtn" title="Abrir en pantalla completa">
+          <span>⤢</span>
+          <span>Pantalla completa</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </span>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Buscar becas, música, teatro, danza, Quito, IFCI..."
+          autocomplete="off"
+        />
+      </div>
+
+      <select id="citySelect" class="city-select" aria-label="Filtrar por ciudad">
+        <option value="all">Todo el Ecuador</option>
+        <option value="Quito">Quito</option>
+        <option value="Guayaquil">Guayaquil</option>
+        <option value="Cuenca">Cuenca</option>
+        <option value="Loja">Loja</option>
+        <option value="Nacional">Alcance Nacional</option>
+        <option value="Internacional">Internacional</option>
+      </select>
+    </section>
+
+    <nav class="discipline-strip" id="disciplineStrip" aria-label="Disciplinas artísticas"></nav>
+
+    <!-- Navegación exclusiva para modo estrecho (Side Panel) -->
+    <nav class="mobile-tabs" id="mobileTabs" aria-label="Secciones">
+      <button type="button" class="tab-btn active" data-section="oportunidades">Becas y Fondos</button>
+      <button type="button" class="tab-btn" data-section="noticias">Noticias</button>
+      <button type="button" class="tab-btn" data-section="agenda">Agenda</button>
+      <button type="button" class="tab-btn" data-section="servicios">Servicios</button>
+    </nav>
+
+    <main class="workspace">
+      <!-- Columna Principal (Noticias, Agenda, Servicios) -->
+      <section class="main-column" id="mainColumn">
+        <div class="desktop-tabs" id="desktopTabs" role="tablist">
+          <button type="button" class="tab-btn active" data-feed-tab="noticias">Noticias Culturales</button>
+          <button type="button" class="tab-btn" data-feed-tab="agenda">Agenda y Eventos</button>
+          <button type="button" class="tab-btn" data-feed-tab="servicios">Servicios y Directorio</button>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title" id="mainSectionTitle">Noticias Culturales</h2>
+          <span class="count-badge" id="mainCount">0</span>
+        </div>
+
+        <div class="cards-list" id="mainList"></div>
+      </section>
+
+      <!-- Barra Derecha (Becas, Doctorados y Fondos Concursables) -->
+      <aside class="right-rail" id="rightRail">
+        <div class="rail-header">
+          <div>
+            <h2 class="section-title">Becas, Doctorados y Fondos</h2>
+            <p class="rail-sub">Convocatorias abiertas en arte, música, teatro y danza</p>
+          </div>
+          <span class="count-badge" id="oppsCount">0</span>
+        </div>
+
+        <div class="type-pills" id="oppTypePills"></div>
+
+        <div class="cards-list" id="oppsList"></div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Modal de lectura limpia / detalle -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="modal-card">
+      <div class="modal-top">
+        <span class="badge" id="modalBadge">Categoría</span>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Cerrar">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-meta" id="modalMeta"></p>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" id="modalFavBtn">★ Guardar</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalOfficialLink">
+          Ir a la fuente oficial ↗
+        </a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Modal de configuración del servidor Musicantes -->
+  <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal-card modal-card-sm">
+      <div class="modal-top">
+        <span class="badge">Servidor Musicantes</span>
+        <button type="button" class="icon-btn" id="closeSettingsBtn" aria-label="Cerrar">✕</button>
+      </div>
+      <h2 class="modal-title" id="settingsTitle">Origen de datos</h2>
+      <p class="modal-meta">URL del feed JSON publicado por tu servidor en Musicantes (o localhost durante pruebas).</p>
+      <label class="field-label" for="serverUrlInput">Endpoint JSON</label>
+      <input type="url" id="serverUrlInput" class="search-input" placeholder="https://musicantes.ec/api/cultural/v1/feed.json" />
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" id="resetServerBtn">Restablecer</button>
+        <button type="button" class="btn-primary" id="saveServerBtn">Guardar y sincronizar</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

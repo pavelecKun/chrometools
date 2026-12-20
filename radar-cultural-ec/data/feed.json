@@ -1,0 +1,639 @@
+{
+  "version": 1797759435,
+  "updatedAt": "2026-12-20T09:37:15.840793+00:00",
+  "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
+  "oportunidades": [
+    {
+      "id": "ifci-fomento-musical-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Línea de Fomento a la Producción Musical y Sonora",
+      "institucion": "IFCI — Instituto de Fomento a la Creatividad y la Innovación",
+      "disciplinas": [
+        "musica"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2026-12-24",
+      "monto_o_beneficio": "Hasta $12.000",
+      "resumen": "Apoyo financiero no reembolsable para grabación, mezcla, masterización y circulación de proyectos musicales ecuatorianos.",
+      "url_oficial": "https://www.creatividad.gob.ec/",
+      "destacado": true
+    },
+    {
+      "id": "beca-doctorado-artes-daad",
+      "tipo": "doctorado",
+      "titulo": "Becas de Doctorado en Artes, Música y Estudios Culturales (DAAD)",
+      "institucion": "DAAD Alemania — Convocatoria Ecuador",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "alcance": "Internacional",
+      "ciudad": "Alemania (Postulación desde Ecuador)",
+      "fecha_cierre": "2027-02-10",
+      "monto_o_beneficio": "Estipendio mensual + seguro + pasaje",
+      "resumen": "Programa de becas completas para realizar doctorados o estancias de investigación artística y musicológica en universidades alemanas.",
+      "url_oficial": "https://www.daad.ec/",
+      "destacado": true
+    },
+    {
+      "id": "iberescena-coproduccion-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Convocatoria de Coproducción de Espectáculos de Artes Escénicas",
+      "institucion": "Iberescena / Ecuador",
+      "disciplinas": [
+        "teatro",
+        "danza"
+      ],
+      "alcance": "Internacional",
+      "ciudad": "Quito / Guayaquil / Cuenca",
+      "fecha_cierre": "2027-01-30",
+      "monto_o_beneficio": "Hasta €15.000",
+      "resumen": "Fondo para proyectos de coproducción escénica iberoamericana en teatro, danza contemporánea y circo.",
+      "url_oficial": "https://www.iberescena.org/",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-2dc61934b8",
+      "titulo": "Nace la Red Ameroibericana para la Movilidad Artística y abre su primera convocatoria internacional",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Con el objetivo de transformar la manera en que se entienden y gestionan las artes escénicas en la región, la Red Ameroibericana para la Movilidad Artística (RAMA) ha anunciado oficialmente la apertura de su primera convocatoria. Esta iniciativa busca reunir a",
+      "url_oficial": "https://creatividad.gob.ec/2026/08/06/nace-la-red-ameroibericana-para-la-movilidad-artistica-y-abre-su-primera-convocatoria-internacional/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-a7f98b5b98",
+      "titulo": "El IFAIC presenta el Ciclo de Clases Magistrales «Puentes»: Herramientas para la internacionalización de la música independiente",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "En el marco del programa Puentes: Aprende y Conecta, el Instituto de Fomento a las Creatividades e Innovación (IFAIC) anuncia el inicio de un ciclo de tres clases magistrales diseñado para fortalecer las capacidades profesionales de artistas, gestores, product",
+      "url_oficial": "https://creatividad.gob.ec/2026/07/21/programa-puentes-un-ciclo-de-clases-magistrales-para-impulsar-la-industria-musical-independiente/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-f24752b873",
+      "titulo": "Colombia será la sede de la cuarta edición de la Orquesta Juvenil Iberoamericana 2026",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Del 14 al 20 de julio de 2026, Colombia se convertirá en el epicentro musical de la región al acoger la cuarta edición de la Orquesta Juvenil Iberoamericana (OJI 2026). Esta destacada iniciativa del Programa Iberorquestas Juveniles reunirá a 78 jóvenes intérpr",
+      "url_oficial": "https://creatividad.gob.ec/2026/07/02/colombia-sera-la-sede-de-la-cuarta-edicion-de-la-orquesta-juvenil-iberoamericana-2026/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-5cd67a91de",
+      "titulo": "Camino a Loja 2026: Convocatoria prioriza la descentralización artística en cuatro provincias con USD 60.000 en incentivos",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Loja",
+      "resumen": "Con un enfoque técnico diseñado para fortalecer las capacidades creativas en territorio, el Instituto de Fomento a las Artes, Innovación y Creatividades (IFAIC) formalizó los lineamientos de la convocatoria pública para el Programa Nacional Camino a Loja 2026.",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/30/camino-a-loja-2026-convocatoria-prioriza-la-descentralizacion-artistica-en-cuatro-provincias-con-usd-60-000-en-incentivos/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-49b2081d1b",
+      "titulo": "La técnica detrás de la escena: cómo producir en espacios medianos y pequeños",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "El Instituto de Fomento de las Artes, Innovación y Creatividades (IFAIC), a través de su programa de formación continua «Puentes: aprende y conecta», abre las inscripciones para una nueva clase magistral enfocada en la producción técnica y logística para escen",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/19/la-tecnica-detras-de-la-escena-como-producir-en-espacios-medianos-y-pequenos/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-02b3e651b4",
+      "titulo": "Sin estrategia, la IA solo multiplica el caos: IFAIC abre clase magistral de Inteligencia Artificial para el sector cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Hay miles de tutoriales, trucos y supuestas fórmulas mágicas circulando en redes sociales. Sin embargo, en el entorno profesional casi nadie lo dice con claridad: la Inteligencia Artificial no hace milagros, solo amplifica el criterio de quien la utiliza. Sin ",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/19/sin-estrategia-la-ia-solo-multiplica-el-caos-ifaic-abre-clase-magistral-de-inteligencia-artificial-para-el-sector-cultural/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-4c81cd8c1e",
+      "titulo": "Detrás del telón: La magia y seguridad de la tramoya escénica se revelan en una clase magistral gratuita",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Cada función teatral es el resultado de un complejo trabajo de coordinación entre artistas, equipos técnicos y personal de apoyo. Aunque gran parte de la atención suele centrarse en lo que ocurre sobre el escenario, detrás de cada puesta en escena existe una e",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/09/detras-del-telon-la-magia-y-seguridad-de-la-tramoya-escenica-se-revelan-en-una-clase-magistral-gratuita/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-c449969596",
+      "titulo": "Ibermúsicas celebra 15 años con el lanzamiento de 15 convocatorias históricas para el sector musical",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "El programa de cooperación internacional Ibermúsicas tira la casa por la ventana. En conmemoración de sus quince años de trayectoria uniendo escenas, festivales y comunidades, la plataforma anunció oficialmente la apertura de su ciclo de convocatorias 2026, pr",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/01/ibermusicas-celebra-15-anos-con-el-lanzamiento-de-15-convocatorias-historicas-para-el-sector-musical/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-d949e38f69",
+      "titulo": "Comunidades para el Futuro abre dos convocatorias iberoamericanas para jóvenes de las Artes Escénicas",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "El programa regional IBERESCENA, en articulación con la Secretaría General Iberoamericana (SEGIB) y con el apoyo de la Agencia Española de Cooperación Internacional para el Desarrollo (AECID), anunció la apertura de dos convocatorias internacionales bajo la in",
+      "url_oficial": "https://creatividad.gob.ec/2026/05/29/comunidades-para-el-futuro-abre-dos-convocatorias-iberoamericanas-para-jovenes-de-las-artes-escenicas/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifci-convocatorias-b5b392dcb2",
+      "titulo": "CONVOCATORIA ABIERTA: Iberescena lanza sus líneas de ayuda 2026–2027 con mejoras para el sector escénico",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Desde el 26 de mayo de 2026, la comunidad escénica de Iberoamérica ya puede postular a la Convocatoria Ordinaria del Programa Iberescena para el período 2026-2027. La plataforma digital (iberescena.org) está oficialmente habilitada para recibir proyectos en tr",
+      "url_oficial": "https://creatividad.gob.ec/2026/05/26/convocatoria-abierta-iberescena-lanza-sus-lineas-de-ayuda-2026-2027-con-mejoras-para-el-sector-escenico/",
+      "tipo": "fondo_concursable",
+      "institucion": "IFCI Ecuador",
+      "alcance": "Nacional",
+      "destacado": false
+    }
+  ],
+  "agenda": [
+    {
+      "id": "ev-sucre-sinfonica-dic",
+      "titulo": "Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto",
+      "institucion": "Teatro Nacional Sucre",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "fecha_inicio": "2026-12-20",
+      "fecha_cierre": "2026-12-20",
+      "hora": "19:30",
+      "lugar": "Plaza del Teatro, Centro Histórico",
+      "precio": "Entrada libre hasta llenar aforo",
+      "resumen": "Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre.",
+      "url_oficial": "https://teatrosucre.com/"
+    },
+    {
+      "id": "mz14-agenda-0cd741ab9d",
+      "titulo": "Por convenio UArtes – Fasinarm, en MZ14 hubo danza y un “Nacimiento viviente”; obras las dirigió la graduada Karol Viera",
+      "disciplinas": [
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Por el convenio de cooperación interinstitucional existente entre la Fundación de Asistencia Psicopedagógica para Niños, Adolescentes y Adultos con Discapacidad Intelectual (Fasinarm) y la Universidad de las Artes, en la Plaza Pública del MZ14 Centro de Produc",
+      "url_oficial": "http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-presentaron-obras-de-danza-y-un-nacimiento-viviente-las-dirigio-la-graduada-karol-viera/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-12-16"
+    },
+    {
+      "id": "mz14-agenda-152b3a6fb3",
+      "titulo": "UA Festival Cole se inspiró en Guayaquil y su Ruta Centro; final y premiación desataron emociones en la calle Panamá",
+      "disciplinas": [
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Las unidades educativas Liceo Cristiano de Guayaquil, Ezra Taft Benson y San José de la Beneficencia de Señoras fueron los planteles que ocuparon el primer lugar de las categorías Artes Musicales, Artes Visuales y Artes Literarias, respectivamente, del UA Fest",
+      "url_oficial": "http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su-ruta-centro-final-y-premiacion-desataron-emociones-en-la-calle-panama/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-11-25"
+    },
+    {
+      "id": "mz14-agenda-f3bdf8f6f6",
+      "titulo": "UArtes y CDH mantienen un convenio de cooperación y en ese marco se realizó en el MZ14 el cierre de “Aulas Abiertas”",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "En la Plaza Pública del MZ14 Centro de Producción e Innovación de la Universidad de las Artes, el Comité Permanente por la Defensa de los Derechos Humanos (CDH) realizó el cierre de “Aulas Abiertas para la Educación Popular: Juventud y tambores”, del proyecto ",
+      "url_oficial": "http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-y-en-ese-marco-se-realizo-en-el-mz14-el-cierre-de-aulas-abiertas-para-la-educacion-popular/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-10-30"
+    },
+    {
+      "id": "mz14-agenda-211cdce434",
+      "titulo": "Festival de Salsa que organizó la UArtes para Ruta Centro se tomó la calle Panamá",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Desde la avenida 9 de Octubre, varias cuadras de la calle Panamá fueron tomadas por los miles de ciudadanos que acudieron al Festival de Salsa organizado por la Universidad de las Artes en el marco de la Ruta Centro, iniciativa que lleva adelante el Municipio ",
+      "url_oficial": "http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-marco-de-la-ruta-centro-se-tomo-la-calle-panama/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-10-28"
+    },
+    {
+      "id": "mz14-agenda-e033dbe6a6",
+      "titulo": "Muestra “Extramuros. Brincar barreras… Abrir caminos” recoge la memoria social y colectiva de comunidades quiteñas",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Quito",
+      "resumen": "Desarrollar procesos de memoria social y colectiva en diversas comunidades del Distrito Metropolitano de Quito, a través de procesos de educación artística y mediación cultural, es el objetivo del proyecto Extramuros del cual se inauguró una muestra en el marc",
+      "url_oficial": "http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quitenas-documentada-en-la-muestra-extramuros-brincar-barreras-abrir-caminos/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-10-01"
+    },
+    {
+      "id": "mz14-agenda-e48f6d15c9",
+      "titulo": "Segundo día de jornada interuniversitaria, en la Plaza Pública; hubo presentación de proyectos, muestra y evento sonoro",
+      "disciplinas": [
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "La Plaza Pública del MZ14 Centro de Producción e Innovación UArtes fue sede, en su segundo día, de la I Jornada Interuniversitaria de Divulgación de Proyectos de Investigación y Vinculación con la Sociedad. Nuestra institución participó en la iniciativa con Ca",
+      "url_oficial": "http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-plaza-publica-se-presentaron-proyectos-muestra-y-evento-sonoro/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-09-11"
+    },
+    {
+      "id": "mz14-agenda-8fd45252b6",
+      "titulo": "BIENALSUR 2025 inauguró dos muestras en la UArtes, una de las sedes en Ecuador del evento cultural que recorre el mundo",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "El diálogo que nuestra vicerrectora académica, doctora Olga López, mantuvo con la curadora, investigadora y docente argentina, Clarisa Appendino, dio inicio a los actos de apertura de dos exposiciones que, en el marco de BIENALSUR 2025, tienen lugar en la Univ",
+      "url_oficial": "http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-09-11"
+    },
+    {
+      "id": "mz14-agenda-ee416cfda3",
+      "titulo": "“Fantasmas en la máquina”, muestra de procesos de los estudiantes de la Maestría en Artes Visuales y Nuevos Medios",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Muestra colectiva que emerge desde la intervención del espacio La Rotativa del histórico edificio El Telégrafo en Guayaquil, sitio cargado de memoria industrial, mediática y política. Lo señala el docente Gonzalo Vargas en el texto de sala de «Fantasmas en la ",
+      "url_oficial": "http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-creativos-de-maestrandos-en-artes-visuales-y-nuevos-medios/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-08-27"
+    },
+    {
+      "id": "mz14-agenda-65f8cfcc7a",
+      "titulo": "Convocatoria Institucional 2025 UArtes Ediciones – Plan de Publicaciones 2026",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "La Universidad de las Artes, a través de UArtes Ediciones, invita a su comunidad académica y artística a participar en la Convocatoria Institucional 2025 para la presentación de manuscritos que serán considerados para la proyección del Plan de Publicaciones 20",
+      "url_oficial": "http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-plan-de-publicaciones-2026/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-06-03"
+    },
+    {
+      "id": "mz14-agenda-c108bf1c94",
+      "titulo": "En cooperación interuniversitaria con la UG, el MZ14 UArtes desarrolló el taller “Prototipado de Mobiliario Serial”",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "En el marco de la capacitación técnica que lleva adelante la Dirección de Producción del MZ14, se realizó el taller “Prototipado de Mobiliario Serial”, concebido para impulsar el desarrollo de habilidades prácticas, fomentar la colaboración, impactar positivam",
+      "url_oficial": "http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz14-uartes-desarrollo-el-taller-prototipado-de-mobiliario-serial/",
+      "institucion": "MZ14 Centro de Producción UArtes",
+      "fecha_inicio": "2025-04-04"
+    }
+  ],
+  "noticias": [
+    {
+      "id": "uartes-noticias-efa1f65706",
+      "titulo": "“Malecón Bajo”, largometraje dirigido por Jorge Flores, recibe premio en IGUAÇU2B y es el único de Ecuador en obtenerlo",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Ambientado en Guayaquil y coproducido por Ecuador, Portugal y Colombia, el largometraje “Malecón Bajo” conquistó un reconocimiento clave en la primera edición de IGUAÇU2B – Foro de Coproducción, en Foz do Iguaçu. Dirigido por Jorge Flores Velasco, docente de l",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/18/malecon-bajo-largometraje-vinculado-a-un-proyecto-de-investigacion-de-la-uartes-obtiene-ingreso-directo-al-n2b-wip-lab-de-brasil/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-18"
+    },
+    {
+      "id": "uartes-noticias-6f8865be66",
+      "titulo": "“Voces de Navidad”: canto coral unió a UArtes, ESPOL y Arquidiócesis en la Catedral; se firmaron convenios",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con villancicos y alianzas, el festival “Voces de Navidad” llenó la Catedral Metropolitana de Guayaquil el 8 de diciembre. La velada reunió al Coro Institucional y la Coral Ánima de la UArtes, al Coro Arquidiocesano y al Coro de la ESPOL. Junto con las present",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/16/voces-de-navidad-canto-coral-unio-a-uartes-espol-y-arquidiocesis-en-la-catedral-se-firmaron-convenios/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-16"
+    },
+    {
+      "id": "uartes-noticias-8f4be592c4",
+      "titulo": "Carolina Pepper recibió reconocimiento de la Asamblea por su trayectoria en danza, docencia e investigación",
+      "disciplinas": [
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Entre acordes de violín, memoria escénica y emoción, la Asamblea Nacional reconoció la trayectoria artística, académica e investigativa de Carolina Pepper Cevallos, bailarina, coreógrafa y docente de UArtes. El Acuerdo Legislativo se entregó el 4 de diciembre ",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/15/asamblea-nacional-confirio-acuerdo-legislativo-a-carolina-pepper-por-su-trayectoria-en-danza-docencia-e-investigacion/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "uartes-noticias-9b6bfb3f08",
+      "titulo": "Termómetro Cultural con los resultados de la tercera Encuesta de Condiciones Laborales en las Artes y la Cultura",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con respuestas de más de 2.100 trabajadores de todo Ecuador, la 3.ª Encuesta de Condiciones Laborales en Trabajadores de las Artes y la Cultura (Termómetro Cultural 2026) confirma la persistencia de la precariedad. Impulsada por UArtes, la OEI, la Casa de las ",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/14/desde-la-uartes-se-presentaron-resultados-de-la-3-a-encuesta-de-condiciones-laborales-en-las-artes-y-la-cultura/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-14"
+    },
+    {
+      "id": "uartes-noticias-73809f5738",
+      "titulo": "Bibliotricimoteca Vol. 5 y el X PazArte Alegría se tomó el Parque Junín con música, danza y encuentro comunitario",
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con tambores, danza y acción comunitaria, el Parque Junín recibió el 5 de diciembre la X Jornada Artístico Cultural PazArte Alegría. Impulsada por Creación Teatral de la UArtes mediante Bibliotricimoteca Vol. 5, la cita unió a jóvenes de Socio Vivienda 2 (La B",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/11/bibliotricimoteca-vol-5-y-el-x-pazarte-alegria-se-tomo-el-parque-junin-con-musica-danza-y-encuentro-comunitario/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-11"
+    },
+    {
+      "id": "uartes-noticias-b9118e5205",
+      "titulo": "Centro Comunitario MalviArtes impulsa colecta en especies para su 6.º Festival Navideño y para tres organizaciones",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con espíritu solidario y sin recibir dinero, el Centro Comunitario MalviArtes recolecta donaciones en especie para su 6.º Festival Navideño, “Navidad con sabor a barrio”, el 25 de diciembre de 2026 en Las Malvinas. Impulsada por Joao Robayo, de Artes Escénicas",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/10/centro-comunitario-malviartes-impulsa-colecta-en-especies-para-su-6-o-festival-navideno-y-para-tres-organizaciones/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-10"
+    },
+    {
+      "id": "uartes-noticias-a6d9af7193",
+      "titulo": "“Malecón Bajo”, largometraje vinculado a un proyecto de investigación UArtes, está en el foro de coproducción IGUAÇU2B",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "“Malecón Bajo”, largometraje de ficción dirigido por el docente investigador Jorge Flores Velasco fue seleccionado entre los 20 proyectos iberoamericanos del Foro de Coproducción IGUAÇU2B, en Brasil. Desde ayer, 8 de diciembre, hasta mañana, está presente en s",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/09/malecon-bajo-largometraje-vinculado-a-un-proyecto-de-investigacion-uartes-al-foro-de-coproduccion-iguacu2b/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-09"
+    },
+    {
+      "id": "uartes-noticias-e39874d6c9",
+      "titulo": "“Vortex”, de graduado Marco Sáenz, une el arte urbano y la curaduría multisituada en el Museo Municipal de Guayaquil",
+      "disciplinas": [
+        "visuales",
+        "cine"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con fotografías, audiovisuales, sonoridades y paste up recogidos durante más de diez años, el graduado Marco Sáenz presenta “Vortex: Entre los Andes, la Amazonía y el Trópico”. Abierta hasta el 16 de enero de 2027 en el Museo Municipal de Guayaquil y curada po",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/08/vortex-de-marco-saenz-une-el-arte-urbano-y-la-curaduria-multisituada-de-la-uartes-en-el-museo-municipal/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-08"
+    },
+    {
+      "id": "uartes-noticias-c9f6859ac3",
+      "titulo": "Docentes Jorge Tigrero y Janina Suárez presentaron en la UNIFEI resultados de proyectos artísticos y de vinculación",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "La producción artística y el trabajo comunitario en territorio de la UArtes traspasan fronteras. Tras ganar la convocatoria institucional de divulgación y circulación, los docentes Jorge Tigrero y Janina Suárez socializaron en Brasil los resultados de proyecto",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/07/docentes-jorge-tigrero-y-janina-suarez-presentaron-en-la-unifei-resultados-de-proyectos-artisticos-y-de-vinculacion/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-07"
+    },
+    {
+      "id": "uartes-noticias-5640d275fd",
+      "titulo": "La conferencia performática “Dislocar, la práctica” trasladó la investigación hacia integrar el cuerpo, el gesto y los sentidos",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Con la conferencia performática “Dislocar, la práctica”, el ILIA rompió el formato de su Seminario Permanente para compartir en el MZ14 los avances de la convocatoria 2026 de investigación y vinculación. Dirigida por Sofía Mera, la cita reunió a docentes e int",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/blog/2026/12/04/la-conferencia-performatica-dislocar-la-practica-traslado-la-investigacion-hacia-el-cuerpo-el-gesto-y-los-sentidos/",
+      "fuente": "Universidad de las Artes (UArtes)",
+      "fecha": "2026-12-04"
+    },
+    {
+      "id": "cce-noticias-b290e19789",
+      "titulo": "Especialista en Proyectos",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "Cronograma de proceso ✅ Apertura y cierre de convocatoria: desde el 29 de abril hasta el 15 de mayo de 2026. ✅ Comunicación de resultados: 22 de mayo. ✅ Ingreso de documentación de personal seleccionado: 26 de mayo. ✅ Inicio de labores: 01 de junio de 2026. 👉 ",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/especialista-en-proyectos/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2026-04-13"
+    },
+    {
+      "id": "cce-noticias-16c110ca97",
+      "titulo": "CONCURSO TÉCNICO DE SONIDO Y AUDIO",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "CONCURSO TÉCNICO DE SONIDO Y AUDIO",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concurso-tecnico-de-sonido-y-audio/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-10-22"
+    },
+    {
+      "id": "cce-noticias-64985f37fb",
+      "titulo": "concurso de merecimientos Carchi",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "concurso de merecimientos Carchi",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concurso-de-merecimientos-carchi/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-10-01"
+    },
+    {
+      "id": "cce-noticias-f5798f8e88",
+      "titulo": "LA CASA DE LA CULTURA ECUATORIANA FORTALECE VÍNCULOS CON UNIVERSIDADES PARA IMPULSAR LA FORMACIÓN CULTURAL",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "LA CASA DE LA CULTURA ECUATORIANA FORTALECE VÍNCULOS CON UNIVERSIDADES PARA IMPULSAR LA FORMACIÓN CULTURAL En el marco de un proceso de fortalecimiento de vínculos interinstitucionales, la Sede Nacional de la Casa de la Cultura Ecuatoriana (CCE) mantuvo reunio",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/la-casa-de-la-cultura-ecuatoriana-fortalece-vinculos-con-universidades-para-impulsar-la-formacion-cultural/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-09-30"
+    },
+    {
+      "id": "cce-noticias-fc3af4e80e",
+      "titulo": "concursodemerecimientos8",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "concursodemerecimientos8",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemerecimientos8/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-08-22"
+    },
+    {
+      "id": "cce-noticias-aff72e2d20",
+      "titulo": "concursodemeritos6",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "concursodemeritos6",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemeritos6/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-08-21"
+    },
+    {
+      "id": "cce-noticias-eced18e8a6",
+      "titulo": "cursodemeritos5",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "cursodemeritos5",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/cursodemeritos5/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-07-18"
+    },
+    {
+      "id": "cce-noticias-399d8bb74f",
+      "titulo": "concursodemertitos5",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "concursodemertitos5",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemertitos5/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-07-17"
+    },
+    {
+      "id": "cce-noticias-008f8ca8c6",
+      "titulo": "publicaciones",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "publicaciones",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/publicaciones/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-05-30"
+    },
+    {
+      "id": "cce-noticias-97700059a9",
+      "titulo": "concursodemeritos4",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "BASES DEL PROCESO DE SELECCIÓN CERRADO Puesto Técnico de Mantenimiento Unidad Administrativa Dirección Administrativa Salario $ 826,00 Régimen Laboral Código de Trabajo Los candidatos deberán cumplir con el siguiente perfil: Instrucción Formal Tecnológico Supe",
+      "url_oficial": "https://casadelacultura.gob.ec/2025.php/post/concursodemeritos4/",
+      "fuente": "Casa de la Cultura Ecuatoriana",
+      "fecha": "2025-05-16"
+    }
+  ],
+  "servicios": [
+    {
+      "id": "srv-ruac-tramite",
+      "titulo": "Registro Único de Artistas y Gestores Culturales (RUAC)",
+      "institucion": "Ministerio de Cultura y Patrimonio",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Trámite en línea gratuito",
+      "resumen": "Inscripción oficial para acceder a fondos concursables, beneficios tributarios y contrataciones públicas culturales.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    },
+    {
+      "id": "srv-biblioteca-uartes",
+      "titulo": "Biblioteca de las Artes & Repositorio Digital",
+      "institucion": "Universidad de las Artes",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Guayaquil / En línea",
+      "contacto": "biblioteca@uartes.edu.ec",
+      "resumen": "Acceso a partituras, tesis de artes, hemeroteca cultural y salas de consulta especializadas.",
+      "url_oficial": "https://biblioteca.uartes.edu.ec/"
+    },
+    {
+      "id": "srv-senescyt-becas",
+      "titulo": "Portal Globo Común — Becas Internacionales",
+      "institucion": "Senescyt Ecuador",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Atención ciudadana en línea",
+      "resumen": "Agregador estatal de becas de posgrado, doctorado y cursos cortos ofertados por países cooperantes.",
+      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+    }
+  ]
+}

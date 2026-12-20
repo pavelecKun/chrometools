@@ -1,0 +1,41 @@
+# Copia este archivo a .github/workflows/update-cultural-feed.yml en tu repositorio de GitHub.
+# Ejecuta el recolector cada 12 horas gratis y publica data/feed.json en GitHub Pages.
+
+name: Actualizar Feed Cultural Ecuador
+
+on:
+  schedule:
+    - cron: "0 */12 * * *" # Cada 12 horas
+  workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub con 1 clic
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ejecutar recolector cultural
+        run: |
+          python radar-cultural-ec/collector/collect.py \
+            --output radar-cultural-ec/data/feed.json
+
+      - name: Guardar cambios en el repositorio (GitHub Pages)
+        run: |
+          git config user.name "musicantes-bot"
+          git config user.email "bot@musicantes.ec"
+          git add radar-cultural-ec/data/feed.json
+          if git diff --staged --quiet; then
+            echo "Sin novedades en el feed."
+          else
+            git commit -m "chore(cultural): actualizar feed.json"
+            git push
+          fi

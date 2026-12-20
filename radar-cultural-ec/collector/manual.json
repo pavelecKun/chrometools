@@ -1,0 +1,95 @@
+{
+  "oportunidades": [
+    {
+      "id": "ifci-fomento-musical-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Línea de Fomento a la Producción Musical y Sonora",
+      "institucion": "IFCI — Instituto de Fomento a la Creatividad y la Innovación",
+      "disciplinas": ["musica"],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2026-12-24",
+      "monto_o_beneficio": "Hasta $12.000",
+      "resumen": "Apoyo financiero no reembolsable para grabación, mezcla, masterización y circulación de proyectos musicales ecuatorianos.",
+      "url_oficial": "https://www.creatividad.gob.ec/",
+      "destacado": true
+    },
+    {
+      "id": "beca-doctorado-artes-daad",
+      "tipo": "doctorado",
+      "titulo": "Becas de Doctorado en Artes, Música y Estudios Culturales (DAAD)",
+      "institucion": "DAAD Alemania — Convocatoria Ecuador",
+      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "alcance": "Internacional",
+      "ciudad": "Alemania (Postulación desde Ecuador)",
+      "fecha_cierre": "2027-02-10",
+      "monto_o_beneficio": "Estipendio mensual + seguro + pasaje",
+      "resumen": "Programa de becas completas para realizar doctorados o estancias de investigación artística y musicológica en universidades alemanas.",
+      "url_oficial": "https://www.daad.ec/",
+      "destacado": true
+    },
+    {
+      "id": "iberescena-coproduccion-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Convocatoria de Coproducción de Espectáculos de Artes Escénicas",
+      "institucion": "Iberescena / Ecuador",
+      "disciplinas": ["teatro", "danza"],
+      "alcance": "Internacional",
+      "ciudad": "Quito / Guayaquil / Cuenca",
+      "fecha_cierre": "2027-01-30",
+      "monto_o_beneficio": "Hasta €15.000",
+      "resumen": "Fondo para proyectos de coproducción escénica iberoamericana en teatro, danza contemporánea y circo.",
+      "url_oficial": "https://www.iberescena.org/",
+      "destacado": false
+    }
+  ],
+  "agenda": [
+    {
+      "id": "ev-sucre-sinfonica-dic",
+      "titulo": "Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto",
+      "institucion": "Teatro Nacional Sucre",
+      "disciplinas": ["musica"],
+      "ciudad": "Quito",
+      "fecha_inicio": "2026-12-20",
+      "fecha_cierre": "2026-12-20",
+      "hora": "19:30",
+      "lugar": "Plaza del Teatro, Centro Histórico",
+      "precio": "Entrada libre hasta llenar aforo",
+      "resumen": "Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre.",
+      "url_oficial": "https://teatrosucre.com/"
+    }
+  ],
+  "noticias": [],
+  "servicios": [
+    {
+      "id": "srv-ruac-tramite",
+      "titulo": "Registro Único de Artistas y Gestores Culturales (RUAC)",
+      "institucion": "Ministerio de Cultura y Patrimonio",
+      "disciplinas": ["general"],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Trámite en línea gratuito",
+      "resumen": "Inscripción oficial para acceder a fondos concursables, beneficios tributarios y contrataciones públicas culturales.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    },
+    {
+      "id": "srv-biblioteca-uartes",
+      "titulo": "Biblioteca de las Artes & Repositorio Digital",
+      "institucion": "Universidad de las Artes",
+      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "ciudad": "Guayaquil / En línea",
+      "contacto": "biblioteca@uartes.edu.ec",
+      "resumen": "Acceso a partituras, tesis de artes, hemeroteca cultural y salas de consulta especializadas.",
+      "url_oficial": "https://biblioteca.uartes.edu.ec/"
+    },
+    {
+      "id": "srv-senescyt-becas",
+      "titulo": "Portal Globo Común — Becas Internacionales",
+      "institucion": "Senescyt Ecuador",
+      "disciplinas": ["general"],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Atención ciudadana en línea",
+      "resumen": "Agregador estatal de becas de posgrado, doctorado y cursos cortos ofertados por países cooperantes.",
+      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+    }
+  ]
+}

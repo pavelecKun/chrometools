@@ -1,0 +1,240 @@
+{
+  "version": 2026121801,
+  "updatedAt": "2026-12-18T18:00:00-05:00",
+  "source": "Musicantes Radar Cultural (Catálogo Inicial)",
+  "oportunidades": [
+    {
+      "id": "ifci-fomento-musical-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Línea de Fomento a la Producción Musical y Sonora",
+      "institucion": "IFCI — Instituto de Fomento a la Creatividad y la Innovación",
+      "disciplinas": ["musica"],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2026-12-24",
+      "monto_o_beneficio": "Hasta $12.000",
+      "resumen": "Apoyo financiero no reembolsable para grabación, mezcla, masterización y circulación de proyectos musicales ecuatorianos.",
+      "url_oficial": "https://www.creatividad.gob.ec/",
+      "destacado": true
+    },
+    {
+      "id": "ibermusicas-circulacion-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Ayudas a la Circulación de Profesionales de la Música (Ibermúsicas)",
+      "institucion": "Ibermúsicas / Ministerio de Cultura y Patrimonio",
+      "disciplinas": ["musica"],
+      "alcance": "Internacional",
+      "ciudad": "Iberoamérica",
+      "fecha_cierre": "2027-01-15",
+      "monto_o_beneficio": "Pasajes y viáticos internacionales",
+      "resumen": "Financiamiento para giras, festivales y encuentros internacionales de músicos, compositores e investigadores.",
+      "url_oficial": "https://www.ibermusicas.org/",
+      "destacado": true
+    },
+    {
+      "id": "iberescena-coproduccion-2027",
+      "tipo": "fondo_concursable",
+      "titulo": "Convocatoria de Coproducción de Espectáculos de Artes Escénicas",
+      "institucion": "Iberescena / Ecuador",
+      "disciplinas": ["teatro", "danza"],
+      "alcance": "Internacional",
+      "ciudad": "Quito / Guayaquil / Cuenca",
+      "fecha_cierre": "2027-01-30",
+      "monto_o_beneficio": "Hasta €15.000",
+      "resumen": "Fondo para proyectos de coproducción escénica iberoamericana en teatro, danza contemporánea y circo.",
+      "url_oficial": "https://www.iberescena.org/",
+      "destacado": false
+    },
+    {
+      "id": "beca-doctorado-artes-daad",
+      "tipo": "doctorado",
+      "titulo": "Becas de Doctorado en Artes, Música y Estudios Culturales (DAAD)",
+      "institucion": "DAAD Alemania — Convocatoria Ecuador",
+      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "alcance": "Internacional",
+      "ciudad": "Alemania (Postulación desde Ecuador)",
+      "fecha_cierre": "2027-02-10",
+      "monto_o_beneficio": "Estipendio mensual + seguro + pasaje",
+      "resumen": "Programa de becas completas para realizar doctorados o estancias de investigación artística y musicológica en universidades alemanas.",
+      "url_oficial": "https://www.daad.ec/",
+      "destacado": true
+    },
+    {
+      "id": "uartes-maestria-artes-sonoras",
+      "tipo": "maestria",
+      "titulo": "Maestría en Composición Musical y Artes Sonoras — Becas de Posgrado",
+      "institucion": "Universidad de las Artes (UArtes)",
+      "disciplinas": ["musica"],
+      "alcance": "Nacional",
+      "ciudad": "Guayaquil",
+      "fecha_cierre": "2027-01-20",
+      "monto_o_beneficio": "Descuentos y becas parciales de arancel",
+      "resumen": "Programa de cuarto nivel orientado a la creación sonora, composición contemporánea e investigación musical en Ecuador.",
+      "url_oficial": "https://www.uartes.edu.ec/sitio/",
+      "destacado": false
+    },
+    {
+      "id": "fundacion-carolina-artes",
+      "tipo": "beca",
+      "titulo": "Becas de Posgrado y Doctorado en Gestión Cultural y Artes Visuales",
+      "institucion": "Fundación Carolina",
+      "disciplinas": ["visuales", "literatura", "general"],
+      "alcance": "Internacional",
+      "ciudad": "España (Postulación desde Ecuador)",
+      "fecha_cierre": "2027-03-05",
+      "monto_o_beneficio": "Matrícula + alojamiento + pasaje",
+      "resumen": "Becas para artistas, gestores culturales e investigadores ecuatorianos en universidades y escuelas superiores de España.",
+      "url_oficial": "https://www.fundacioncarolina.es/",
+      "destacado": false
+    },
+    {
+      "id": "cce-residencia-danza-teatro",
+      "tipo": "residencia",
+      "titulo": "Residencias Artísticas de Creación Escénica y Danza Contemporánea",
+      "institucion": "Casa de la Cultura Ecuatoriana (CCE)",
+      "disciplinas": ["danza", "teatro"],
+      "alcance": "Nacional",
+      "ciudad": "Quito",
+      "fecha_cierre": "2026-12-23",
+      "monto_o_beneficio": "Espacio + tutoría + $2.500",
+      "resumen": "Residencia intensiva de 6 semanas para colectivos de danza y teatro experimental con muestra abierta al público.",
+      "url_oficial": "https://casadelacultura.gob.ec/",
+      "destacado": true
+    }
+  ],
+  "agenda": [
+    {
+      "id": "ev-sucre-sinfonica-dic",
+      "titulo": "Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto",
+      "institucion": "Teatro Nacional Sucre",
+      "disciplinas": ["musica"],
+      "ciudad": "Quito",
+      "fecha_inicio": "2026-12-20",
+      "fecha_cierre": "2026-12-20",
+      "hora": "19:30",
+      "lugar": "Plaza del Teatro, Centro Histórico",
+      "precio": "Entrada libre hasta llenar aforo",
+      "resumen": "Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre.",
+      "url_oficial": "https://teatrosucre.com/"
+    },
+    {
+      "id": "ev-mz14-ciclo-cine",
+      "titulo": "Muestra de Cine Independiente y Paisaje Sonoro del Litoral",
+      "institucion": "MZ14 — Centro de Producción e Innovación UArtes",
+      "disciplinas": ["cine", "musica"],
+      "ciudad": "Guayaquil",
+      "fecha_inicio": "2026-12-22",
+      "fecha_cierre": "2026-12-23",
+      "hora": "18:00",
+      "lugar": "Av. 9 de Octubre y Panamá",
+      "precio": "Gratuito",
+      "resumen": "Proyección de cortometrajes estudiantiles y conversatorio con diseñadores sonoros y realizadores guayaquileños.",
+      "url_oficial": "https://mz14.uartes.edu.ec/"
+    },
+    {
+      "id": "ev-cuenca-danza-pumapungo",
+      "titulo": "Encuentro de Danza Contemporánea y Teatro Físico del Austro",
+      "institucion": "Museo y Parque Arqueológico Pumapungo",
+      "disciplinas": ["danza", "teatro"],
+      "ciudad": "Cuenca",
+      "fecha_inicio": "2026-12-27",
+      "fecha_cierre": "2026-12-28",
+      "hora": "17:00",
+      "lugar": "Calle Larga y Huayna Cápac",
+      "precio": "$5 general / $2 estudiantes",
+      "resumen": "Dos jornadas de obras breves, improvisación y laboratorios abiertos de movimiento en el Teatro Pumapungo.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    },
+    {
+      "id": "ev-loja-artes-vivas-lab",
+      "titulo": "Laboratorio Abierto de Iluminación y Dramaturgia Escénica",
+      "institucion": "Teatro Benjamín Carrión Mora",
+      "disciplinas": ["teatro"],
+      "ciudad": "Loja",
+      "fecha_inicio": "2027-01-08",
+      "fecha_cierre": "2027-01-10",
+      "hora": "16:00",
+      "lugar": "Loja",
+      "precio": "Inscripción gratuita",
+      "resumen": "Taller práctico de puesta en escena e iluminación dirigido a elencos independientes del sur del país.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    }
+  ],
+  "noticias": [
+    {
+      "id": "not-ifci-presupuesto-2027",
+      "titulo": "IFCI anuncia calendario tentativo de líneas de fomento para el primer trimestre",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "disciplinas": ["musica", "cine", "teatro", "visuales"],
+      "ciudad": "Nacional",
+      "fecha": "2026-12-17",
+      "resumen": "Las nuevas convocatorias priorizarán la circulación regional, la creación de públicos y la producción musical independiente en todo el país.",
+      "contenido": "El Instituto de Fomento a la Creatividad y la Innovación (IFCI) publicó los lineamientos preliminares para las convocatorias públicas del primer trimestre. Entre las novedades destacan montos ajustados para proyectos de música en vivo, teatro itinerante y postproducción audiovisual, así como mesas técnicas virtuales para postulantes de provincias fuera de Quito y Guayaquil.",
+      "url_oficial": "https://www.creatividad.gob.ec/"
+    },
+    {
+      "id": "not-ruac-actualizacion",
+      "titulo": "Actualización del Registro Único de Artistas y Gestores Culturales (RUAC)",
+      "fuente": "Sistema Integral de Información Cultural",
+      "disciplinas": ["general"],
+      "ciudad": "Nacional",
+      "fecha": "2026-12-15",
+      "resumen": "Pasos para mantener activo el certificado RUAC, requisito indispensable para postular a fondos concursables estatales.",
+      "contenido": "El Ministerio de Cultura recordó a músicos, artistas escénicos, visuales y gestores que la actualización de portafolio y datos de contacto en el RUAC se realiza en línea de forma gratuita. Contar con el registro vigente habilita la participación en licitaciones públicas culturales y convocatorias del IFCI.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    },
+    {
+      "id": "not-bienal-cuenca-archivo",
+      "titulo": "Archivo digital abierto de arte contemporáneo ecuatoriano suma 400 nuevas obras",
+      "fuente": "Red de Museos del Ecuador",
+      "disciplinas": ["visuales"],
+      "ciudad": "Cuenca",
+      "fecha": "2026-12-12",
+      "resumen": "Investigadores y estudiantes ya pueden consultar catálogos, fichas curatoriales y registros audiovisuales en acceso abierto.",
+      "contenido": "La plataforma de memoria visual incorporó documentación histórica de salones nacionales, bienales y exposiciones independientes realizadas entre 1990 y 2025, facilitando material de referencia para tesis de grado, maestrías y doctorados en artes.",
+      "url_oficial": "https://www.bienaldecuenca.org/"
+    }
+  ],
+  "servicios": [
+    {
+      "id": "srv-ruac-tramite",
+      "titulo": "Registro Único de Artistas y Gestores Culturales (RUAC)",
+      "institucion": "Ministerio de Cultura y Patrimonio",
+      "disciplinas": ["general"],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Trámite en línea gratuito",
+      "resumen": "Inscripción oficial para acceder a fondos concursables, beneficios tributarios y contrataciones públicas culturales.",
+      "url_oficial": "https://www.culturaypatrimonio.gob.ec/"
+    },
+    {
+      "id": "srv-biblioteca-uartes",
+      "titulo": "Biblioteca de las Artes & Repositorio Digital",
+      "institucion": "Universidad de las Artes",
+      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "ciudad": "Guayaquil / En línea",
+      "contacto": "biblioteca@uartes.edu.ec",
+      "resumen": "Acceso a partituras, tesis de artes, hemeroteca cultural y salas de consulta especializadas.",
+      "url_oficial": "https://biblioteca.uartes.edu.ec/"
+    },
+    {
+      "id": "srv-senescyt-becas",
+      "titulo": "Portal Globo Común — Becas Internacionales",
+      "institucion": "Senescyt Ecuador",
+      "disciplinas": ["general"],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Atención ciudadana en línea",
+      "resumen": "Agregador estatal de becas de posgrado, doctorado y cursos cortos ofertados por países cooperantes.",
+      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+    },
+    {
+      "id": "srv-mz14-salas",
+      "titulo": "MZ14 — Salas de Ensayo, Cine y Galería",
+      "institucion": "Centro de Producción e Innovación UArtes",
+      "disciplinas": ["musica", "cine", "teatro", "danza", "visuales"],
+      "ciudad": "Guayaquil",
+      "contacto": "mz14@uartes.edu.ec",
+      "resumen": "Espacios de circulación, proyecciones, exhibición y vinculación artística en el centro de Guayaquil.",
+      "url_oficial": "https://mz14.uartes.edu.ec/"
+    }
+  ]
+}
