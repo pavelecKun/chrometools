@@ -14,7 +14,7 @@ import re
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -366,6 +366,74 @@ def merge_and_dedupe(
     return result
 
 
+def _ics_escape(value: str) -> str:
+    return (
+        (value or "")
+        .replace("\\", "\\\\")
+        .replace("\r\n", " ")
+        .replace("\n", " ")
+        .replace(",", "\\,")
+        .replace(";", "\\;")
+    )
+
+
+def build_ics_calendar(agenda_items: list[dict[str, Any]]) -> str:
+    lines = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Musicantes Ecuador//Radar Cultural EC//ES",
+        "CALSCALE:GREGORIAN",
+        "METHOD:PUBLISH",
+        "X-WR-CALNAME:Radar Cultural Ecuador — Musicantes",
+        "X-WR-TIMEZONE:America/Guayaquil",
+    ]
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+    for ev in agenda_items:
+        start_raw = (ev.get("fecha_inicio") or "").strip()
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", start_raw):
+            continue
+        end_raw = (ev.get("fecha_cierre") or start_raw).strip()
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", end_raw) or end_raw < start_raw:
+            end_raw = start_raw
+
+        start_dt = date.fromisoformat(start_raw)
+        end_exclusive = date.fromisoformat(end_raw) + timedelta(days=1)
+
+        uid_seed = str(ev.get("id") or ev.get("titulo") or start_raw)
+        uid = f"{hashlib.sha1(uid_seed.encode('utf-8')).hexdigest()[:16]}@musicantesec.com"
+        summary = _ics_escape(ev.get("titulo") or "Evento cultural")
+        location = _ics_escape(
+            " · ".join(p for p in [ev.get("lugar"), ev.get("ciudad")] if p)
+        )
+        desc_parts = [
+            ev.get("institucion") or "",
+            ev.get("hora") or "",
+            ev.get("precio") or "",
+            ev.get("resumen") or "",
+            ev.get("url_oficial") or "",
+        ]
+        description = _ics_escape(" | ".join(p for p in desc_parts if p))
+
+        lines.extend(
+            [
+                "BEGIN:VEVENT",
+                f"UID:{uid}",
+                f"DTSTAMP:{stamp}",
+                f"DTSTART;VALUE=DATE:{start_dt.strftime('%Y%m%d')}",
+                f"DTEND;VALUE=DATE:{end_exclusive.strftime('%Y%m%d')}",
+                f"SUMMARY:{summary}",
+                *( [f"LOCATION:{location}"] if location else [] ),
+                *( [f"DESCRIPTION:{description}"] if description else [] ),
+                *( [f"URL:{ev['url_oficial']}"] if ev.get("url_oficial") else [] ),
+                "END:VEVENT",
+            ]
+        )
+
+    lines.append("END:VCALENDAR")
+    return "\r\n".join(lines) + "\r\n"
+
+
 def run_collection(
     sources_path: Path,
     manual_path: Path,
@@ -397,6 +465,8 @@ def run_collection(
         json.dumps(feed, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
+    ics_path = output_path.parent / "agenda.ics"
+    ics_path.write_text(build_ics_calendar(feed.get("agenda", [])), encoding="utf-8")
     return feed
 
 

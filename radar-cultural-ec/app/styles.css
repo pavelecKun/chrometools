@@ -92,6 +92,17 @@ html[data-theme="dark"][data-accent="indigo"] {
   --rc-scrollbar-hover: rgba(167, 139, 250, 0.55);
 }
 
+html[data-accent="teal"] {
+  --rc-accent: #0d9488;
+  --rc-accent-soft: rgba(13, 148, 136, 0.11);
+  --rc-scrollbar-hover: rgba(13, 148, 136, 0.55);
+}
+html[data-theme="dark"][data-accent="teal"] {
+  --rc-accent: #2dd4bf;
+  --rc-accent-soft: rgba(45, 212, 191, 0.16);
+  --rc-scrollbar-hover: rgba(45, 212, 191, 0.55);
+}
+
 html[data-accent="rose"] {
   --rc-accent: #be185d;
   --rc-accent-soft: rgba(190, 24, 93, 0.11);
@@ -149,7 +160,18 @@ body {
   transition: background-color 220ms ease, color 220ms ease;
 }
 
+.pixel-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 25;
+}
+
 .app-shell {
+  position: relative;
+  z-index: 1;
   width: 100%;
   max-width: none;
   height: 100vh;
@@ -868,7 +890,11 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
   background: var(--rc-surface);
   border-radius: 16px;
   padding: 16px;
-  margin-bottom: 16px;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
   animation: rc-card-in 220ms var(--rc-ease-fluid) both;
 }
@@ -909,8 +935,12 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 }
 
 .calendar-grid {
+  flex: 1;
+  min-height: 0;
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-rows: auto;
+  grid-auto-rows: minmax(76px, 1fr);
   gap: 6px;
 }
 
@@ -924,12 +954,14 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 
 .cal-day {
   min-height: 76px;
+  height: 100%;
   border-radius: 10px;
   padding: 6px;
   background: var(--rc-bg);
   display: flex;
   flex-direction: column;
   gap: 4px;
+  overflow: hidden;
   transition: background-color 140ms ease;
 }
 
@@ -1598,21 +1630,23 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
   }
 }
 
-/* Botón Pulsar discreto Musicantes (esquina inferior izquierda) */
+/* Botón Pulsar discreto Musicantes (esquina inferior derecha) */
 .rc-promo-corner {
   position: fixed;
-  left: 14px;
+  right: 14px;
+  left: auto;
   bottom: 14px;
   z-index: 40;
   display: inline-flex;
   flex-direction: column;
-  align-items: flex-start;
-  padding-top: 6px;
+  align-items: flex-end;
 }
 
 .rc-promo-popup {
-  margin-bottom: 8px;
-  max-width: 240px;
+  position: absolute;
+  bottom: calc(100% + 10px);
+  right: 0;
+  width: 236px;
   padding: 12px 14px;
   border-radius: 14px;
   background: var(--rc-surface);
@@ -1622,17 +1656,20 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
   font-size: 11px;
   line-height: 1.4;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
   transform: translateY(8px) scale(0.96);
-  transform-origin: bottom left;
-  transition: opacity 200ms var(--rc-ease-fluid), transform 220ms var(--rc-ease-fluid);
+  transform-origin: bottom right;
+  transition: opacity 200ms var(--rc-ease-fluid) 140ms, transform 220ms var(--rc-ease-fluid) 140ms, visibility 0s linear 220ms;
 }
 
 .rc-promo-corner:hover .rc-promo-popup,
 .rc-promo-corner:focus-within .rc-promo-popup {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
   transform: translateY(0) scale(1);
+  transition: opacity 200ms var(--rc-ease-fluid) 140ms, transform 220ms var(--rc-ease-fluid) 140ms, visibility 0s linear 140ms;
 }
 
 .rc-promo-madeby {
@@ -1757,15 +1794,16 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 
 /* Pie editorial de créditos y contacto */
 .app-footer {
-  margin-top: 24px;
-  padding: 18px 16px 32px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  padding: 6px 12px 8px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 8px;
-  font-size: 12.5px;
+  gap: 3px;
+  font-size: 11.5px;
   color: var(--rc-muted);
 }
 
@@ -2006,12 +2044,13 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 .timeline-panel {
   background: var(--rc-surface);
   border-radius: 16px;
-  padding: 16px;
-  flex: 1;
+  padding: 14px 16px;
+  flex: 1 1 0;
+  height: 100%;
   min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
   animation: rc-card-in 220ms var(--rc-ease-fluid) both;
 }
@@ -2081,8 +2120,8 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 }
 
 .tl-scroll-wrap {
-  flex: 1;
-  min-height: 240px;
+  flex: 1 1 0;
+  min-height: 220px;
   overflow: auto;
   border-radius: 12px;
   background: var(--rc-bg);
@@ -2531,8 +2570,8 @@ html[data-font-scale="xlarge"] .reader-body {
 
 /* Switch de color de énfasis */
 .accent-switch-group {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 6px;
   padding: 4px;
   border-radius: 12px;
@@ -2540,6 +2579,7 @@ html[data-font-scale="xlarge"] .reader-body {
 }
 
 .accent-switch-btn {
+  flex: 1 1 auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2578,6 +2618,7 @@ html[data-font-scale="xlarge"] .reader-body {
 .swatch-orange { background: #d95d16; }
 .swatch-emerald { background: #047857; }
 .swatch-indigo { background: #6d28d9; }
+.swatch-teal { background: #0d9488; }
 .swatch-rose { background: #be185d; }
 
 .lang-code {
@@ -2585,4 +2626,22 @@ html[data-font-scale="xlarge"] .reader-body {
   font-weight: 700;
   letter-spacing: 0.04em;
   color: var(--rc-accent);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--rc-text);
+  cursor: pointer;
+}
+
+.toggle-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--rc-accent);
+  cursor: pointer;
 }

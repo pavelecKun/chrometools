@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "musicantes-bot"
           git config user.email "bot@musicantes.ec"
-          git add radar-cultural-ec/data/feed.json
+          git add radar-cultural-ec/data/feed.json radar-cultural-ec/data/agenda.ics
           if git diff --staged --quiet; then
             echo "Sin novedades en el feed."
           else

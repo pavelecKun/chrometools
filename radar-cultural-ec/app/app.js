@@ -21,12 +21,15 @@ import {
 import { INSTITUTION_LOGOS } from './institution-logos.js';
 import {
   DISCIPLINE_LABELS_EN,
+  DISCIPLINE_LABELS_KI,
   OPP_TYPE_LABELS_EN,
+  OPP_TYPE_LABELS_KI,
   applyStaticTranslations,
   getCachedTranslation,
   t,
-  translateToEnglish,
+  translateText,
 } from './i18n.js';
+import { createPixelSnow } from './pixel-snow.js';
 
 const THEMES = ['light', 'sepia', 'dark'];
 
@@ -193,6 +196,7 @@ const state = {
     layoutMode: 'bento',
     fontScale: 'normal',
     accentColor: 'indigo',
+    pixelSnow: true,
     language: 'es',
     serverUrl: DEFAULT_SERVER_URL,
     lastSyncAt: 0,
@@ -219,6 +223,8 @@ const els = {
   langToggleBtn: document.getElementById('langToggleBtn'),
   langCodeLabel: document.getElementById('langCodeLabel'),
   languageSelect: document.getElementById('languageSelect'),
+  pixelSnowToggle: document.getElementById('pixelSnowToggle'),
+  pixelSnowCanvas: document.getElementById('pixelSnowCanvas'),
   favoritesFilterBtn: document.getElementById('favoritesFilterBtn'),
   themeToggleBtn: document.getElementById('themeToggleBtn'),
   refreshBtn: document.getElementById('refreshBtn'),
@@ -255,6 +261,8 @@ const els = {
   modalMeta: document.getElementById('modalMeta'),
   modalBody: document.getElementById('modalBody'),
   modalFavBtn: document.getElementById('modalFavBtn'),
+  modalGoogleCalBtn: document.getElementById('modalGoogleCalBtn'),
+  modalIcsBtn: document.getElementById('modalIcsBtn'),
   modalOfficialLink: document.getElementById('modalOfficialLink'),
   settingsModal: document.getElementById('settingsModal'),
   closeSettingsBtn: document.getElementById('closeSettingsBtn'),
@@ -404,7 +412,7 @@ function applyFontScale(scale) {
   document.documentElement.setAttribute('data-font-scale', valid);
 }
 
-const ACCENT_COLORS = ['indigo', 'orange', 'emerald', 'rose'];
+const ACCENT_COLORS = ['indigo', 'orange', 'emerald', 'teal', 'rose'];
 
 function applyAccentColor(accent) {
   const valid = ACCENT_COLORS.includes(accent) ? accent : 'indigo';
@@ -422,8 +430,31 @@ function syncAccentSwitchUI(accent) {
   }
 }
 
+let pixelSnowController = null;
+
+function applyPixelSnow(enabled) {
+  const on = enabled !== false;
+  if (!pixelSnowController && els.pixelSnowCanvas) {
+    pixelSnowController = createPixelSnow(els.pixelSnowCanvas, {
+      pixelSize: 3,
+      density: 0.45,
+      speed: 1,
+      wind: 0.25,
+      sway: 0.5,
+      depth: 0.6,
+    });
+  }
+  if (!pixelSnowController) return;
+  if (on) pixelSnowController.start();
+  else pixelSnowController.stop();
+}
+
+function normalizeLang(lang) {
+  return lang === 'en' ? 'en' : lang === 'ki' ? 'ki' : 'es';
+}
+
 function applyLanguage(lang) {
-  const valid = lang === 'en' ? 'en' : 'es';
+  const valid = normalizeLang(lang);
   state.settings.language = valid;
   applyStaticTranslations(valid);
   if (els.langCodeLabel) {
@@ -432,21 +463,44 @@ function applyLanguage(lang) {
   if (els.languageSelect) {
     els.languageSelect.value = valid;
   }
+  updateSyncStatusLabel();
   renderDisciplineStrip();
   renderOppTypePills();
   renderLists();
 }
 
+function bindTranslatedText(el, rawText, lang) {
+  if (!el || !rawText) return;
+  const valid = normalizeLang(lang);
+  if (valid === 'es') {
+    el.textContent = rawText;
+    return;
+  }
+  const cached = getCachedTranslation(rawText, valid);
+  el.textContent = cached || rawText;
+  if (!cached) {
+    translateText(rawText, valid).then((tr) => {
+      if (state.settings.language === valid && el.isConnected && tr) {
+        el.textContent = tr;
+      }
+    });
+  }
+}
+
 function updateSyncStatusLabel() {
+  const lang = state.settings.language === 'en' ? 'en' : 'es';
   const { lastSyncAt, lastSyncStatus } = state.settings;
   if (lastSyncStatus === 'ok' && lastSyncAt) {
     const dt = new Date(lastSyncAt);
-    const hhmm = dt.toLocaleTimeString('es-EC', { hour: '2-digit', minute: '2-digit' });
-    els.syncStatus.textContent = `Musicantes · Actualizado ${hhmm}`;
+    const hhmm = dt.toLocaleTimeString(lang === 'en' ? 'en-US' : 'es-EC', {
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+    els.syncStatus.textContent = `Musicantes · ${t('updatedAt', lang)} ${hhmm}`;
   } else if (lastSyncStatus === 'offline') {
-    els.syncStatus.textContent = 'Musicantes · Modo sin conexión (caché local)';
+    els.syncStatus.textContent = t('offlineMode', lang);
   } else {
-    els.syncStatus.textContent = 'Musicantes · Catálogo cultural Ecuador';
+    els.syncStatus.textContent = t('catalogSub', lang);
   }
 }
 
@@ -459,12 +513,17 @@ function createEl(tag, className, text) {
 
 function renderDisciplineStrip() {
   els.disciplineStrip.innerHTML = '';
-  const lang = state.settings.language === 'en' ? 'en' : 'es';
+  const lang = normalizeLang(state.settings.language);
   for (const disc of DISCIPLINES) {
     const btn = createEl('button', `pill${state.discipline === disc.id ? ' active' : ''}`);
     btn.type = 'button';
     btn.appendChild(createDisciplineIconSpan(disc.id));
-    const label = lang === 'en' ? DISCIPLINE_LABELS_EN[disc.id] || disc.label : disc.label;
+    const label =
+      lang === 'en'
+        ? DISCIPLINE_LABELS_EN[disc.id] || disc.label
+        : lang === 'ki'
+          ? DISCIPLINE_LABELS_KI[disc.id] || disc.label
+          : disc.label;
     btn.appendChild(document.createTextNode(label));
     btn.addEventListener('click', () => {
       state.discipline = disc.id;
@@ -481,8 +540,15 @@ function renderDisciplineStrip() {
 
 function renderOppTypePills() {
   els.oppTypePills.innerHTML = '';
-  for (const t of OPPORTUNITY_TYPES) {
-    const btn = createEl('button', `pill${state.oppType === t.id ? ' active' : ''}`, t.label);
+  const lang = normalizeLang(state.settings.language);
+  for (const typeObj of OPPORTUNITY_TYPES) {
+    const label =
+      lang === 'en'
+        ? OPP_TYPE_LABELS_EN[typeObj.id] || typeObj.label
+        : lang === 'ki'
+          ? OPP_TYPE_LABELS_KI[typeObj.id] || typeObj.label
+          : typeObj.label;
+    const btn = createEl('button', `pill${state.oppType === typeObj.id ? ' active' : ''}`, label);
     btn.type = 'button';
     btn.addEventListener('click', () => {
       state.oppType = t.id;
@@ -520,8 +586,14 @@ function buildCard(item, kind) {
   const firstDisc = Array.isArray(item.disciplinas) && item.disciplinas[0];
   card.dataset.disc = firstDisc || 'general';
 
+  const lang = normalizeLang(state.settings.language);
   if (kind === 'oportunidades') {
-    const typeLabel = OPPORTUNITY_TYPE_LABELS[item.tipo] || 'Oportunidad';
+    const typeLabel =
+      (lang === 'en'
+        ? OPP_TYPE_LABELS_EN[item.tipo]
+        : lang === 'ki'
+          ? OPP_TYPE_LABELS_KI[item.tipo]
+          : OPPORTUNITY_TYPE_LABELS[item.tipo]) || 'Oportunidad';
     const typeBadge = createEl('span', 'badge badge-accent');
     typeBadge.appendChild(createDisciplineIconSpan(firstDisc || 'general'));
     typeBadge.appendChild(document.createTextNode(typeLabel));
@@ -546,9 +618,15 @@ function buildCard(item, kind) {
     }
   } else {
     if (firstDisc) {
+      const discLabel =
+        (lang === 'en'
+          ? DISCIPLINE_LABELS_EN[firstDisc]
+          : lang === 'ki'
+            ? DISCIPLINE_LABELS_KI[firstDisc]
+            : DISCIPLINE_LABELS[firstDisc]) || firstDisc;
       const discBadge = createEl('span', 'badge badge-accent');
       discBadge.appendChild(createDisciplineIconSpan(firstDisc));
-      discBadge.appendChild(document.createTextNode(DISCIPLINE_LABELS[firstDisc] || firstDisc));
+      discBadge.appendChild(document.createTextNode(discLabel));
       badges.appendChild(discBadge);
     }
     if (item.ciudad) {
@@ -560,26 +638,23 @@ function buildCard(item, kind) {
   top.appendChild(buildFavButton(item));
   card.appendChild(top);
 
-  const lang = state.settings.language === 'en' ? 'en' : 'es';
   const titleText =
     lang === 'en'
-      ? item.titulo_en || getCachedTranslation(item.titulo) || item.titulo
-      : item.titulo;
+      ? item.titulo_en || getCachedTranslation(item.titulo, 'en') || item.titulo
+      : lang === 'ki'
+        ? getCachedTranslation(item.titulo, 'ki') || item.titulo
+        : item.titulo;
   const titleEl = createEl('h3', 'card-title', titleText);
   card.appendChild(titleEl);
-  if (lang === 'en' && !item.titulo_en && !getCachedTranslation(item.titulo) && item.titulo) {
-    translateToEnglish(item.titulo).then((tr) => {
-      if (state.settings.language === 'en' && titleEl.isConnected && tr) {
-        titleEl.textContent = tr;
-      }
-    });
+  if (lang !== 'es' && !(lang === 'en' && item.titulo_en)) {
+    bindTranslatedText(titleEl, item.titulo, lang);
   }
 
   const metaParts = [];
   const sourceName = item.fuente || item.institucion;
-  if (sourceName) metaParts.push(`Fuente: ${sourceName}`);
+  if (sourceName) metaParts.push(`${t('sourcePrefix', lang)}: ${sourceName}`);
   if (kind === 'oportunidades' && item.fecha_cierre) {
-    metaParts.push(`Cierre: ${formatShortDate(item.fecha_cierre)}`);
+    metaParts.push(`${t('deadlinePrefix', lang)}: ${formatShortDate(item.fecha_cierre)}`);
   } else if (kind === 'agenda' && item.fecha_inicio) {
     metaParts.push(`${formatShortDate(item.fecha_inicio)}${item.hora ? ` · ${item.hora}` : ''}`);
   } else if (kind === 'noticias' && item.fecha) {
@@ -600,16 +675,14 @@ function buildCard(item, kind) {
   if (item.resumen) {
     const summaryText =
       lang === 'en'
-        ? item.resumen_en || getCachedTranslation(item.resumen) || item.resumen
-        : item.resumen;
+        ? item.resumen_en || getCachedTranslation(item.resumen, 'en') || item.resumen
+        : lang === 'ki'
+          ? getCachedTranslation(item.resumen, 'ki') || item.resumen
+          : item.resumen;
     const summaryEl = createEl('p', 'card-summary', summaryText);
     card.appendChild(summaryEl);
-    if (lang === 'en' && !item.resumen_en && !getCachedTranslation(item.resumen)) {
-      translateToEnglish(item.resumen).then((tr) => {
-        if (state.settings.language === 'en' && summaryEl.isConnected && tr) {
-          summaryEl.textContent = tr;
-        }
-      });
+    if (lang !== 'es' && !(lang === 'en' && item.resumen_en)) {
+      bindTranslatedText(summaryEl, item.resumen, lang);
     }
   }
 
@@ -625,6 +698,25 @@ function buildCard(item, kind) {
   detailBtn.type = 'button';
   detailBtn.addEventListener('click', () => openDetailModal(item, kind));
   btns.appendChild(detailBtn);
+
+  const gcalUrl = buildGoogleCalendarUrl(item);
+  if (els.modalGoogleCalBtn) {
+    if (gcalUrl) {
+      els.modalGoogleCalBtn.href = gcalUrl;
+      els.modalGoogleCalBtn.hidden = false;
+    } else {
+      els.modalGoogleCalBtn.hidden = true;
+    }
+  }
+  if (els.modalIcsBtn) {
+    if (item.fecha_inicio || item.fecha_cierre) {
+      els.modalIcsBtn.hidden = false;
+      els.modalIcsBtn.onclick = () => downloadIcsFile(`${item.id || 'evento'}.ics`, [item]);
+    } else {
+      els.modalIcsBtn.hidden = true;
+      els.modalIcsBtn.onclick = null;
+    }
+  }
 
   if (item.url_oficial) {
     const link = createEl('a', 'btn-primary', t('openOfficial', lang));
@@ -665,6 +757,93 @@ function renderOpportunities() {
   }
 }
 
+const PUBLIC_ICS_URL = 'https://pavelecKun.github.io/chrometools/radar-cultural-ec/data/agenda.ics';
+
+function toIcsDate(iso) {
+  return String(iso || '').replace(/-/g, '');
+}
+
+function addOneDayIso(iso) {
+  const [y, m, d] = String(iso).split('-').map(Number);
+  if (!y || !m || !d) return iso;
+  const dt = new Date(Date.UTC(y, m - 1, d + 1));
+  return dt.toISOString().slice(0, 10);
+}
+
+function escapeIcsText(val) {
+  return String(val || '')
+    .replace(/\\/g, '\\\\')
+    .replace(/\r?\n/g, ' ')
+    .replace(/,/g, '\\,')
+    .replace(/;/g, '\\;');
+}
+
+function buildIcsContent(evList) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Musicantes Ecuador//Radar Cultural EC//ES',
+    'CALSCALE:GREGORIAN',
+    'METHOD:PUBLISH',
+    'X-WR-CALNAME:Radar Cultural Ecuador — Musicantes',
+    'X-WR-TIMEZONE:America/Guayaquil',
+  ];
+  for (const ev of evList) {
+    const startIso = ev.fecha_inicio || ev.fecha_cierre;
+    if (!startIso || !/^\d{4}-\d{2}-\d{2}$/.test(startIso)) continue;
+    const endRaw = ev.fecha_cierre && /^\d{4}-\d{2}-\d{2}$/.test(ev.fecha_cierre) && ev.fecha_cierre >= startIso
+      ? ev.fecha_cierre
+      : startIso;
+    const endExclusive = addOneDayIso(endRaw);
+    const location = [ev.lugar, ev.ciudad].filter(Boolean).join(' · ');
+    const desc = [ev.institucion, ev.hora, ev.precio, ev.resumen, ev.url_oficial].filter(Boolean).join(' | ');
+    lines.push(
+      'BEGIN:VEVENT',
+      `UID:${ev.id || `${startIso}-${Math.random().toString(36).slice(2, 8)}`}@musicantesec.com`,
+      `DTSTAMP:${stamp}`,
+      `DTSTART;VALUE=DATE:${toIcsDate(startIso)}`,
+      `DTEND;VALUE=DATE:${toIcsDate(endExclusive)}`,
+      `SUMMARY:${escapeIcsText(ev.titulo || 'Evento cultural')}`,
+      ...(location ? [`LOCATION:${escapeIcsText(location)}`] : []),
+      ...(desc ? [`DESCRIPTION:${escapeIcsText(desc)}`] : []),
+      ...(ev.url_oficial ? [`URL:${ev.url_oficial}`] : []),
+      'END:VEVENT'
+    );
+  }
+  lines.push('END:VCALENDAR');
+  return `${lines.join('\r\n')}\r\n`;
+}
+
+function downloadIcsFile(filename, evList) {
+  const blob = new Blob([buildIcsContent(evList)], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function buildGoogleCalendarUrl(item) {
+  const startIso = item.fecha_inicio || item.fecha_cierre;
+  if (!startIso) return null;
+  const endRaw = item.fecha_cierre && item.fecha_cierre >= startIso ? item.fecha_cierre : startIso;
+  const dates = `${toIcsDate(startIso)}/${toIcsDate(addOneDayIso(endRaw))}`;
+  const details = [item.institucion, item.hora, item.resumen, item.url_oficial].filter(Boolean).join('\n');
+  const location = [item.lugar, item.ciudad].filter(Boolean).join(', ');
+  const params = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: item.titulo || 'Evento cultural',
+    dates,
+    details,
+    location,
+  });
+  return `https://calendar.google.com/calendar/render?${params.toString()}`;
+}
+
 function toIsoDay(year, monthZeroBased, day) {
   const mm = String(monthZeroBased + 1).padStart(2, '0');
   const dd = String(day).padStart(2, '0');
@@ -683,17 +862,21 @@ function renderAgendaCalendar(items) {
   if (!cal) return;
   cal.innerHTML = '';
 
+  const lang = state.settings.language === 'en' ? 'en' : 'es';
   const year = state.calendarYear;
   const month = state.calendarMonth;
   const firstDay = new Date(year, month, 1);
   const daysInMonth = new Date(year, month + 1, 0).getDate();
   const startOffset = (firstDay.getDay() + 6) % 7; // Lunes = 0
 
-  const monthLabel = firstDay.toLocaleDateString('es-EC', { month: 'long', year: 'numeric' });
+  const monthLabel = firstDay.toLocaleDateString(lang === 'en' ? 'en-US' : 'es-EC', {
+    month: 'long',
+    year: 'numeric',
+  });
   const nav = createEl('div', 'calendar-nav');
   const prevBtn = createEl('button', 'icon-btn cal-nav-btn', '‹');
   prevBtn.type = 'button';
-  prevBtn.setAttribute('aria-label', 'Mes anterior');
+  prevBtn.setAttribute('aria-label', lang === 'en' ? 'Previous month' : 'Mes anterior');
   prevBtn.addEventListener('click', () => {
     const d = new Date(year, month - 1, 1);
     state.calendarYear = d.getFullYear();
@@ -704,7 +887,7 @@ function renderAgendaCalendar(items) {
 
   const title = createEl('span', 'calendar-month-label', monthLabel);
 
-  const todayBtn = createEl('button', 'btn-secondary cal-today-btn', 'Hoy');
+  const todayBtn = createEl('button', 'btn-secondary cal-today-btn', t('todayLabel', lang));
   todayBtn.type = 'button';
   todayBtn.addEventListener('click', () => {
     const now = new Date();
@@ -726,6 +909,31 @@ function renderAgendaCalendar(items) {
   });
 
   const rightNav = createEl('div', 'cal-nav-actions');
+  const subIcsBtn = createEl('button', 'btn-secondary cal-today-btn', 'URL .ics');
+  subIcsBtn.type = 'button';
+  subIcsBtn.title = `Copiar enlace de suscripción .ics para Google Calendar / teléfono (${PUBLIC_ICS_URL})`;
+  subIcsBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(PUBLIC_ICS_URL);
+      subIcsBtn.textContent = lang === 'en' ? 'URL copied!' : '¡URL copiada!';
+    } catch {
+      downloadIcsFile('radar-cultural-ec-agenda.ics', items);
+      subIcsBtn.textContent = '.ics ↓';
+    }
+    setTimeout(() => {
+      subIcsBtn.textContent = 'URL .ics';
+    }, 2200);
+  });
+
+  const dlIcsBtn = createEl('button', 'btn-secondary cal-today-btn', '.ics ↓');
+  dlIcsBtn.type = 'button';
+  dlIcsBtn.title = lang === 'en' ? 'Download calendar .ics file' : 'Descargar calendario .ics';
+  dlIcsBtn.addEventListener('click', () => {
+    downloadIcsFile('radar-cultural-ec-agenda.ics', items);
+  });
+
+  rightNav.appendChild(subIcsBtn);
+  rightNav.appendChild(dlIcsBtn);
   rightNav.appendChild(todayBtn);
   rightNav.appendChild(prevBtn);
   rightNav.appendChild(nextBtn);
@@ -733,8 +941,12 @@ function renderAgendaCalendar(items) {
   nav.appendChild(rightNav);
   cal.appendChild(nav);
 
+  const weekdays =
+    lang === 'en'
+      ? ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+      : ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'];
   const grid = createEl('div', 'calendar-grid');
-  for (const wd of ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom']) {
+  for (const wd of weekdays) {
     grid.appendChild(createEl('div', 'cal-weekday', wd));
   }
 
@@ -867,21 +1079,19 @@ function renderAgendaTimeline(items) {
     state.timelineSelectedId = datedItems[0].id;
   }
 
-  // Header con título + Zoom Semanas / Meses
+  const lang = state.settings.language === 'en' ? 'en' : 'es';
   const header = createEl('div', 'tl-header');
   const headLeft = createEl('div', 'tl-head-copy');
-  headLeft.appendChild(createEl('h3', 'tl-title', 'Línea de tiempo cultural'));
-  headLeft.appendChild(
-    createEl('p', 'tl-sub', 'Temporada Nov 2026 – Feb 2027 · Orquestas, museos y admisiones')
-  );
+  headLeft.appendChild(createEl('h3', 'tl-title', t('tlTitle', lang)));
+  headLeft.appendChild(createEl('p', 'tl-sub', t('tlSubtitle', lang)));
 
   const zoomGroup = createEl('div', 'tl-zoom-group');
   zoomGroup.setAttribute('role', 'radiogroup');
-  zoomGroup.setAttribute('aria-label', 'Escala de tiempo');
+  zoomGroup.setAttribute('aria-label', lang === 'en' ? 'Time scale' : 'Escala de tiempo');
   for (const opt of [
-    { id: 'days', label: 'Días' },
-    { id: 'weeks', label: 'Semanas' },
-    { id: 'months', label: 'Meses' },
+    { id: 'days', label: t('tlZoomDays', lang) },
+    { id: 'weeks', label: t('tlZoomWeeks', lang) },
+    { id: 'months', label: t('tlZoomMonths', lang) },
   ]) {
     const zBtn = createEl(
       'button',
@@ -934,12 +1144,13 @@ function renderAgendaTimeline(items) {
   // Columna izquierda de nombres + área de barras
   const body = createEl('div', 'tl-body');
   const leftCol = createEl('div', 'tl-left-col');
-  leftCol.appendChild(createEl('div', 'tl-col-head', 'Evento / Institución'));
+  leftCol.appendChild(createEl('div', 'tl-col-head', t('tlColHead', lang)));
 
   const rightCol = createEl('div', 'tl-right-col');
   const scaleHead = createEl('div', 'tl-scale-head');
   scaleHead.style.gridTemplateColumns = `repeat(${SPAN_WEEKS}, minmax(0, 1fr))`;
 
+  const dateLoc = lang === 'en' ? 'en-US' : 'es-EC';
   for (let i = 0; i < SPAN_WEEKS; i++) {
     const dt = new Date(TIMELINE_START.getTime() + i * MS_WEEK);
     const endDt = new Date(dt.getTime() + 6 * MS_DAY);
@@ -947,11 +1158,11 @@ function renderAgendaTimeline(items) {
     const isMonthStart = !prev || prev.getMonth() !== dt.getMonth();
     const label =
       state.timelineZoom === 'days'
-        ? `${dt.toLocaleDateString('es-EC', { day: 'numeric', month: 'short' })} – ${endDt.toLocaleDateString('es-EC', { day: 'numeric' })}`
+        ? `${dt.toLocaleDateString(dateLoc, { day: 'numeric', month: 'short' })} – ${endDt.toLocaleDateString(dateLoc, { day: 'numeric' })}`
         : state.timelineZoom === 'weeks'
-          ? dt.toLocaleDateString('es-EC', { day: 'numeric', month: 'short' })
+          ? dt.toLocaleDateString(dateLoc, { day: 'numeric', month: 'short' })
           : isMonthStart
-            ? dt.toLocaleDateString('es-EC', { month: 'short', year: '2-digit' })
+            ? dt.toLocaleDateString(dateLoc, { month: 'short', year: '2-digit' })
             : '';
     const cell = createEl('div', 'tl-scale-cell');
     cell.appendChild(createEl('span', 'tl-scale-label', label));
@@ -979,9 +1190,16 @@ function renderAgendaTimeline(items) {
     const detailTop = createEl('div', 'tl-detail-top');
     const detailTitleWrap = createEl('div', 'tl-detail-title-wrap');
     detailTitleWrap.appendChild(createEl('span', `tl-dot tl-accent-${active.accent}`));
-    detailTitleWrap.appendChild(createEl('h4', 'tl-detail-title', active.title));
+    const detTitleEl = createEl('h4', 'tl-detail-title', active.title);
+    bindTranslatedText(detTitleEl, active.title, lang);
+    detailTitleWrap.appendChild(detTitleEl);
     detailTop.appendChild(detailTitleWrap);
-    detailTop.appendChild(createEl('span', 'badge', active.status));
+    const statusMap = {
+      'En curso': t('ongoing', lang),
+      Finalizado: t('ended', lang),
+      Próximo: t('upcoming', lang),
+    };
+    detailTop.appendChild(createEl('span', 'badge', statusMap[active.status] || active.status));
     detailSlot.appendChild(detailTop);
 
     const detailGrid = createEl('div', 'tl-detail-grid');
@@ -991,7 +1209,9 @@ function renderAgendaTimeline(items) {
       createEl(
         'span',
         'tl-detail-meta',
-        active.daysCount === 1 ? '1 día' : `${active.daysCount} días`
+        active.daysCount === 1
+          ? `1 ${t('daySingular', lang)}`
+          : `${active.daysCount} ${t('dayPlural', lang)}`
       )
     );
     if (active.raw?.hora) {
@@ -1003,14 +1223,14 @@ function renderAgendaTimeline(items) {
     detailSlot.appendChild(detailGrid);
 
     if (active.raw?.resumen) {
-      detailSlot.appendChild(createEl('p', 'tl-detail-summary', active.raw.resumen));
+      const detSumEl = createEl('p', 'tl-detail-summary', active.raw.resumen);
+      bindTranslatedText(detSumEl, active.raw.resumen, lang);
+      detailSlot.appendChild(detSumEl);
     }
 
     const detailActions = createEl('div', 'tl-detail-actions');
-    detailActions.appendChild(
-      createEl('span', 'tl-detail-hint', 'Doble clic en un evento para abrir el pop-up')
-    );
-    const openBtn = createEl('button', 'btn-primary', 'Leer más y audio');
+    detailActions.appendChild(createEl('span', 'tl-detail-hint', t('tlHint', lang)));
+    const openBtn = createEl('button', 'btn-primary', t('readMoreAudio', lang));
     openBtn.type = 'button';
     openBtn.addEventListener('click', () => openDetailModal(active.raw, 'agenda'));
     detailActions.appendChild(openBtn);
@@ -1045,7 +1265,9 @@ function renderAgendaTimeline(items) {
     rowEls.set(item.id, rowLabel);
     const titleRow = createEl('div', 'tl-row-title-wrap');
     titleRow.appendChild(createEl('span', `tl-dot tl-accent-${item.accent}`));
-    titleRow.appendChild(createEl('span', 'tl-row-title', item.title));
+    const rowTitleEl = createEl('span', 'tl-row-title', item.title);
+    bindTranslatedText(rowTitleEl, item.title, lang);
+    titleRow.appendChild(rowTitleEl);
     rowLabel.appendChild(titleRow);
 
     const ownerRow = createEl('div', 'tl-row-owner');
@@ -1072,7 +1294,9 @@ function renderAgendaTimeline(items) {
     const fill = createEl('span', 'tl-bar-fill');
     fill.style.width = `${item.progress}%`;
     bar.appendChild(fill);
-    bar.appendChild(createEl('span', 'tl-bar-text', item.title));
+    const barTextEl = createEl('span', 'tl-bar-text', item.title);
+    bindTranslatedText(barTextEl, item.title, lang);
+    bar.appendChild(barTextEl);
     if (item.milestone) {
       bar.appendChild(createEl('span', 'tl-milestone-diamond'));
     }
@@ -1105,7 +1329,7 @@ function renderAgendaTimeline(items) {
   if (todayOffset >= 0 && todayOffset <= SPAN_WEEKS) {
     const marker = createEl('div', 'tl-today-line');
     marker.style.left = `${(todayOffset / SPAN_WEEKS) * 100}%`;
-    marker.appendChild(createEl('span', 'tl-today-pill', 'Hoy'));
+    marker.appendChild(createEl('span', 'tl-today-pill', t('todayLabel', lang)));
     tracks.appendChild(marker);
   }
 
@@ -1126,10 +1350,41 @@ function renderAgendaTimeline(items) {
 }
 
 function updateHomeBentoCounts() {
+  const lang = normalizeLang(state.settings.language);
   const agCount = (state.feed.agenda || []).length;
   const oppCount = (state.feed.oportunidades || []).length;
   const newsCount = (state.feed.noticias || []).length;
   const srvCount = (state.feed.servicios || []).length;
+
+  if (lang === 'ki') {
+    if (els.bentoStatAgenda) els.bentoStatAgenda.textContent = `${agCount} ruraykuna`;
+    if (els.bentoStatOpps) els.bentoStatOpps.textContent = `${oppCount} yanapaykuna`;
+    if (els.bentoStatServices) els.bentoStatServices.textContent = `${srvCount} yachaywasikuna`;
+    if (els.bentoCountAgenda) {
+      els.bentoCountAgenda.textContent = `${agCount} ruraykuna · Pachakuyuk, pacha ñan`;
+    }
+    if (els.bentoCountOpps) els.bentoCountOpps.textContent = `${oppCount} kayaykuna`;
+    if (els.bentoCountNoticias) els.bentoCountNoticias.textContent = `${newsCount} willaykuna`;
+    if (els.bentoCountServicios) {
+      els.bentoCountServicios.textContent = `${srvCount} hatun yachaywasikuna, taki wasikuna`;
+    }
+    return;
+  }
+
+  if (lang === 'en') {
+    if (els.bentoStatAgenda) els.bentoStatAgenda.textContent = `${agCount} events`;
+    if (els.bentoStatOpps) els.bentoStatOpps.textContent = `${oppCount} grants & funds`;
+    if (els.bentoStatServices) els.bentoStatServices.textContent = `${srvCount} institutions`;
+    if (els.bentoCountAgenda) {
+      els.bentoCountAgenda.textContent = `${agCount} events · Calendar & timeline`;
+    }
+    if (els.bentoCountOpps) els.bentoCountOpps.textContent = `${oppCount} open calls`;
+    if (els.bentoCountNoticias) els.bentoCountNoticias.textContent = `${newsCount} cultural articles`;
+    if (els.bentoCountServicios) {
+      els.bentoCountServicios.textContent = `${srvCount} universities, conservatories & academies`;
+    }
+    return;
+  }
 
   if (els.bentoStatAgenda) els.bentoStatAgenda.textContent = `${agCount} eventos`;
   if (els.bentoStatOpps) els.bentoStatOpps.textContent = `${oppCount} becas y fondos`;
@@ -1158,15 +1413,16 @@ function setActiveTab(tabId) {
 }
 
 function renderMainSection() {
+  const lang = state.settings.language === 'en' ? 'en' : 'es';
   const activeKey = state.activeTab;
 
   const titles = {
-    noticias: 'Noticias Culturales',
-    agenda: 'Agenda y Eventos',
-    servicios: 'Servicios y Oferta Académica',
+    noticias: t('tabNoticias', lang),
+    agenda: t('tabAgenda', lang),
+    servicios: t('tabServicios', lang),
   };
 
-  els.mainSectionTitle.textContent = titles[activeKey] || 'Agenda y Eventos';
+  els.mainSectionTitle.textContent = titles[activeKey] || t('tabAgenda', lang);
 
   const items = filterGenericItems(state.feed[activeKey] || [], {
     query: state.query,
@@ -1283,25 +1539,33 @@ function updateModalFavButton(itemId) {
 
 function openDetailModal(item, kind) {
   state.activeDetailItem = item;
-  const lang = state.settings.language === 'en' ? 'en' : 'es';
+  const lang = normalizeLang(state.settings.language);
   const badgeText =
     kind === 'oportunidades'
-      ? (lang === 'en' ? OPP_TYPE_LABELS_EN[item.tipo] : OPPORTUNITY_TYPE_LABELS[item.tipo]) || 'Oportunidad'
+      ? (lang === 'en'
+          ? OPP_TYPE_LABELS_EN[item.tipo]
+          : lang === 'ki'
+            ? OPP_TYPE_LABELS_KI[item.tipo]
+            : OPPORTUNITY_TYPE_LABELS[item.tipo]) || 'Oportunidad'
       : (item.disciplinas || [])
-          .map((d) => (lang === 'en' ? DISCIPLINE_LABELS_EN[d] : DISCIPLINE_LABELS[d]) || d)
+          .map((d) =>
+            (lang === 'en'
+              ? DISCIPLINE_LABELS_EN[d]
+              : lang === 'ki'
+                ? DISCIPLINE_LABELS_KI[d]
+                : DISCIPLINE_LABELS[d]) || d
+          )
           .join(' · ') || 'Cultura';
 
   els.modalBadge.textContent = badgeText;
   els.modalTitle.textContent =
     lang === 'en'
-      ? item.titulo_en || getCachedTranslation(item.titulo) || item.titulo
-      : item.titulo;
-  if (lang === 'en' && !item.titulo_en && !getCachedTranslation(item.titulo) && item.titulo) {
-    translateToEnglish(item.titulo).then((tr) => {
-      if (state.settings.language === 'en' && state.activeDetailItem?.id === item.id && tr) {
-        els.modalTitle.textContent = tr;
-      }
-    });
+      ? item.titulo_en || getCachedTranslation(item.titulo, 'en') || item.titulo
+      : lang === 'ki'
+        ? getCachedTranslation(item.titulo, 'ki') || item.titulo
+        : item.titulo;
+  if (lang !== 'es' && !(lang === 'en' && item.titulo_en)) {
+    bindTranslatedText(els.modalTitle, item.titulo, lang);
   }
 
   const meta = [item.institucion || item.fuente, item.ciudad, item.lugar]
@@ -1331,16 +1595,12 @@ function openDetailModal(item, kind) {
   els.modalBody.innerHTML = '';
   const paraElements = [];
   for (const para of bodyParagraphs) {
-    const initialText = lang === 'en' ? getCachedTranslation(para) || para : para;
+    const initialText = lang !== 'es' ? getCachedTranslation(para, lang) || para : para;
     const pEl = createEl('p', 'modal-para', initialText);
     els.modalBody.appendChild(pEl);
     paraElements.push(pEl);
-    if (lang === 'en' && !getCachedTranslation(para)) {
-      translateToEnglish(para).then((tr) => {
-        if (state.settings.language === 'en' && state.activeDetailItem?.id === item.id && pEl.isConnected && tr) {
-          pEl.textContent = tr;
-        }
-      });
+    if (lang !== 'es' && !getCachedTranslation(para, lang)) {
+      bindTranslatedText(pEl, para, lang);
     }
   }
   const engine = ensureTtsEngine();
@@ -1348,6 +1608,25 @@ function openDetailModal(item, kind) {
     engine.setBlocks([els.modalTitle, ...paraElements]);
   }
   updateModalFavButton(item.id);
+
+  const gcalUrl = buildGoogleCalendarUrl(item);
+  if (els.modalGoogleCalBtn) {
+    if (gcalUrl) {
+      els.modalGoogleCalBtn.href = gcalUrl;
+      els.modalGoogleCalBtn.hidden = false;
+    } else {
+      els.modalGoogleCalBtn.hidden = true;
+    }
+  }
+  if (els.modalIcsBtn) {
+    if (item.fecha_inicio || item.fecha_cierre) {
+      els.modalIcsBtn.hidden = false;
+      els.modalIcsBtn.onclick = () => downloadIcsFile(`${item.id || 'evento'}.ics`, [item]);
+    } else {
+      els.modalIcsBtn.hidden = true;
+      els.modalIcsBtn.onclick = null;
+    }
+  }
 
   if (item.url_oficial) {
     els.modalOfficialLink.href = item.url_oficial;
@@ -1382,7 +1661,26 @@ function renderCreditsSources() {
       if (!name) continue;
       let domain = '';
       try {
-        if (item.url_oficial) {
+        const gcalUrl = buildGoogleCalendarUrl(item);
+  if (els.modalGoogleCalBtn) {
+    if (gcalUrl) {
+      els.modalGoogleCalBtn.href = gcalUrl;
+      els.modalGoogleCalBtn.hidden = false;
+    } else {
+      els.modalGoogleCalBtn.hidden = true;
+    }
+  }
+  if (els.modalIcsBtn) {
+    if (item.fecha_inicio || item.fecha_cierre) {
+      els.modalIcsBtn.hidden = false;
+      els.modalIcsBtn.onclick = () => downloadIcsFile(`${item.id || 'evento'}.ics`, [item]);
+    } else {
+      els.modalIcsBtn.hidden = true;
+      els.modalIcsBtn.onclick = null;
+    }
+  }
+
+  if (item.url_oficial) {
           domain = new URL(item.url_oficial).hostname.replace(/^www\./, '');
         }
       } catch {
@@ -1501,7 +1799,9 @@ function bindEvents() {
   });
 
   els.langToggleBtn?.addEventListener('click', async () => {
-    const nextLang = state.settings.language === 'en' ? 'es' : 'en';
+    const order = ['es', 'en', 'ki'];
+    const idx = order.indexOf(normalizeLang(state.settings.language));
+    const nextLang = order[(idx + 1) % order.length];
     state.settings = await saveSettings({ language: nextLang });
     applyLanguage(nextLang);
   });
@@ -1516,6 +1816,9 @@ function bindEvents() {
     }
     if (els.languageSelect) {
       els.languageSelect.value = state.settings.language || 'es';
+    }
+    if (els.pixelSnowToggle) {
+      els.pixelSnowToggle.checked = state.settings.pixelSnow !== false;
     }
     syncAccentSwitchUI(state.settings.accentColor || 'indigo');
     els.serverUrlInput.value = state.settings.serverUrl || DEFAULT_SERVER_URL;
@@ -1546,6 +1849,8 @@ function bindEvents() {
     if (els.layoutModeSelect) els.layoutModeSelect.value = 'bento';
     if (els.fontScaleSelect) els.fontScaleSelect.value = 'normal';
     if (els.languageSelect) els.languageSelect.value = 'es';
+    if (els.pixelSnowToggle) els.pixelSnowToggle.checked = true;
+    applyPixelSnow(true);
     applyAccentColor('indigo');
     syncAccentSwitchUI('indigo');
     els.serverUrlInput.value = DEFAULT_SERVER_URL;
@@ -1558,12 +1863,22 @@ function bindEvents() {
       els.fontScaleSelect?.value === 'large' || els.fontScaleSelect?.value === 'xlarge'
         ? els.fontScaleSelect.value
         : 'normal';
-    const language = els.languageSelect?.value === 'en' ? 'en' : 'es';
+    const language = normalizeLang(els.languageSelect?.value);
+    const pixelSnow = els.pixelSnowToggle ? Boolean(els.pixelSnowToggle.checked) : true;
     const activeAccentBtn = els.accentSwitchGroup?.querySelector('.accent-switch-btn.active');
     const accentColor = applyAccentColor(activeAccentBtn?.dataset.accent || 'indigo');
     const url = els.serverUrlInput.value.trim() || DEFAULT_SERVER_URL;
-    state.settings = await saveSettings({ openMode, layoutMode, fontScale, accentColor, language, serverUrl: url });
+    state.settings = await saveSettings({
+      openMode,
+      layoutMode,
+      fontScale,
+      accentColor,
+      pixelSnow,
+      language,
+      serverUrl: url,
+    });
     applyFontScale(fontScale);
+    applyPixelSnow(pixelSnow);
     applyLanguage(language);
     if (layoutMode === 'bento' && state.activeTab === 'agenda') {
       // Mantiene la vista actual sin saltos bruscos
@@ -1707,6 +2022,7 @@ async function init() {
   applyTheme(settings.theme);
   applyFontScale(settings.fontScale);
   applyAccentColor(settings.accentColor);
+  applyPixelSnow(settings.pixelSnow);
   applyLanguage(settings.language);
   updateSyncStatusLabel();
   bindEvents();

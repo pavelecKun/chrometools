@@ -202,10 +202,17 @@ test('submitSuggestion validates input locally and posts JSON to Musicantes endp
   assert.equal(capturedBody.ciudad, 'Quito');
 });
 
-test('i18n translates UI keys cleanly between ES and EN', async () => {
-  const { t, DISCIPLINE_LABELS_EN } = await import('../app/i18n.js');
+test('i18n translates UI keys cleanly between ES, EN and KI', async () => {
+  const { t, DISCIPLINE_LABELS_EN, DISCIPLINE_LABELS_KI } = await import('../app/i18n.js');
+  const { normalizeSouthernQuechuaToKichwaEC, applyEcuadorianKichwaGlossary } = await import(
+    '../app/kichwa-translator.js'
+  );
   assert.equal(t('tabHome', 'es'), 'Inicio');
   assert.equal(t('tabHome', 'en'), 'Home');
+  assert.equal(t('tabHome', 'ki'), 'Kallari');
   assert.equal(t('tabAgenda', 'en'), 'Agenda & Events');
   assert.equal(DISCIPLINE_LABELS_EN.musica, 'Music');
+  assert.equal(DISCIPLINE_LABELS_KI.musica, 'Taki');
+  assert.equal(normalizeSouthernQuechuaToKichwaEC("llapa sumaq qillqa musuq"), "tukuy sumak killka mushuk");
+  assert.match(applyEcuadorianKichwaGlossary("Orquesta Sinfónica en concierto"), /Hatun Taki Tantanakuy/);
 });

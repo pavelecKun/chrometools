@@ -8,13 +8,14 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <canvas id="pixelSnowCanvas" class="pixel-snow-canvas" aria-hidden="true"></canvas>
   <div class="app-shell">
     <div class="sticky-chrome">
       <header class="topbar">
         <div class="brand">
           <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="brand-logo" width="30" height="30" />
           <div class="brand-text">
-            <span class="brand-title">Radar Cultural EC</span>
+            <span class="brand-title" data-i18n="brandTitle">Radar Cultural EC</span>
             <span class="brand-sub" id="syncStatus">Musicantes · Catálogo cultural</span>
           </div>
         </div>
@@ -259,6 +260,8 @@
       <div class="modal-body" id="modalBody"></div>
       <div class="modal-footer">
         <button type="button" class="btn-secondary" id="modalFavBtn">Guardar</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modalGoogleCalBtn" hidden>+ Google Calendar</a>
+        <button type="button" class="btn-secondary" id="modalIcsBtn" hidden>Descargar .ics</button>
         <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalOfficialLink">
           Ir a la fuente oficial
         </a>
@@ -314,6 +317,10 @@
           <span class="accent-swatch swatch-emerald" aria-hidden="true"></span>
           <span>Verde</span>
         </button>
+        <button type="button" class="accent-switch-btn" data-accent="teal" role="radio" aria-checked="false">
+          <span class="accent-swatch swatch-teal" aria-hidden="true"></span>
+          <span>Turquesa</span>
+        </button>
         <button type="button" class="accent-switch-btn" data-accent="rose" role="radio" aria-checked="false">
           <span class="accent-swatch swatch-rose" aria-hidden="true"></span>
           <span>Magenta</span>
@@ -323,8 +330,14 @@
       <span class="field-label" data-i18n="settingsLanguage">Idioma / Language</span>
       <select id="languageSelect" class="city-select">
         <option value="es">Español (predeterminado)</option>
-        <option value="en">English (Auto-translated)</option>
+        <option value="en">English (Culture Spotlight EC)</option>
+        <option value="ki">Kichwa (Runa Shimi — Ecuador)</option>
       </select>
+
+      <label class="toggle-row" for="pixelSnowToggle">
+        <input type="checkbox" id="pixelSnowToggle" checked />
+        <span data-i18n="settingsPixelSnow">Fondo de nieve pixelada (Pixel Snow)</span>
+      </label>
 
       <label class="field-label" for="serverUrlInput" data-i18n="settingsEndpoint">Endpoint JSON de datos</label>
       <input type="url" id="serverUrlInput" class="search-input" placeholder="https://paveleckun.github.io/chrometools/radar-cultural-ec/data/feed.json" />

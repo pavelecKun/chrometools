@@ -1,3 +1,8 @@
+import {
+  applyEcuadorianKichwaGlossary,
+  normalizeSouthernQuechuaToKichwaEC,
+} from './kichwa-translator.js';
+
 export const UI_STRINGS = {
   es: {
     brandTitle: 'Radar Cultural EC',
@@ -32,6 +37,7 @@ export const UI_STRINGS = {
     settingsFontScale: 'Tamaño de texto',
     settingsAccentColor: 'Color de énfasis',
     settingsLanguage: 'Idioma / Language',
+    settingsPixelSnow: 'Fondo de nieve pixelada (Pixel Snow)',
     settingsEndpoint: 'Endpoint JSON de datos',
     settingsSendSug: 'Enviar sugerencia',
     settingsReset: 'Restablecer',
@@ -53,9 +59,20 @@ export const UI_STRINGS = {
     tlZoomWeeks: 'Semanas',
     tlZoomMonths: 'Meses',
     tlHint: 'Doble clic en un evento para abrir el pop-up',
+    todayLabel: 'Hoy',
+    ongoing: 'En curso',
+    ended: 'Finalizado',
+    upcoming: 'Próximo',
+    daySingular: 'día',
+    dayPlural: 'días',
+    sourcePrefix: 'Fuente',
+    deadlinePrefix: 'Cierre',
+    updatedAt: 'Actualizado',
+    offlineMode: 'Musicantes · Modo sin conexión (caché local)',
+    catalogSub: 'Musicantes · Catálogo cultural Ecuador',
   },
   en: {
-    brandTitle: 'Radar Cultural EC',
+    brandTitle: 'Culture Spotlight EC',
     brandSubSeed: 'Musicantes · Cultural Directory',
     tabHome: 'Home',
     tabAgenda: 'Agenda & Events',
@@ -87,6 +104,7 @@ export const UI_STRINGS = {
     settingsFontScale: 'Text size',
     settingsAccentColor: 'Accent color',
     settingsLanguage: 'Language / Idioma',
+    settingsPixelSnow: 'Pixel Snow background',
     settingsEndpoint: 'JSON data endpoint',
     settingsSendSug: 'Send suggestion',
     settingsReset: 'Reset',
@@ -108,6 +126,84 @@ export const UI_STRINGS = {
     tlZoomWeeks: 'Weeks',
     tlZoomMonths: 'Months',
     tlHint: 'Double-click any event to open the full details',
+    todayLabel: 'Today',
+    ongoing: 'Ongoing',
+    ended: 'Ended',
+    upcoming: 'Upcoming',
+    daySingular: 'day',
+    dayPlural: 'days',
+    sourcePrefix: 'Source',
+    deadlinePrefix: 'Deadline',
+    updatedAt: 'Updated',
+    offlineMode: 'Musicantes · Offline mode (local cache)',
+    catalogSub: 'Musicantes · Ecuador Cultural Directory',
+  },
+  ki: {
+    brandTitle: 'Kawsay Rikuchik EC',
+    brandSubSeed: 'Musicantes · Kawsay Willaykuna',
+    tabHome: 'Kallari',
+    tabAgenda: 'Ruraykuna',
+    tabOpps: 'Kullki Yanapay',
+    tabNoticias: 'Willaykuna',
+    tabServicios: 'Yachaywasikuna',
+    savedBtn: 'Waqaychashka',
+    searchPlaceholder: 'Maskana: taki, aranway, yachay, Quito',
+    cityAll: 'Tukuy Ecuador',
+    cityNacional: 'Tukuy Mamallakta',
+    cityInternacional: 'Shuk Mamallaktakuna',
+    bentoHeroTitle: 'Ecuador kawsay, yanapaykuna, ruraykunapash shuk kuskapilla.',
+    bentoHeroSub: 'Hatun taki tantanakuykuna, ñawpa wasikuna, kullki yanapaykuna, hatun yachaywasikunapash.',
+    bentoAgendaPill: 'Ruraykuna',
+    bentoOppsPill: 'Kullki Yanapay',
+    bentoNewsPill: 'Willaykuna',
+    bentoServicesPill: 'Yachaywasikuna',
+    bentoSuggestKicker: 'Shuk ruray illanchu?',
+    bentoSuggestPill: 'Willayta kachana',
+    oppsTitle: 'Yachay Yanapaykuna, Hatun Yachay, Kullkipash',
+    viewCalendar: 'Pachakuyuk',
+    viewTimeline: 'Pacha Ñan',
+    viewList: 'Shutikuna',
+    settingsBadge: 'Musicantes · Allichiy',
+    settingsTitle: 'Allichiykuna',
+    settingsSubtitle: 'Panka rikuyta, shimita, tullputapash akllay',
+    settingsOpenMode: 'Paskana rikuy',
+    settingsLayoutMode: 'Panka churay',
+    settingsFontScale: 'Killka hatun kay',
+    settingsAccentColor: 'Tullpu akllay',
+    settingsLanguage: 'Shimi / Idioma / Language',
+    settingsPixelSnow: 'Rasu urmay rikuy (Pixel Snow)',
+    settingsEndpoint: 'Willay JSON kuskamanta',
+    settingsSendSug: 'Willayta kachana',
+    settingsReset: 'Kallariyman kutichiy',
+    settingsSave: 'Waqaychay',
+    footerMadeWith: 'Kuyaywan rurashka',
+    footerIn: 'kaypi',
+    footerCredits: 'Pukyu willaykuna',
+    footerSuggest: 'Willayta kachana',
+    readMoreAudio: 'Aswan killkana · Uyana',
+    saveItem: 'Waqaychay',
+    savedItem: 'Waqaychashka',
+    openOfficial: 'Pukyu pankata paskay',
+    listenArticle: 'Uyana',
+    stopAudio: 'Sakiy',
+    tlTitle: 'Kawsay Pacha Ñan',
+    tlSubtitle: 'Nov 2026 – Feb 2027 · Taki tantanakuykuna, ñawpa wasikunapash',
+    tlColHead: 'Ruray / Yachaywasi',
+    tlZoomDays: 'Punchakuna',
+    tlZoomWeeks: 'Chunkakuna',
+    tlZoomMonths: 'Killakuna',
+    tlHint: 'Ishkay kutin ñitiy tukuy willayta rikunkapak',
+    todayLabel: 'Kunan',
+    ongoing: 'Kallarinmi',
+    ended: 'Tukushka',
+    upcoming: 'Shamuk',
+    daySingular: 'puncha',
+    dayPlural: 'punchakuna',
+    sourcePrefix: 'Pukyu',
+    deadlinePrefix: 'Tukuy pacha',
+    updatedAt: 'Mushukyachishka',
+    offlineMode: 'Musicantes · Mana internetwan',
+    catalogSub: 'Musicantes · Ecuador Kawsay',
   },
 };
 
@@ -122,6 +218,17 @@ export const DISCIPLINE_LABELS_EN = {
   general: 'Multidisciplinary',
 };
 
+export const DISCIPLINE_LABELS_KI = {
+  all: 'Tukuy',
+  musica: 'Taki',
+  teatro: 'Aranway',
+  danza: 'Tushuy',
+  visuales: 'Shuyuy',
+  cine: 'Kuyuk Shuyu',
+  literatura: 'Killkay',
+  general: 'Tukuy Kawsay',
+};
+
 export const OPP_TYPE_LABELS_EN = {
   all: 'All',
   fondo_concursable: 'Public Fund',
@@ -132,16 +239,54 @@ export const OPP_TYPE_LABELS_EN = {
   residencia: 'Residency',
 };
 
+export const OPP_TYPE_LABELS_KI = {
+  all: 'Tukuy',
+  fondo_concursable: 'Kullki Yanapay',
+  beca: 'Yachay Yanapay',
+  doctorado: 'Aswan Hatun Yachay',
+  maestria: 'Hatun Yachay',
+  convocatoria: 'Kayay',
+  residencia: 'Tiyay Yachay',
+};
+
 export function t(key, lang = 'es') {
-  const dict = UI_STRINGS[lang === 'en' ? 'en' : 'es'];
+  const valid = lang === 'en' ? 'en' : lang === 'ki' ? 'ki' : 'es';
+  const dict = UI_STRINGS[valid];
   return dict[key] ?? UI_STRINGS.es[key] ?? key;
 }
 
 const TR_CACHE_KEY = 'radar_cultural_tr_en_v1';
 const memCache = new Map();
+const inFlight = new Map();
 let cacheLoaded = false;
 let builtinTranslator = null;
 let builtinChecked = false;
+let activeFetchCount = 0;
+const fetchQueue = [];
+
+function runNextQueuedFetch() {
+  while (activeFetchCount < 4 && fetchQueue.length > 0) {
+    const task = fetchQueue.shift();
+    activeFetchCount++;
+    task().finally(() => {
+      activeFetchCount--;
+      runNextQueuedFetch();
+    });
+  }
+}
+
+function enqueueTranslateFetch(fn) {
+  return new Promise((resolve) => {
+    fetchQueue.push(async () => {
+      try {
+        resolve(await fn());
+      } catch {
+        resolve(null);
+      }
+    });
+    runNextQueuedFetch();
+  });
+}
 
 function loadTrCache() {
   if (cacheLoaded) return;
@@ -171,10 +316,10 @@ function saveTrCache() {
   }
 }
 
-export function getCachedTranslation(text) {
+export function getCachedTranslation(text, targetLang = 'en') {
   if (!text) return '';
   loadTrCache();
-  return memCache.get(text) || null;
+  return memCache.get(`${targetLang}:${text}`) || null;
 }
 
 async function getBuiltinTranslator() {
@@ -196,52 +341,76 @@ async function getBuiltinTranslator() {
   return null;
 }
 
-export async function translateToEnglish(text) {
+export async function translateText(text, targetLang = 'en') {
   const clean = (text || '').trim();
-  if (!clean) return '';
+  if (!clean || targetLang === 'es') return clean;
+  const tl = targetLang === 'ki' ? 'qu' : 'en';
+  const cacheKey = `${targetLang}:${clean}`;
   loadTrCache();
-  if (memCache.has(clean)) return memCache.get(clean);
+  if (memCache.has(cacheKey)) return memCache.get(cacheKey);
+  if (inFlight.has(cacheKey)) return inFlight.get(cacheKey);
 
-  // 1. Official Chrome Built-in Translator API (local & offline when supported)
-  const localTr = await getBuiltinTranslator();
-  if (localTr && typeof localTr.translate === 'function') {
-    try {
-      const out = await localTr.translate(clean);
-      if (out) {
-        memCache.set(clean, out);
-        saveTrCache();
-        return out;
+  const job = (async () => {
+    // 1. Official Chrome Built-in Translator API (only for ES -> EN)
+    if (targetLang === 'en') {
+      const localTr = await getBuiltinTranslator();
+      if (localTr && typeof localTr.translate === 'function') {
+        try {
+          const out = await localTr.translate(clean);
+          if (out) {
+            memCache.set(cacheKey, out);
+            saveTrCache();
+            return out;
+          }
+        } catch {
+          // Fall through to free endpoint
+        }
       }
-    } catch {
-      // Fall through to free endpoint
     }
-  }
 
-  // 2. Universal free fallback across Chrome, Edge, Comet, Brave, Opera
-  try {
-    const url =
-      'https://translate.googleapis.com/translate_a/single?client=gtx&sl=es&tl=en&dt=t&q=' +
-      encodeURIComponent(clean.slice(0, 1800));
-    const resp = await fetch(url);
-    if (!resp.ok) return clean;
-    const data = await resp.json();
-    const translated = Array.isArray(data?.[0])
-      ? data[0].map((seg) => (Array.isArray(seg) ? seg[0] : '')).join('')
-      : '';
+    // 2. Universal free fallback via Google Translate (`en` or `qu` + Kichwa EC normalizer)
+    const sourceForGt = targetLang === 'ki' ? applyEcuadorianKichwaGlossary(clean) : clean;
+    const translated = await enqueueTranslateFetch(async () => {
+      const url =
+        `https://translate.googleapis.com/translate_a/single?client=gtx&sl=es&tl=${tl}&dt=t&q=` +
+        encodeURIComponent(sourceForGt.slice(0, 1800));
+      const resp = await fetch(url);
+      if (!resp.ok) return null;
+      const data = await resp.json();
+      return Array.isArray(data?.[0])
+        ? data[0].map((seg) => (Array.isArray(seg) ? seg[0] : '')).join('')
+        : null;
+    });
+
     if (translated) {
-      memCache.set(clean, translated);
+      const finalOut =
+        targetLang === 'ki' ? normalizeSouthernQuechuaToKichwaEC(translated) : translated;
+      memCache.set(cacheKey, finalOut);
       saveTrCache();
-      return translated;
+      return finalOut;
     }
-  } catch {
-    // Keep original text if offline
-  }
-  return clean;
+    return targetLang === 'ki' ? sourceForGt : clean;
+  })().finally(() => {
+    inFlight.delete(cacheKey);
+  });
+
+  inFlight.set(cacheKey, job);
+  return job;
+}
+
+export function translateToEnglish(text) {
+  return translateText(text, 'en');
 }
 
 export function applyStaticTranslations(lang) {
-  const l = lang === 'en' ? 'en' : 'es';
-  document.documentElement.lang = l;
+  const l = lang === 'en' ? 'en' : lang === 'ki' ? 'ki' : 'es';
+  document.documentElement.lang = l === 'ki' ? 'qu-EC' : l;
+  document.title =
+    l === 'en'
+      ? 'Culture Spotlight EC — Musicantes'
+      : l === 'ki'
+        ? 'Kawsay Rikuchik EC — Musicantes'
+        : 'Radar Cultural Ecuador — Musicantes';
   for (const el of document.querySelectorAll('[data-i18n]')) {
     const key = el.getAttribute('data-i18n');
     if (key) el.textContent = t(key, l);

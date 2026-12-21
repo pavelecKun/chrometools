@@ -16,6 +16,7 @@ export const DEFAULT_SETTINGS = {
   layoutMode: 'bento',
   fontScale: 'normal',
   accentColor: 'indigo',
+  pixelSnow: true,
   language: 'es',
   serverUrl: DEFAULT_SERVER_URL,
   suggestionUrl: DEFAULT_SUGGESTION_URL,

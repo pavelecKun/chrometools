@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="focus-reader/icons/firma-principal.svg" alt="Modo Enfocado by musicantes" width="320" />
-  <h1>ChromeTools — Colección de Extensiones</h1>
+  <img src="radar-cultural-ec/icons/musicantes-isotipo.png" alt="Musicantes" width="72" />
+  <h1>Chrome Tools by Musicantes</h1>
   <p>
     Suite de extensiones <strong>Manifest V3</strong> para <strong>Google Chrome</strong> y <strong>Microsoft Edge</strong>,
-    enfocadas en lectura sin distracciones, asistencia con IA, extracción de subtítulos y utilidades académicas.
+    enfocadas en difusión cultural del Ecuador, lectura sin distracciones, extracción de subtítulos y notas rápidas.
   </p>
 </div>
 
@@ -12,6 +12,15 @@
 ## Extensiones incluidas
 
 <table>
+  <tr>
+    <td align="center" width="90">
+      <img src="radar-cultural-ec/icons/icon128.png" width="56" alt="Radar Cultural Ecuador" />
+    </td>
+    <td>
+      <strong>Radar Cultural Ecuador</strong> (<code>radar-cultural-ec/</code>) — <code>v1.0.0</code> · Atajo: <code>Alt+C</code><br />
+      Agenda cultural, calendario y línea de tiempo, becas, doctorados, fondos concursables, prensa cultural y directorio artístico/académico del Ecuador en Español, Inglés y Kichwa Unificado, con exportación <code>.ics</code>.
+    </td>
+  </tr>
   <tr>
     <td align="center" width="90">
       <img src="focus-reader/icons/icon128.png" width="56" alt="Modo Enfocado" />
@@ -23,30 +32,11 @@
   </tr>
   <tr>
     <td align="center" width="90">
-      <img src="gemini-sidebar/icons/icon128.png" width="56" alt="Gemini Lateral" />
-    </td>
-    <td>
-      <strong>Gemini Lateral – Asistente de Página</strong> (<code>gemini-sidebar/</code>) — <code>v1.0.0</code> · Atajo: <code>Alt+G</code><br />
-      Barra lateral con Gemini que lee la pestaña activa y analiza videos públicos de YouTube (audio e imagen) para resumir, explicar, traducir y responder preguntas.
-      (<a href="gemini-sidebar/README.md">Ver documentación</a>)
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="90">
       <img src="subtitle-extractor/icons/icon128.png" width="56" alt="Extractor de Subtítulos" />
     </td>
     <td>
       <strong>Extractor de Subtítulos &amp; Transcripciones</strong> (<code>subtitle-extractor/</code>) — <code>v1.0.0</code><br />
       Extrae, visualiza, busca, traduce y exporta subtítulos de YouTube y videos HTML5 en formatos <code>SRT</code>, <code>VTT</code>, <code>TXT</code>, <code>Markdown</code>, <code>CSV</code> y <code>JSON</code>.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="90">
-      <img src="uartes-directorio/icons/icon128.png" width="56" alt="Directorio UArtes Ecuador" />
-    </td>
-    <td>
-      <strong>Directorio UArtes Ecuador</strong> (<code>uartes-directorio/</code>) — <code>v1.0.0</code><br />
-      Acceso rápido a enlaces oficiales, correos públicos, escuelas, producciones y agenda cultural de la Universidad de las Artes (UArtes) de Ecuador.
     </td>
   </tr>
   <tr>

@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Radar Cultural Ecuador — Musicantes",
   "version": "1.0.0",
-  "description": "Noticias culturales, agenda de eventos, servicios, becas, doctorados y fondos concursables del Ecuador en barra lateral y pantalla completa.",
+  "description": "Agenda cultural, becas, fondos concursables, prensa y oferta artística del Ecuador en barra lateral o pantalla.",
   "permissions": [
     "sidePanel",
     "storage",
@@ -11,10 +11,7 @@
   "host_permissions": [
     "https://pavelecKun.github.io/*",
     "https://raw.githubusercontent.com/*",
-    "https://musicantesec.com/*",
-    "https://*.musicantesec.com/*",
-    "https://musicantes.ec/*",
-    "https://*.musicantes.ec/*",
+    "https://apps.musicantesec.com/*",
     "https://translate.googleapis.com/*"
   ],
   "background": {
