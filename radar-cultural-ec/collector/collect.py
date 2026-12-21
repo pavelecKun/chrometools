@@ -76,6 +76,19 @@ def clean_html(raw: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def clean_html_paragraphs(raw: str) -> str:
+    """Convierte HTML de artículo en texto limpio separado por párrafos."""
+    if not raw:
+        return ""
+    text = re.sub(r"<(script|style|noscript)[^>]*>[\s\S]*?</\1>", " ", raw, flags=re.I)
+    text = re.sub(r"</?(p|div|br|li|h[1-6]|blockquote)[^>]*>", "\n", text, flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html_lib.unescape(text)
+    lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.splitlines()]
+    paragraphs = [line for line in lines if line]
+    return "\n\n".join(paragraphs)
+
+
 def make_id(prefix: str, url: str) -> str:
     digest = hashlib.sha1((url or "").encode("utf-8")).hexdigest()[:10]
     return f"{prefix}-{digest}"
@@ -153,6 +166,7 @@ def parse_wp_json_items(posts: list[dict[str, Any]], source: dict[str, Any]) -> 
         url = (post.get("link") or "").strip()
         title = clean_html((post.get("title") or {}).get("rendered", ""))
         excerpt = clean_html((post.get("excerpt") or {}).get("rendered", ""))
+        full_content = clean_html_paragraphs((post.get("content") or {}).get("rendered", ""))
         if not title or not url:
             continue
 
@@ -166,6 +180,8 @@ def parse_wp_json_items(posts: list[dict[str, Any]], source: dict[str, Any]) -> 
             "resumen": excerpt[:260] if excerpt else title,
             "url_oficial": url,
         }
+        if full_content:
+            item["contenido"] = full_content
 
         if section == "oportunidades":
             item["tipo"] = classify_opportunity_type(
@@ -202,7 +218,8 @@ def _sanitize_xml_entities(xml_bytes: bytes) -> bytes:
 
 
 def parse_rss_items(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]:
-    root = ET.fromstring(_sanitize_xml_entities(xml_bytes))
+    cleaned = _sanitize_xml_entities(xml_bytes.lstrip(b"\xef\xbb\xbf \t\r\n"))
+    root = ET.fromstring(cleaned)
     section = source.get("section", "noticias")
     items: list[dict[str, Any]] = []
 
@@ -226,7 +243,10 @@ def parse_rss_items(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, 
         else:
             title = clean_html(entry.findtext("title") or "")
             url = (entry.findtext("link") or "").strip()
-            summary = clean_html(entry.findtext("description") or "")
+            raw_desc = entry.findtext("description") or ""
+            raw_encoded = entry.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or ""
+            summary = clean_html(raw_desc)
+            full_content = clean_html_paragraphs(raw_encoded or raw_desc)
             raw_date = entry.findtext("pubDate")
 
         if not title or not url:
@@ -242,6 +262,8 @@ def parse_rss_items(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, 
             "resumen": summary[:260] if summary else title,
             "url_oficial": url,
         }
+        if full_content:
+            item["contenido"] = full_content
 
         if section == "oportunidades":
             item["tipo"] = classify_opportunity_type(
@@ -261,16 +283,50 @@ def parse_rss_items(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, 
     return items
 
 
+CULTURAL_NEWS_RE = re.compile(
+    r"\b("
+    r"cultura|cultural|arte|artes|artista|artistas|museo|museos|teatro|teatral|"
+    r"m[uú]sica|musical|orquesta|sinf[oó]nica|filarm[oó]nica|concierto|conciertos|"
+    r"danza|ballet|coreograf[ií]a|cine|pel[ií]cula|documental|cortometraje|festival|"
+    r"literatura|libro|libros|feria del libro|poes[ií]a|novela|cuento|escritor|escritora|"
+    r"exposici[oó]n|muestra|galer[ií]a|pintura|escultura|patrimonio|bienal|"
+    r"[oó]pera|zarzuela|conservatorio|editorial|artesan[ií]a|cer[aá]mica|patrimonial"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def is_cultural_item(item: dict[str, Any]) -> bool:
+    text = f"{item.get('titulo', '')} {item.get('resumen', '')}"
+    if CULTURAL_NEWS_RE.search(text):
+        return True
+    disciplines = item.get("disciplinas") or []
+    return any(d != "general" for d in disciplines)
+
+
 def fetch_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     src_type = source.get("type")
     url = source["url"]
     raw = http_get_bytes(url)
     if src_type == "wp_json":
         posts = json.loads(raw.decode("utf-8"))
-        return parse_wp_json_items(posts if isinstance(posts, list) else [], source)
-    if src_type == "rss":
-        return parse_rss_items(raw, source)
-    raise ValueError(f"Tipo de fuente no soportado: {src_type}")
+        items = parse_wp_json_items(posts if isinstance(posts, list) else [], source)
+    elif src_type == "rss":
+        items = parse_rss_items(raw, source)
+    else:
+        raise ValueError(f"Tipo de fuente no soportado: {src_type}")
+
+    if source.get("filter_cultural"):
+        items = [it for it in items if is_cultural_item(it)]
+    items = [
+        it
+        for it in items
+        if "lorem ipsum" not in (it.get("titulo") or "").lower()
+    ]
+    max_items = source.get("max_items")
+    if isinstance(max_items, int) and max_items > 0:
+        items = items[:max_items]
+    return items
 
 
 def merge_and_dedupe(
@@ -295,7 +351,7 @@ def merge_and_dedupe(
         for item in candidates:
             item_id = item.get("id")
             url = (item.get("url_oficial") or "").strip().rstrip("/")
-            if sec in ("oportunidades", "agenda") and is_expired(item.get("fecha_cierre"), ref_today):
+            if sec == "oportunidades" and is_expired(item.get("fecha_cierre"), ref_today):
                 continue
             if item_id in seen_ids or (url and url in seen_urls):
                 continue

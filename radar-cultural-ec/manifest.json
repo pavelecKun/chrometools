@@ -11,8 +11,11 @@
   "host_permissions": [
     "https://pavelecKun.github.io/*",
     "https://raw.githubusercontent.com/*",
+    "https://musicantesec.com/*",
+    "https://*.musicantesec.com/*",
     "https://musicantes.ec/*",
-    "https://*.musicantes.ec/*"
+    "https://*.musicantes.ec/*",
+    "https://translate.googleapis.com/*"
   ],
   "background": {
     "service_worker": "background.js",

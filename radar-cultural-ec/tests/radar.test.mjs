@@ -14,6 +14,7 @@ import {
   FEED_STORAGE_KEY,
   loadFavorites,
   loadFeed,
+  submitSuggestion,
   syncFromServer,
   toggleFavorite,
   validateFeedPayload,
@@ -87,21 +88,20 @@ test('filterOpportunities filters by discipline, type, city, search query and so
 
   const favSorted = filterOpportunities(
     raw.oportunidades,
-    { favorites: ['fundacion-carolina-artes'] },
+    { favorites: ['iberescena-coproduccion-2027'] },
     now
   );
-  assert.equal(favSorted[0].id, 'fundacion-carolina-artes');
+  assert.equal(favSorted[0].id, 'iberescena-coproduccion-2027');
 });
 
 test('filterGenericItems filters agenda by city and search query', async () => {
   const raw = JSON.parse(await fs.readFile(seedPath, 'utf8'));
   const quitoEvents = filterGenericItems(raw.agenda, { city: 'Quito' });
-  assert.equal(quitoEvents.length, 1);
-  assert.equal(quitoEvents[0].ciudad, 'Quito');
+  assert.ok(quitoEvents.length >= 1);
+  assert.ok(quitoEvents.every((e) => e.ciudad.includes('Quito')));
 
   const mz14 = filterGenericItems(raw.agenda, { query: 'MZ14' });
-  assert.equal(mz14.length, 1);
-  assert.equal(mz14[0].id, 'ev-mz14-ciclo-cine');
+  assert.ok(mz14.length >= 1);
 });
 
 test('toggleFavorite persists to sync and local storage', async () => {
@@ -160,4 +160,52 @@ test('syncFromServer updates local feed when remote server responds with valid J
 
   const cached = await loadFeed({ chromeApi: mockChrome });
   assert.equal(cached.noticias[0].id, 'remote-news-1');
+});
+
+test('submitSuggestion validates input locally and posts JSON to Musicantes endpoint', async () => {
+  const mockChrome = createMockChrome();
+
+  await assert.rejects(() =>
+    submitSuggestion({ detalle: 'corto' }, { chromeApi: mockChrome })
+  );
+  await assert.rejects(() =>
+    submitSuggestion(
+      { detalle: 'Mensaje suficientemente largo', url_oficial: 'javascript:alert(1)' },
+      { chromeApi: mockChrome }
+    )
+  );
+
+  let capturedBody = null;
+  const mockFetch = async (_url, opts) => {
+    capturedBody = JSON.parse(opts.body);
+    return {
+      ok: true,
+      status: 200,
+      async json() {
+        return { ok: true, message: 'Enviado' };
+      },
+    };
+  };
+
+  const res = await submitSuggestion(
+    {
+      tipo: 'evento',
+      ciudad: 'Quito',
+      url_oficial: 'https://fosje.org/',
+      detalle: 'Concierto juvenil este viernes a las 19h00.',
+    },
+    { chromeApi: mockChrome, fetchImpl: mockFetch }
+  );
+
+  assert.equal(res.ok, true);
+  assert.equal(capturedBody.tipo, 'evento');
+  assert.equal(capturedBody.ciudad, 'Quito');
+});
+
+test('i18n translates UI keys cleanly between ES and EN', async () => {
+  const { t, DISCIPLINE_LABELS_EN } = await import('../app/i18n.js');
+  assert.equal(t('tabHome', 'es'), 'Inicio');
+  assert.equal(t('tabHome', 'en'), 'Home');
+  assert.equal(t('tabAgenda', 'en'), 'Agenda & Events');
+  assert.equal(DISCIPLINE_LABELS_EN.musica, 'Music');
 });

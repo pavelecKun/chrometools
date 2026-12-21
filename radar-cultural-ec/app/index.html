@@ -9,146 +9,436 @@
 </head>
 <body>
   <div class="app-shell">
-    <header class="topbar">
-      <div class="brand">
-        <img src="../icons/icon48.png" alt="" class="brand-logo" />
-        <div class="brand-text">
-          <span class="brand-title">Radar Cultural Ecuador</span>
-          <span class="brand-sub" id="syncStatus">Musicantes · Catálogo cultural</span>
-        </div>
-      </div>
-
-      <div class="topbar-actions">
-        <button type="button" class="icon-btn" id="favoritesFilterBtn" title="Ver solo guardados">
-          <span aria-hidden="true">★</span>
-          <span class="btn-label">Guardados</span>
-        </button>
-
-        <button type="button" class="icon-btn" id="themeToggleBtn" title="Cambiar tema (Claro / Sepia / Oscuro)">
-          <span id="themeIcon" aria-hidden="true">◐</span>
-        </button>
-
-        <button type="button" class="icon-btn" id="refreshBtn" title="Actualizar desde servidor Musicantes">
-          <span aria-hidden="true">↻</span>
-        </button>
-
-        <button type="button" class="icon-btn" id="settingsBtn" title="Configurar servidor Musicantes">
-          <span aria-hidden="true">⚙</span>
-        </button>
-
-        <button type="button" class="primary-pill" id="fullscreenBtn" title="Abrir en pantalla completa">
-          <span>⤢</span>
-          <span>Pantalla completa</span>
-        </button>
-      </div>
-    </header>
-
-    <section class="toolbar">
-      <div class="search-wrap">
-        <span class="search-icon" aria-hidden="true">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        </span>
-        <input
-          type="search"
-          id="searchInput"
-          class="search-input"
-          placeholder="Buscar becas, música, teatro, danza, Quito, IFCI..."
-          autocomplete="off"
-        />
-      </div>
-
-      <select id="citySelect" class="city-select" aria-label="Filtrar por ciudad">
-        <option value="all">Todo el Ecuador</option>
-        <option value="Quito">Quito</option>
-        <option value="Guayaquil">Guayaquil</option>
-        <option value="Cuenca">Cuenca</option>
-        <option value="Loja">Loja</option>
-        <option value="Nacional">Alcance Nacional</option>
-        <option value="Internacional">Internacional</option>
-      </select>
-    </section>
-
-    <nav class="discipline-strip" id="disciplineStrip" aria-label="Disciplinas artísticas"></nav>
-
-    <!-- Navegación exclusiva para modo estrecho (Side Panel) -->
-    <nav class="mobile-tabs" id="mobileTabs" aria-label="Secciones">
-      <button type="button" class="tab-btn active" data-section="oportunidades">Becas y Fondos</button>
-      <button type="button" class="tab-btn" data-section="noticias">Noticias</button>
-      <button type="button" class="tab-btn" data-section="agenda">Agenda</button>
-      <button type="button" class="tab-btn" data-section="servicios">Servicios</button>
-    </nav>
-
-    <main class="workspace">
-      <!-- Columna Principal (Noticias, Agenda, Servicios) -->
-      <section class="main-column" id="mainColumn">
-        <div class="desktop-tabs" id="desktopTabs" role="tablist">
-          <button type="button" class="tab-btn active" data-feed-tab="noticias">Noticias Culturales</button>
-          <button type="button" class="tab-btn" data-feed-tab="agenda">Agenda y Eventos</button>
-          <button type="button" class="tab-btn" data-feed-tab="servicios">Servicios y Directorio</button>
+    <div class="sticky-chrome">
+      <header class="topbar">
+        <div class="brand">
+          <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="brand-logo" width="30" height="30" />
+          <div class="brand-text">
+            <span class="brand-title">Radar Cultural EC</span>
+            <span class="brand-sub" id="syncStatus">Musicantes · Catálogo cultural</span>
+          </div>
         </div>
 
-        <div class="section-header">
-          <h2 class="section-title" id="mainSectionTitle">Noticias Culturales</h2>
-          <span class="count-badge" id="mainCount">0</span>
+        <!-- Navegación principal integrada en la barra superior -->
+        <nav class="primary-tabs" id="primaryTabs" role="tablist" aria-label="Secciones">
+          <button type="button" class="tab-btn active" data-tab="home" data-i18n="tabHome">Inicio</button>
+          <button type="button" class="tab-btn" data-tab="agenda" data-i18n="tabAgenda">Agenda y Eventos</button>
+          <button type="button" class="tab-btn" data-tab="oportunidades" data-i18n="tabOpps">Becas y Fondos</button>
+          <button type="button" class="tab-btn" data-tab="noticias" data-i18n="tabNoticias">Noticias</button>
+          <button type="button" class="tab-btn" data-tab="servicios" data-i18n="tabServicios">Servicios y Oferta</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="icon-btn" id="langToggleBtn" title="Cambiar idioma (Español / English)" aria-label="Cambiar idioma">
+            <span class="lang-code" id="langCodeLabel">ES</span>
+          </button>
+
+          <button type="button" class="icon-btn" id="favoritesFilterBtn" title="Ver solo guardados">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span class="btn-label" data-i18n="savedBtn">Guardados</span>
+          </button>
+
+          <button type="button" class="icon-btn" id="themeToggleBtn" title="Cambiar tema (Claro / Sepia / Oscuro)" aria-label="Cambiar tema">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18"/><path d="M12 8l5 4-5 4"/></svg>
+          </button>
+
+          <button type="button" class="icon-btn" id="refreshBtn" title="Actualizar catálogo" aria-label="Actualizar catálogo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          </button>
+
+          <button type="button" class="icon-btn" id="settingsBtn" title="Configuración" aria-label="Configuración">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </button>
+
+          <button type="button" class="primary-pill" id="fullscreenBtn" title="Abrir en pantalla completa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            <span>Pantalla completa</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="toolbar">
+        <div class="search-city-group">
+          <div class="search-wrap">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </span>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Buscar becas, música, teatro, Quito"
+              data-i18n-placeholder="searchPlaceholder"
+              autocomplete="off"
+            />
+          </div>
+
+          <select id="citySelect" class="city-select" aria-label="Filtrar por ciudad">
+            <option value="all" data-i18n="cityAll">Todo el Ecuador</option>
+            <option value="Quito">Quito</option>
+            <option value="Guayaquil">Guayaquil</option>
+            <option value="Cuenca">Cuenca</option>
+            <option value="Loja">Loja</option>
+            <option value="Ambato">Ambato</option>
+            <option value="Portoviejo">Portoviejo / Manabí</option>
+            <option value="Esmeraldas">Esmeraldas</option>
+            <option value="Santa Elena">Salinas / Santa Elena</option>
+            <option value="Riobamba">Riobamba</option>
+            <option value="Nacional" data-i18n="cityNacional">Alcance Nacional</option>
+            <option value="Internacional" data-i18n="cityInternacional">Internacional</option>
+          </select>
         </div>
 
-        <div class="cards-list" id="mainList"></div>
+        <nav class="discipline-strip" id="disciplineStrip" aria-label="Disciplinas artísticas"></nav>
+      </section>
+    </div>
+
+    <main class="workspace-single">
+      <!-- Vista Home (Colorful Bento Grid) -->
+      <section class="home-bento-section" id="homeSection">
+        <div class="bento-hero">
+          <div class="bento-hero-copy">
+            <h1 class="bento-hero-title" data-i18n="bentoHeroTitle">Cultura, becas y escenarios del Ecuador, en un solo lugar.</h1>
+            <p class="bento-hero-sub" data-i18n="bentoHeroSub">Orquestas sinfónicas, museos, fondos concursables, posgrados y oferta académica artística del país.</p>
+            <div class="bento-stats">
+              <span class="bento-stat" id="bentoStatAgenda">52 eventos</span>
+              <span class="bento-stat" id="bentoStatOpps">25 becas y fondos</span>
+              <span class="bento-stat" id="bentoStatServices">17 instituciones</span>
+            </div>
+          </div>
+          <img
+            src="../icons/ilustraciones/ecuador-identidad.png"
+            alt="Ilustración Musicantes: Ecuador y su identidad cultural"
+            class="bento-hero-img"
+            width="1536"
+            height="1024"
+          />
+        </div>
+
+        <div class="bento-grid">
+          <button type="button" class="bento-card bento-span-2 bento-mint" data-go-tab="agenda">
+            <div class="bento-card-copy">
+              <span class="bento-kicker" id="bentoCountAgenda">52 eventos · Calendario y línea de tiempo</span>
+              <span class="bento-pill" data-i18n="bentoAgendaPill">Agenda y Eventos</span>
+            </div>
+            <img src="../icons/ilustraciones/hero-cultura.png" alt="" class="bento-card-img" />
+          </button>
+
+          <button type="button" class="bento-card bento-indigo" data-go-tab="oportunidades">
+            <div class="bento-card-copy">
+              <span class="bento-kicker" id="bentoCountOpps">25 convocatorias abiertas</span>
+              <span class="bento-pill" data-i18n="bentoOppsPill">Becas y Fondos</span>
+            </div>
+            <img src="../icons/ilustraciones/becas-ilustracion.png" alt="" class="bento-card-img" />
+          </button>
+
+          <button type="button" class="bento-card bento-lemon" data-go-tab="noticias">
+            <div class="bento-card-copy">
+              <span class="bento-kicker" id="bentoCountNoticias">30 publicaciones culturales</span>
+              <span class="bento-pill" data-i18n="bentoNewsPill">Noticias</span>
+            </div>
+            <img src="../icons/ilustraciones/abdon-calderon.png" alt="Ilustración Musicantes: Abdón Calderón y su relato" class="bento-card-img" />
+          </button>
+
+          <button type="button" class="bento-card bento-rose" data-go-tab="servicios">
+            <div class="bento-card-copy">
+              <span class="bento-kicker" id="bentoCountServicios">Universidades, conservatorios y FOSJE</span>
+              <span class="bento-pill" data-i18n="bentoServicesPill">Oferta y Servicios</span>
+            </div>
+            <img src="../icons/ilustraciones/pueblos-indigenas.png" alt="Ilustración Musicantes: Pueblos y nacionalidades indígenas del Ecuador" class="bento-card-img" />
+          </button>
+
+          <button type="button" class="bento-card bento-neutral" id="bentoSuggestCard">
+            <div class="bento-card-copy">
+              <span class="bento-kicker" data-i18n="bentoSuggestKicker">¿Falta un evento o beca?</span>
+              <span class="bento-pill bento-pill-light" data-i18n="bentoSuggestPill">Enviar sugerencia</span>
+            </div>
+          </button>
+        </div>
       </section>
 
-      <!-- Barra Derecha (Becas, Doctorados y Fondos Concursables) -->
-      <aside class="right-rail" id="rightRail">
-        <div class="rail-header">
-          <div>
-            <h2 class="section-title">Becas, Doctorados y Fondos</h2>
-            <p class="rail-sub">Convocatorias abiertas en arte, música, teatro y danza</p>
+      <!-- Sección dedicada de Becas, Doctorados y Fondos Concursables -->
+      <section class="section-view" id="oppsSection" hidden>
+        <div class="section-sticky-top">
+          <div class="section-header">
+            <div class="section-title-group">
+              <h2 class="section-title" data-i18n="oppsTitle">Becas, Doctorados y Fondos Concursables</h2>
+              <span class="count-badge" id="oppsCount">0</span>
+            </div>
           </div>
-          <span class="count-badge" id="oppsCount">0</span>
+          <div class="type-pills" id="oppTypePills"></div>
+        </div>
+        <div class="section-scroll">
+          <div class="cards-list" id="oppsList"></div>
+        </div>
+      </section>
+
+      <!-- Sección dedicada de Agenda / Noticias / Servicios -->
+      <section class="section-view" id="mainColumn" hidden>
+        <div class="section-sticky-top">
+          <div class="section-header">
+            <div class="section-title-group">
+              <h2 class="section-title" id="mainSectionTitle">Agenda y Eventos</h2>
+              <span class="count-badge" id="mainCount">0</span>
+            </div>
+            <div class="view-switch" id="agendaViewToggle" hidden>
+              <button type="button" class="view-btn active" data-view="calendar" data-i18n="viewCalendar">Calendario</button>
+              <button type="button" class="view-btn" data-view="timeline" data-i18n="viewTimeline">Línea de tiempo</button>
+              <button type="button" class="view-btn" data-view="list" data-i18n="viewList">Lista</button>
+            </div>
+          </div>
         </div>
 
-        <div class="type-pills" id="oppTypePills"></div>
-
-        <div class="cards-list" id="oppsList"></div>
-      </aside>
+        <div class="section-scroll">
+          <div class="calendar-panel" id="agendaCalendar" hidden></div>
+          <div class="timeline-panel" id="agendaTimeline" hidden></div>
+          <div class="cards-list" id="mainList"></div>
+        </div>
+      </section>
     </main>
+
+    <footer class="app-footer">
+      <div class="footer-madeby">
+        <span data-i18n="footerMadeWith">Hecho con amor</span>
+        <svg class="rc-heartbeat-icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span data-i18n="footerIn">en</span>
+        <svg class="rc-gye-flag" width="18" height="12" viewBox="0 0 22 15" role="img" aria-label="Guayaquil, Ecuador">
+          <title>Guayaquil, Ecuador</title>
+          <rect width="22" height="3" y="0" fill="#38bdf8"/>
+          <rect width="22" height="3" y="3" fill="#ffffff"/>
+          <rect width="22" height="3" y="6" fill="#38bdf8"/>
+          <rect width="22" height="3" y="9" fill="#ffffff"/>
+          <rect width="22" height="3" y="12" fill="#38bdf8"/>
+          <polygon points="6,6.4 6.3,7.2 7.1,7.2 6.5,7.7 6.7,8.5 6,8 5.3,8.5 5.5,7.7 4.9,7.2 5.7,7.2" fill="#ffffff"/>
+          <polygon points="11,6.4 11.3,7.2 12.1,7.2 11.5,7.7 11.7,8.5 11,8 10.3,8.5 10.5,7.7 9.9,7.2 10.7,7.2" fill="#ffffff"/>
+          <polygon points="16,6.4 16.3,7.2 17.1,7.2 16.5,7.7 16.7,8.5 16,8 15.3,8.5 15.5,7.7 14.9,7.2 15.7,7.2" fill="#ffffff"/>
+        </svg>
+      </div>
+      <div class="footer-contact">
+        <button type="button" class="footer-link-btn" id="openCreditsBtn" data-i18n="footerCredits">Fuentes y créditos</button>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <button type="button" class="footer-link-btn" id="openSuggestionBtn" data-i18n="footerSuggest">Enviar sugerencia</button>
+        <span class="footer-dot" aria-hidden="true">·</span>
+        <a href="mailto:info@musicantesec.com?subject=Radar%20Cultural%20EC%20-%20Solicitud%20de%20fuente" class="footer-link">info@musicantesec.com</a>
+      </div>
+    </footer>
   </div>
 
   <!-- Modal de lectura limpia / detalle -->
-  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
     <article class="modal-card">
       <div class="modal-top">
-        <span class="badge" id="modalBadge">Categoría</span>
-        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Cerrar">✕</button>
+        <div class="modal-brand-row">
+          <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="modal-isotipo" width="28" height="28" />
+          <span class="badge" id="modalBadge">Categoría</span>
+        </div>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Cerrar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <h2 class="modal-title" id="modalTitle"></h2>
       <p class="modal-meta" id="modalMeta"></p>
+
+      <div class="tts-bar" id="ttsBar" aria-label="Lectura en voz alta">
+        <button type="button" class="tts-pill-btn" id="ttsPlayBtn">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          <span id="ttsPlayLabel">Escuchar</span>
+        </button>
+        <button type="button" class="tts-stop-btn" id="ttsStopBtn" title="Detener lectura" aria-label="Detener lectura" hidden>
+          <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+        </button>
+        <select id="ttsVoiceSelect" class="tts-mini-select" aria-label="Voz sintetizada"></select>
+        <select id="ttsRateSelect" class="tts-mini-select tts-rate-select" aria-label="Velocidad">
+          <option value="0.9">0.9x</option>
+          <option value="1" selected>1x</option>
+          <option value="1.15">1.15x</option>
+          <option value="1.3">1.3x</option>
+        </select>
+      </div>
+
       <div class="modal-body" id="modalBody"></div>
       <div class="modal-footer">
-        <button type="button" class="btn-secondary" id="modalFavBtn">★ Guardar</button>
+        <button type="button" class="btn-secondary" id="modalFavBtn">Guardar</button>
         <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modalOfficialLink">
-          Ir a la fuente oficial ↗
+          Ir a la fuente oficial
         </a>
       </div>
     </article>
   </div>
 
-  <!-- Modal de configuración del servidor Musicantes -->
-  <div class="modal-backdrop hidden" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+  <!-- Modal de configuración -->
+  <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="settingsTitle">
     <div class="modal-card modal-card-sm">
       <div class="modal-top">
-        <span class="badge">Servidor Musicantes</span>
-        <button type="button" class="icon-btn" id="closeSettingsBtn" aria-label="Cerrar">✕</button>
+        <div class="settings-brand">
+          <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="settings-brand-icon" width="24" height="24" />
+          <span class="badge badge-accent">Musicantes · Configuración</span>
+        </div>
+        <button type="button" class="icon-btn" id="closeSettingsBtn" aria-label="Cerrar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
-      <h2 class="modal-title" id="settingsTitle">Origen de datos</h2>
-      <p class="modal-meta">URL del feed JSON publicado por tu servidor en Musicantes (o localhost durante pruebas).</p>
-      <label class="field-label" for="serverUrlInput">Endpoint JSON</label>
-      <input type="url" id="serverUrlInput" class="search-input" placeholder="https://musicantes.ec/api/cultural/v1/feed.json" />
-      <div class="modal-footer">
-        <button type="button" class="btn-secondary" id="resetServerBtn">Restablecer</button>
-        <button type="button" class="btn-primary" id="saveServerBtn">Guardar y sincronizar</button>
+      <h2 class="modal-title" id="settingsTitle">Preferencias de la extensión</h2>
+      <p class="modal-meta">Elige cómo se abre la extensión al hacer clic en el icono de Chrome y la fuente de datos</p>
+
+      <label class="field-label" for="openModeSelect">Modo de apertura predeterminado</label>
+      <select id="openModeSelect" class="city-select">
+        <option value="fullscreen">Pantalla completa (predeterminado)</option>
+        <option value="sidepanel">Barra lateral de Chrome (Side Panel)</option>
+      </select>
+
+      <label class="field-label" for="layoutModeSelect">Distribución de pantalla</label>
+      <select id="layoutModeSelect" class="city-select">
+        <option value="bento">Inicio Bento + Secciones separadas (predeterminado)</option>
+        <option value="split">Panel doble (Becas fijas a la derecha)</option>
+      </select>
+
+      <label class="field-label" for="fontScaleSelect">Tamaño de texto</label>
+      <select id="fontScaleSelect" class="city-select">
+        <option value="normal">Normal (predeterminado)</option>
+        <option value="large">Grande (mayor legibilidad)</option>
+        <option value="xlarge">Extra grande</option>
+      </select>
+
+      <span class="field-label">Color de énfasis</span>
+      <div class="accent-switch-group" id="accentSwitchGroup" role="radiogroup" aria-label="Color de énfasis">
+        <button type="button" class="accent-switch-btn active" data-accent="indigo" role="radio" aria-checked="true">
+          <span class="accent-swatch swatch-indigo" aria-hidden="true"></span>
+          <span>Morado</span>
+        </button>
+        <button type="button" class="accent-switch-btn" data-accent="orange" role="radio" aria-checked="false">
+          <span class="accent-swatch swatch-orange" aria-hidden="true"></span>
+          <span>Naranja</span>
+        </button>
+        <button type="button" class="accent-switch-btn" data-accent="emerald" role="radio" aria-checked="false">
+          <span class="accent-swatch swatch-emerald" aria-hidden="true"></span>
+          <span>Verde</span>
+        </button>
+        <button type="button" class="accent-switch-btn" data-accent="rose" role="radio" aria-checked="false">
+          <span class="accent-swatch swatch-rose" aria-hidden="true"></span>
+          <span>Magenta</span>
+        </button>
+      </div>
+
+      <span class="field-label" data-i18n="settingsLanguage">Idioma / Language</span>
+      <select id="languageSelect" class="city-select">
+        <option value="es">Español (predeterminado)</option>
+        <option value="en">English (Auto-translated)</option>
+      </select>
+
+      <label class="field-label" for="serverUrlInput" data-i18n="settingsEndpoint">Endpoint JSON de datos</label>
+      <input type="url" id="serverUrlInput" class="search-input" placeholder="https://paveleckun.github.io/chrometools/radar-cultural-ec/data/feed.json" />
+
+      <section class="settings-about-card" aria-label="Sobre Musicantes">
+        <div class="settings-about-head">
+          <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="settings-about-logo" width="32" height="32" />
+          <div>
+            <h3 class="settings-about-title">Musicantes Ecuador</h3>
+            <p class="settings-about-sub">Guayaquil, Ecuador · Cultura, formación musical y tecnología abierta</p>
+          </div>
+        </div>
+        <p class="settings-about-desc">
+          Radar Cultural EC conecta a artistas, gestores y estudiantes con becas, fondos concursables, prensa cultural y escenarios del país.
+        </p>
+        <div class="settings-about-links">
+          <a href="https://www.musicantesec.com" target="_blank" rel="noopener noreferrer">musicantesec.com</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.instagram.com/pavelasco/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </section>
+
+      <div class="modal-footer settings-footer">
+        <button type="button" class="btn-secondary settings-sug-btn" id="settingsSuggestionBtn">Enviar sugerencia</button>
+        <div class="settings-footer-right">
+          <button type="button" class="btn-secondary" id="resetServerBtn">Restablecer</button>
+          <button type="button" class="btn-primary" id="saveServerBtn">Guardar y aplicar</button>
+        </div>
       </div>
     </div>
   </div>
 
+  <!-- Modal de fuentes y créditos -->
+  <div class="modal-backdrop" id="creditsModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="creditsTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <span class="badge badge-accent">Transparencia y créditos</span>
+        <button type="button" class="icon-btn" id="closeCreditsBtn" aria-label="Cerrar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <h2 class="modal-title" id="creditsTitle">Fuentes consultadas y créditos</h2>
+      <p class="modal-meta">Radar Cultural Ecuador es una iniciativa abierta de Musicantes (Guayaquil, Ecuador). Cada publicación enlaza directamente a su institución o medio de origen.</p>
+
+      <details class="sources-accordion">
+        <summary class="sources-summary">
+          <span>Fuentes consultadas</span>
+          <span class="count-badge" id="creditsSourcesCount">0</span>
+        </summary>
+        <div class="sources-chips" id="creditsSourcesList"></div>
+      </details>
+
+      <div class="credits-contact-box" id="suggestionFormBox">
+        <p class="credits-contact-title">Enviar comentario o sugerir una fuente</p>
+        <p class="credits-contact-text">Envíanos un evento, beca o solicita añadir o retirar una fuente directamente desde aquí.</p>
+        <form id="suggestionForm" class="suggestion-form">
+          <div class="suggestion-row">
+            <select id="sugTipo" class="city-select" aria-label="Tipo de solicitud">
+              <option value="evento">Añadir evento o agenda</option>
+              <option value="beca">Añadir beca, doctorado o fondo</option>
+              <option value="fuente_nueva">Añadir nueva fuente (RSS / Web)</option>
+              <option value="retirar_fuente">Corregir o retirar una fuente</option>
+              <option value="general">Comentario general</option>
+            </select>
+            <input type="text" id="sugCiudad" class="search-input sug-input" placeholder="Ciudad o alcance (ej. Quito)" maxlength="80" />
+          </div>
+          <input type="url" id="sugUrl" class="search-input sug-input" placeholder="Enlace oficial (opcional, https://...)" />
+          <textarea id="sugDetalle" class="sug-textarea" rows="3" placeholder="Cuéntanos los detalles (mínimo 10 caracteres)" required maxlength="1500"></textarea>
+          <input type="text" id="sugWebsite" class="sug-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="credits-contact-actions">
+            <button type="submit" class="btn-primary" id="sugSubmitBtn">Enviar mensaje</button>
+            <a href="mailto:info@musicantesec.com?subject=Radar%20Cultural%20EC%20-%20Solicitud%20de%20fuente" class="btn-secondary">Por correo</a>
+          </div>
+          <p class="sug-feedback" id="sugFeedback" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón Pulsar discreto Musicantes (esquina inferior izquierda) -->
+  <div class="rc-promo-corner" id="rcPromoCorner">
+    <aside class="rc-promo-popup" id="rcPromoPopup" aria-label="Proyectos Musicantes">
+      <div class="rc-promo-madeby">
+        <span>Hecho con</span>
+        <svg class="rc-heartbeat-icon" width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-label="amor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span>en</span>
+        <svg class="rc-gye-flag" width="16" height="11" viewBox="0 0 22 15" role="img" aria-label="Guayaquil, Ecuador">
+          <title>Guayaquil, Ecuador</title>
+          <rect width="22" height="3" y="0" fill="#38bdf8"/>
+          <rect width="22" height="3" y="3" fill="#ffffff"/>
+          <rect width="22" height="3" y="6" fill="#38bdf8"/>
+          <rect width="22" height="3" y="9" fill="#ffffff"/>
+          <rect width="22" height="3" y="12" fill="#38bdf8"/>
+          <polygon points="6,6.4 6.3,7.2 7.1,7.2 6.5,7.7 6.7,8.5 6,8 5.3,8.5 5.5,7.7 4.9,7.2 5.7,7.2" fill="#ffffff"/>
+          <polygon points="11,6.4 11.3,7.2 12.1,7.2 11.5,7.7 11.7,8.5 11,8 10.3,8.5 10.5,7.7 9.9,7.2 10.7,7.2" fill="#ffffff"/>
+          <polygon points="16,6.4 16.3,7.2 17.1,7.2 16.5,7.7 16.7,8.5 16,8 15.3,8.5 15.5,7.7 14.9,7.2 15.7,7.2" fill="#ffffff"/>
+        </svg>
+      </div>
+      <p class="rc-promo-msg">Conectamos el arte, las becas y la cultura del Ecuador. Conoce nuestros proyectos:</p>
+      <div class="rc-promo-links">
+        <a href="https://www.musicantesec.com/" target="_blank" rel="noopener noreferrer">Musicantes</a>
+        <a href="https://www.velartec.com/" target="_blank" rel="noopener noreferrer">Velartec</a>
+        <a href="https://www.musicantesec.com/puentes-sonoros/" target="_blank" rel="noopener noreferrer">Puentes Sonoros</a>
+        <a href="https://miorejita.musicantesec.com/" target="_blank" rel="noopener noreferrer">Ñuka Rinri</a>
+        <a href="https://armonilabs.musicantesec.com/" target="_blank" rel="noopener noreferrer">Armony Labs</a>
+      </div>
+    </aside>
+    <button type="button" class="rc-promo-pulsar" id="rcPromoPulsar" aria-label="Quiénes somos — Proyectos Musicantes">
+      <span class="rc-promo-pulsar-ring" aria-hidden="true"></span>
+      <img src="../icons/musicantes-isotipo.png" alt="" class="rc-pulsar-isotipo" width="24" height="24" />
+    </button>
+  </div>
+
+  <script src="microsoft-tts.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>

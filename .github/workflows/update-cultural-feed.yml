@@ -1,11 +1,10 @@
-# Copia este archivo a .github/workflows/update-cultural-feed.yml en tu repositorio de GitHub.
-# Ejecuta el recolector cada 12 horas gratis y publica data/feed.json en GitHub Pages.
+# Ejecuta el recolector cada 6 horas gratis y publica data/feed.json en GitHub Pages.
 
 name: Actualizar Feed Cultural Ecuador
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Cada 12 horas
+    - cron: "0 */6 * * *" # Cada 6 horas (00:00, 06:00, 12:00, 18:00 UTC)
   workflow_dispatch: # Permite ejecutarlo manualmente desde GitHub con 1 clic
 
 permissions:

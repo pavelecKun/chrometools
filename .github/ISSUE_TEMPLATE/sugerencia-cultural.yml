@@ -1,0 +1,39 @@
+name: Sugerencia o mensaje para Radar Cultural Ecuador
+description: Envía un evento, beca, fondo concursable, noticia o solicita añadir o retirar una fuente.
+title: "[Sugerencia] "
+labels: ["audiencia", "radar-cultural"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por escribir a **Radar Cultural Ecuador (Musicantes)**.
+        Tu mensaje será revisado antes de publicarse en el catálogo.
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de solicitud
+      options:
+        - Añadir beca, doctorado o fondo concursable
+        - Añadir evento o agenda cultural
+        - Añadir nueva fuente (RSS / WordPress / web)
+        - Corregir o retirar una fuente existente
+        - Comentario general
+    validations:
+      required: true
+  - type: input
+    id: ciudad
+    attributes:
+      label: Ciudad o alcance
+      placeholder: "Ej. Quito, Guayaquil, Cuenca, Nacional"
+  - type: input
+    id: url_oficial
+    attributes:
+      label: Enlace oficial (https://)
+      placeholder: "https://..."
+  - type: textarea
+    id: detalle
+    attributes:
+      label: Detalles del mensaje
+      description: No incluyas contraseñas ni datos personales sensibles.
+    validations:
+      required: true

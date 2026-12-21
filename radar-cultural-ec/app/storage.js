@@ -6,11 +6,19 @@ export const SETTINGS_STORAGE_KEY = 'radar_cultural_settings';
 
 export const DEFAULT_SERVER_URL =
   'https://pavelecKun.github.io/chrometools/radar-cultural-ec/data/feed.json';
+export const DEFAULT_SUGGESTION_URL =
+  'https://apps.musicantesec.com/radar-cultural/sugerencia.php';
 export const SYNC_STALE_MS = 60 * 60 * 1000;
 
 export const DEFAULT_SETTINGS = {
   theme: 'light',
+  openMode: 'fullscreen',
+  layoutMode: 'bento',
+  fontScale: 'normal',
+  accentColor: 'indigo',
+  language: 'es',
   serverUrl: DEFAULT_SERVER_URL,
+  suggestionUrl: DEFAULT_SUGGESTION_URL,
   lastSyncAt: 0,
   lastSyncStatus: 'seed',
 };
@@ -77,18 +85,30 @@ export async function saveSettings(partial, chromeApi = getChromeApi()) {
 
 export async function loadFeed({ chromeApi = getChromeApi(), fetchImpl = globalThis.fetch } = {}) {
   const local = chromeApi?.storage?.local;
+  let cached = null;
   if (local) {
     try {
       const data = await local.get(FEED_STORAGE_KEY);
       if (data?.[FEED_STORAGE_KEY]) {
-        return validateFeedPayload(data[FEED_STORAGE_KEY]);
+        cached = validateFeedPayload(data[FEED_STORAGE_KEY]);
       }
     } catch {
-      // Fallback to bundled seed
+      cached = null;
     }
   }
 
-  const seed = validateFeedPayload(await loadSeedFeed(fetchImpl));
+  let seed = null;
+  try {
+    seed = validateFeedPayload(await loadSeedFeed(fetchImpl));
+  } catch {
+    if (cached) return cached;
+    throw new Error('No se pudo cargar el catálogo cultural.');
+  }
+
+  if (cached && cached.version >= seed.version) {
+    return cached;
+  }
+
   if (local) {
     await local.set({ [FEED_STORAGE_KEY]: seed }).catch(() => {});
   }
@@ -212,4 +232,50 @@ export async function updateUrgentBadge({ chromeApi = getChromeApi(), now = new 
   } catch {
     return 0;
   }
+}
+
+export async function submitSuggestion(
+  payload,
+  { chromeApi = getChromeApi(), fetchImpl = globalThis.fetch } = {}
+) {
+  const detalle = String(payload?.detalle || '').trim();
+  if (detalle.length < 10) {
+    throw new Error('Escribe al menos 10 caracteres en tu mensaje.');
+  }
+
+  const urlOficial = String(payload?.url_oficial || '').trim();
+  if (urlOficial && !/^https?:\/\/\S+/i.test(urlOficial)) {
+    throw new Error('El enlace oficial debe empezar con https:// o http://.');
+  }
+
+  const settings = await loadSettings(chromeApi);
+  const endpoint = (settings.suggestionUrl || DEFAULT_SUGGESTION_URL).trim();
+
+  const response = await fetchImpl(endpoint, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Accept: 'application/json',
+    },
+    body: JSON.stringify({
+      tipo: payload?.tipo || 'general',
+      ciudad: String(payload?.ciudad || '').trim(),
+      url_oficial: urlOficial,
+      detalle,
+      website: String(payload?.website || '').trim(),
+    }),
+  });
+
+  let data = null;
+  try {
+    data = await response.json();
+  } catch {
+    data = null;
+  }
+
+  if (!response.ok || data?.ok === false) {
+    throw new Error(data?.error || `No se pudo enviar (${response.status}).`);
+  }
+
+  return data || { ok: true, message: 'Mensaje enviado correctamente.' };
 }
