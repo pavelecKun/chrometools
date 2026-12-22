@@ -1348,7 +1348,7 @@ html[data-theme="dark"] .bento-kicker { color: var(--rc-text); }
 }
 
 .modal-card-sm {
-  max-width: 440px;
+  max-width: 680px;
 }
 
 .modal-top {
@@ -2644,4 +2644,246 @@ html[data-font-scale="xlarge"] .reader-body {
   height: 16px;
   accent-color: var(--rc-accent);
   cursor: pointer;
+}
+
+/* =========================================================
+   UI/UX Pro — Side Panel & Narrow Viewport Polish (<= 640px)
+   ========================================================= */
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 0 12px;
+  }
+
+  .sticky-chrome {
+    padding: 8px 0;
+    gap: 8px;
+  }
+
+  .topbar {
+    gap: 8px;
+  }
+
+  .brand {
+    flex: 1 1 auto;
+    gap: 8px;
+  }
+
+  .brand-logo {
+    width: 26px;
+    height: 26px;
+  }
+
+  .brand-title {
+    font-size: 14px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .topbar-actions {
+    gap: 4px;
+  }
+
+  .icon-btn {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    padding: 0;
+    border-radius: 8px;
+  }
+
+  #fullscreenBtn.primary-pill {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 8px;
+  }
+
+  #fullscreenBtn.primary-pill span {
+    display: none;
+  }
+
+  .primary-tabs {
+    padding: 3px 16px 3px 3px;
+    border-radius: 10px;
+    -webkit-mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+  }
+
+  .primary-tabs .tab-btn {
+    height: 28px;
+    padding: 0 9px;
+    font-size: 11.5px;
+    border-radius: 8px;
+  }
+
+  .toolbar {
+    gap: 6px;
+  }
+
+  .search-city-group {
+    flex: 0 0 auto;
+    width: 100%;
+    gap: 6px;
+  }
+
+  .search-input {
+    height: 34px;
+    font-size: 12.5px;
+    border-radius: 8px;
+  }
+
+  .city-select {
+    height: 34px;
+    max-width: 116px;
+    padding: 0 8px;
+    font-size: 12px;
+    border-radius: 8px;
+    text-overflow: ellipsis;
+  }
+
+  .pill {
+    height: 30px;
+    padding: 0 10px;
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .workspace-single {
+    padding: 10px 0 8px;
+  }
+
+  .home-bento-section {
+    flex: 0 0 auto;
+    justify-content: flex-start;
+    padding: 14px;
+    border-radius: 18px;
+    gap: 14px;
+  }
+
+  .bento-hero {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .bento-hero-copy {
+    gap: 6px;
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+
+  .bento-hero-img {
+    display: block;
+    width: 72px;
+    height: 54px;
+    max-height: 54px;
+  }
+
+  .bento-hero-title {
+    font-size: 1.05rem;
+    line-height: 1.2;
+  }
+
+  .bento-hero-sub {
+    font-size: 12px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .bento-stats {
+    gap: 6px 10px;
+    font-size: 11.5px;
+  }
+
+  .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .bento-card {
+    min-height: 118px;
+    padding: 12px;
+    border-radius: 14px;
+    gap: 8px;
+  }
+
+  .bento-span-2 {
+    grid-column: span 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 92px;
+    padding: 14px;
+  }
+
+  .bento-span-2 .bento-card-copy {
+    align-items: flex-start;
+  }
+
+  .bento-kicker {
+    font-size: 11px;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .bento-span-2 .bento-kicker {
+    text-align: left;
+  }
+
+  .bento-pill {
+    padding: 5px 12px;
+    font-size: 12.5px;
+  }
+
+  .bento-card-img {
+    max-width: 72px;
+    height: 52px;
+  }
+
+  .bento-neutral {
+    grid-column: auto;
+    min-height: 118px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bento-neutral .bento-card-copy {
+    align-items: center;
+  }
+
+  .card {
+    padding: 14px;
+    border-radius: 14px;
+    gap: 8px;
+  }
+
+  .card-title {
+    font-size: 14.5px;
+  }
+
+  .card-summary {
+    font-size: 13px;
+    line-height: 1.48;
+  }
+
+  .card-actions {
+    flex-wrap: wrap;
+  }
+
+  .modal-card {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .app-footer {
+    padding: 10px 44px 14px;
+  }
 }

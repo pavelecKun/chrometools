@@ -13,8 +13,10 @@ import json
 import re
 import unicodedata
 import urllib.request
+from urllib.parse import urlencode, urljoin
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
+from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
@@ -57,7 +59,7 @@ OPPORTUNITY_TYPE_KEYWORDS: tuple[tuple[str, tuple[str, ...]], ...] = (
 )
 
 ECUADOR_CITIES: tuple[str, ...] = (
-    "Quito", "Guayaquil", "Cuenca", "Loja", "Ambato",
+    "Quito", "Guayaquil", "Samborondón", "Cuenca", "Loja", "Ambato",
     "Manta", "Portoviejo", "Riobamba", "Ibarra", "Esmeraldas",
 )
 
@@ -153,6 +155,21 @@ def http_get_bytes(url: str, timeout: int = 20) -> bytes:
         headers={
             "User-Agent": USER_AGENT,
             "Accept": "application/json, application/rss+xml, application/xml, text/html",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def http_post_bytes(url: str, form_data: dict[str, str], timeout: int = 20) -> bytes:
+    encoded = urlencode(form_data).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=encoded,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+            "Accept": "application/json, text/html",
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -304,20 +321,412 @@ def is_cultural_item(item: dict[str, Any]) -> bool:
     return any(d != "general" for d in disciplines)
 
 
+EVENT_ITEM_RE = re.compile(
+    r"\b("
+    r"clase\s+magistral|clases\s+magistrales|taller|talleres|seminario|conversatorio|"
+    r"charla|ciclo|festival|encuentro|concierto|funci[oó]n|exposici[oó]n|muestra|"
+    r"foro|congreso|coloquio|jornada|evento|eventos|agenda|inauguraci[oó]n"
+    r")\b",
+    re.IGNORECASE,
+)
+
+
+def is_event_item(item: dict[str, Any]) -> bool:
+    text = f"{item.get('titulo', '')} {item.get('resumen', '')}"
+    return bool(EVENT_ITEM_RE.search(text))
+
+
+class _OeiLinkParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.links: list[tuple[str, str]] = []
+        self._in_a = False
+        self._href = ""
+        self._parts: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag == "a":
+            self._in_a = True
+            self._href = dict(attrs).get("href") or ""
+            self._parts = []
+
+    def handle_data(self, data: str) -> None:
+        if self._in_a and data:
+            self._parts.append(data.strip())
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag == "a" and self._in_a:
+            text = re.sub(r"\s+", " ", " ".join(p for p in self._parts if p)).strip()
+            if self._href and text:
+                self.links.append((self._href, text))
+            self._in_a = False
+
+
+_OEI_DATE_RE = re.compile(
+    r"^(\d{1,2})\s+(Ene|Feb|Mar|Abr|May|Jun|Jul|Ago|Sep|Oct|Nov|Dic)\.?\s+(\d{4})\b",
+    re.IGNORECASE,
+)
+_SPANISH_MONTHS = {
+    "ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
+    "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12,
+}
+
+
+def parse_oei_html_items(raw_html: str, source: dict[str, Any]) -> list[dict[str, Any]]:
+    parser = _OeiLinkParser()
+    parser.feed(raw_html)
+    section = source.get("section", "noticias")
+    path_filter = source.get("path_filter", "/oficinas/ecuador/noticias/")
+    seen_urls: set[str] = set()
+    items: list[dict[str, Any]] = []
+
+    for href, raw_text in parser.links:
+        if path_filter not in href:
+            continue
+        url = href.strip()
+        if url in seen_urls:
+            continue
+        seen_urls.add(url)
+
+        clean_title = re.sub(r"^(Última hora|Screenshot)\s+", "", raw_text, flags=re.IGNORECASE).strip()
+        parsed_date = None
+        m = _OEI_DATE_RE.match(clean_title)
+        if m:
+            day, mon_str, year = int(m.group(1)), m.group(2).lower()[:3], int(m.group(3))
+            mon = _SPANISH_MONTHS.get(mon_str)
+            if mon:
+                parsed_date = f"{year:04d}-{mon:02d}-{day:02d}"
+            clean_title = clean_title[m.end():].strip(" ·-")
+
+        if len(clean_title) < 12 or clean_title.lower().startswith("ver todas"):
+            continue
+
+        disciplines = classify_disciplines(clean_title, source.get("default_disciplines"))
+        city = detect_city(clean_title, source.get("default_city", "Nacional"))
+        item: dict[str, Any] = {
+            "id": make_id(source["id"], url),
+            "titulo": clean_title[:160],
+            "institucion": source["name"],
+            "disciplinas": disciplines,
+            "ciudad": city,
+            "resumen": f"{clean_title[:200]} — Publicado por {source['name']}.",
+            "url_oficial": url,
+        }
+        if section == "oportunidades":
+            item["tipo"] = classify_opportunity_type(
+                clean_title, source.get("default_type", "fondo_concursable")
+            )
+            item["alcance"] = source.get("default_alcance", "Nacional")
+            if parsed_date:
+                item["fecha_cierre"] = parsed_date
+        else:
+            if parsed_date:
+                item["fecha"] = parsed_date
+        items.append(item)
+
+    return items
+
+
+def parse_html_events(raw_html: str, source: dict[str, Any]) -> list[dict[str, Any]]:
+    base_url = source["url"]
+    path_filter = source.get("path_filter", "/eventos/")
+    max_items = source.get("max_items") or 8
+
+    event_urls: list[str] = []
+    seen: set[str] = set()
+    for href in re.findall(r'href=["\']([^"\']+)["\']', raw_html, re.I):
+        if path_filter not in href or "format=ical" in href:
+            continue
+        full_url = urljoin(base_url, href.strip())
+        if full_url not in seen:
+            seen.add(full_url)
+            event_urls.append(full_url)
+            if len(event_urls) >= max_items:
+                break
+
+    items: list[dict[str, Any]] = []
+    for ev_url in event_urls:
+        try:
+            detail_html = http_get_bytes(ev_url, timeout=12).decode("utf-8", errors="ignore")
+        except Exception:
+            continue
+
+        h1_match = re.search(r"<h1[^>]*>(.*?)</h1>", detail_html, re.S | re.I)
+        title_match = re.search(r"<title[^>]*>(.*?)</title>", detail_html, re.S | re.I)
+        raw_title = clean_html(h1_match.group(1)) if h1_match else ""
+        if not raw_title and title_match:
+            raw_title = clean_html(title_match.group(1))
+        raw_title = re.sub(
+            r"\s*(?:\||—|-)\s*(?:Teatro\s+S[aá]nchez\s+Aguilar|Casa\s+de\s+la\s+M[uú]sica(?:\s+Quito)?)\s*$",
+            "",
+            raw_title,
+            flags=re.I,
+        ).strip()
+        if not raw_title or len(raw_title) < 3:
+            continue
+
+        desc_match = re.search(
+            r'<meta[^>]+(?:name=["\']description["\']|property=["\']og:description["\'])[^>]+content=["\']([^"\']*)["\']',
+            detail_html,
+            re.I,
+        )
+        resumen = clean_html(desc_match.group(1)) if desc_match else ""
+        if not resumen:
+            resumen = f"Función y programación en cartelera de {source['name']}."
+
+        disciplines = classify_disciplines(f"{raw_title} {resumen}", source.get("default_disciplines"))
+        items.append(
+            {
+                "id": make_id(source["id"], ev_url),
+                "titulo": raw_title[:160],
+                "institucion": source["name"],
+                "disciplinas": disciplines,
+                "ciudad": source.get("default_city", "Nacional"),
+                "lugar": source.get("default_venue", source["name"]),
+                "resumen": resumen[:240],
+                "url_oficial": ev_url,
+            }
+        )
+    return items
+
+
+def _extract_event_jsonld(raw_html: str) -> dict[str, Any]:
+    """Extrae el primer bloque JSON-LD de tipo Event encontrado en la página."""
+    for match in re.finditer(
+        r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+        raw_html,
+        re.S | re.I,
+    ):
+        try:
+            payload = json.loads(match.group(1).strip())
+        except Exception:
+            continue
+        candidates = payload if isinstance(payload, list) else [payload]
+        for node in candidates:
+            if not isinstance(node, dict):
+                continue
+            node_type = node.get("@type")
+            if node_type == "Event" or (isinstance(node_type, list) and "Event" in node_type):
+                return node
+    return {}
+
+
+def parse_tribe_events(payload: dict[str, Any], source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Parsea la API REST de The Events Calendar (/wp-json/tribe/events/v1/events)."""
+    events = payload.get("events") if isinstance(payload, dict) else None
+    if not isinstance(events, list):
+        return []
+    items: list[dict[str, Any]] = []
+    for ev in events:
+        url = (ev.get("url") or "").strip()
+        title = clean_html(ev.get("title") or "")
+        if not title or not url:
+            continue
+        raw_desc = ev.get("description") or ev.get("excerpt") or ""
+        resumen = clean_html(raw_desc)
+        full_content = clean_html_paragraphs(raw_desc)
+        start_iso = parse_iso_date(ev.get("start_date"))
+        end_iso = parse_iso_date(ev.get("end_date"))
+        venue_obj = ev.get("venue") if isinstance(ev.get("venue"), dict) else {}
+        venue_name = clean_html(venue_obj.get("venue") or "") or source.get("default_venue", source["name"])
+        combined = f"{title} {resumen}"
+        item: dict[str, Any] = {
+            "id": make_id(source["id"], url),
+            "titulo": title[:160],
+            "institucion": source["name"],
+            "disciplinas": classify_disciplines(combined, source.get("default_disciplines")),
+            "ciudad": detect_city(combined, source.get("default_city", "Nacional")),
+            "lugar": venue_name,
+            "resumen": (resumen[:260] if resumen else f"Programación cultural de {source['name']}."),
+            "url_oficial": url,
+        }
+        if start_iso:
+            item["fecha_inicio"] = start_iso
+        if end_iso and end_iso != start_iso:
+            item["fecha_cierre"] = end_iso
+        if full_content:
+            item["contenido"] = full_content
+        items.append(item)
+    return items
+
+
+def parse_mec_events(
+    posts: list[dict[str, Any]],
+    source: dict[str, Any],
+    today: date | None = None,
+    fetch_detail: bool = True,
+) -> list[dict[str, Any]]:
+    """Parsea eventos de Modern Events Calendar (/wp-json/wp/v2/mec-events) enriqueciendo fechas desde JSON-LD."""
+    ref_today = today or date.today()
+    max_age_days = source.get("max_age_days")
+    items = parse_wp_json_items(posts, source)
+    enriched: list[dict[str, Any]] = []
+
+    for item in items:
+        ev_url = item.get("url_oficial") or ""
+        start_iso = item.get("fecha_inicio")
+        end_iso = None
+        venue = source.get("default_venue", source["name"])
+
+        if fetch_detail and ev_url:
+            try:
+                detail_html = http_get_bytes(ev_url, timeout=15).decode("utf-8", errors="ignore")
+                ld = _extract_event_jsonld(detail_html)
+                ld_start = parse_iso_date(ld.get("startDate"))
+                ld_end = parse_iso_date(ld.get("endDate"))
+                if ld_start:
+                    start_iso = ld_start
+                if ld_end:
+                    end_iso = ld_end
+                loc = ld.get("location")
+                if isinstance(loc, dict):
+                    loc_name = clean_html(loc.get("name") or "")
+                    if loc_name:
+                        venue = loc_name
+            except Exception:
+                pass
+
+        if isinstance(max_age_days, int) and max_age_days >= 0:
+            check_iso = end_iso or start_iso
+            if check_iso:
+                try:
+                    if date.fromisoformat(check_iso) < ref_today - timedelta(days=max_age_days):
+                        continue
+                except ValueError:
+                    pass
+
+        if start_iso:
+            item["fecha_inicio"] = start_iso
+        if end_iso and end_iso != start_iso:
+            item["fecha_cierre"] = end_iso
+        item["lugar"] = venue
+        enriched.append(item)
+
+    return enriched
+
+
+def parse_wp_page_agenda(pages: list[dict[str, Any]], source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Extrae la agenda cultural mensual publicada en una página WordPress (/wp-json/wp/v2/pages?slug=...)."""
+    if not pages or not isinstance(pages, list):
+        return []
+    page = pages[0]
+    raw_html = (page.get("content") or {}).get("rendered", "")
+    page_url = source.get("public_url") or (page.get("link") or "").strip()
+    if not raw_html or not page_url:
+        return []
+
+    heading_match = re.search(r"<h[1-3][^>]*>(.*?)</h[1-3]>", raw_html, re.S | re.I)
+    heading = clean_html(heading_match.group(1)) if heading_match else ""
+    page_title = clean_html((page.get("title") or {}).get("rendered", ""))
+    title = heading or page_title or f"Agenda Cultural — {source['name']}"
+    if source["name"].lower() not in title.lower():
+        title = f"{title} — {source['name']}"
+
+    full_content = clean_html_paragraphs(raw_html)
+    resumen = clean_html(raw_html)[:260] or f"Programación cultural de {source['name']}."
+    mod_iso = parse_iso_date(page.get("modified") or page.get("date"))
+
+    pdf_match = re.search(r'href=["\'](https?://[^"\']+\.pdf)["\']', raw_html, re.I)
+    if pdf_match and pdf_match.group(1) not in full_content:
+        full_content = f"{full_content}\n\nPrograma descargable (PDF): {pdf_match.group(1)}".strip()
+
+    item: dict[str, Any] = {
+        "id": make_id(source["id"], f"{page_url}#{mod_iso or ''}"),
+        "titulo": title[:160],
+        "institucion": source["name"],
+        "disciplinas": classify_disciplines(f"{title} {resumen}", source.get("default_disciplines")),
+        "ciudad": source.get("default_city", "Nacional"),
+        "lugar": source.get("default_venue", source["name"]),
+        "resumen": resumen,
+        "url_oficial": page_url,
+    }
+    if mod_iso:
+        item["fecha_inicio"] = mod_iso
+    if full_content:
+        item["contenido"] = full_content
+    return [item]
+
+
+def parse_fomento_ifaic(payload: list[Any], source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Parsea la respuesta de lib/php/informacionPaginaConcursosDetalles.php del portal de Fomento Cultural."""
+    if not isinstance(payload, list) or len(payload) < 2 or not isinstance(payload[1], str):
+        return []
+
+    html = payload[1]
+    base_url = source.get("public_base_url", "https://fomento.culturaypatrimonio.gob.ec/")
+    blocks = re.split(r'<div class="citem\s+([^"]+)">', html)[1:]
+    items: list[dict[str, Any]] = []
+
+    for i in range(0, len(blocks) - 1, 2):
+        cls = blocks[i].strip()
+        body = blocks[i + 1]
+        href_m = re.search(r'href=["\'](concursoDetalle\?hash=[^"\']+)["\']', body, re.I)
+        badge_m = re.search(r'<div class="badge[^"]*">(.*?)</div>', body, re.S | re.I)
+        h4_m = re.search(r'<h4[^>]*>(.*?)</h4>', body, re.S | re.I)
+        p_m = re.search(r'<p class="text-primary[^"]*">(.*?)</p>', body, re.S | re.I)
+
+        badge = clean_html(badge_m.group(1)) if badge_m else ""
+        h4 = clean_html(h4_m.group(1)) if h4_m else ""
+        title = clean_html(p_m.group(1)) if p_m else ""
+        if not href_m or not title:
+            continue
+        if "cerrado" in cls.lower() or "cerrado" in badge.lower():
+            continue
+        if not badge:
+            continue
+
+        ev_url = urljoin(base_url, href_m.group(1).strip())
+        combined = f"{title} {h4} {cls}"
+        item: dict[str, Any] = {
+            "id": make_id(source["id"], ev_url),
+            "titulo": title[:160],
+            "tipo": classify_opportunity_type(combined, source.get("default_type", "fondo_concursable")),
+            "institucion": source["name"],
+            "disciplinas": classify_disciplines(combined, source.get("default_disciplines")),
+            "alcance": source.get("default_alcance", "Nacional"),
+            "ciudad": source.get("default_city", "Todo el Ecuador"),
+            "resumen": f"{h4} ({badge}) — {title}".strip()[:260],
+            "url_oficial": ev_url,
+            "destacado": False,
+        }
+        items.append(item)
+    return items
+
+
 def fetch_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     src_type = source.get("type")
     url = source["url"]
-    raw = http_get_bytes(url)
-    if src_type == "wp_json":
-        posts = json.loads(raw.decode("utf-8"))
-        items = parse_wp_json_items(posts if isinstance(posts, list) else [], source)
-    elif src_type == "rss":
-        items = parse_rss_items(raw, source)
+    if src_type == "fomento_ifaic":
+        raw = http_post_bytes(url, {"institucion": source.get("institucion_hash", "c4ca4238a0b923820dcc509a6f75849b")})
+        payload = json.loads(raw.decode("utf-8"))
+        items = parse_fomento_ifaic(payload if isinstance(payload, list) else [], source)
     else:
-        raise ValueError(f"Tipo de fuente no soportado: {src_type}")
+        raw = http_get_bytes(url)
+        if src_type == "wp_json":
+            posts = json.loads(raw.decode("utf-8"))
+            items = parse_wp_json_items(posts if isinstance(posts, list) else [], source)
+        elif src_type == "tribe_events":
+            payload = json.loads(raw.decode("utf-8"))
+            items = parse_tribe_events(payload if isinstance(payload, dict) else {}, source)
+        elif src_type == "mec_events":
+            posts = json.loads(raw.decode("utf-8"))
+            items = parse_mec_events(posts if isinstance(posts, list) else [], source)
+        elif src_type == "wp_page_agenda":
+            pages = json.loads(raw.decode("utf-8"))
+            items = parse_wp_page_agenda(pages if isinstance(pages, list) else [], source)
+        elif src_type == "rss":
+            items = parse_rss_items(raw, source)
+        elif src_type == "oei_html":
+            items = parse_oei_html_items(raw.decode("utf-8", errors="ignore"), source)
+        elif src_type == "html_events":
+            items = parse_html_events(raw.decode("utf-8", errors="ignore"), source)
+        else:
+            raise ValueError(f"Tipo de fuente no soportado: {src_type}")
 
     if source.get("filter_cultural"):
         items = [it for it in items if is_cultural_item(it)]
+    if source.get("filter_events"):
+        items = [it for it in items if is_event_item(it)]
     items = [
         it
         for it in items

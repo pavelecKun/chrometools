@@ -55,7 +55,7 @@
   },
   {
     "id": "ifci-convocatorias",
-    "name": "IFCI Ecuador",
+    "name": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
     "type": "wp_json",
     "url": "https://www.creatividad.gob.ec/wp-json/wp/v2/posts?per_page=10",
     "section": "oportunidades",
@@ -63,6 +63,31 @@
     "default_disciplines": ["general"],
     "default_city": "Todo el Ecuador",
     "default_alcance": "Nacional"
+  },
+  {
+    "id": "ifaic-fomento-convocatorias",
+    "name": "IFAIC — Sistema de Fomento Cultural",
+    "type": "fomento_ifaic",
+    "url": "https://fomento.culturaypatrimonio.gob.ec/lib/php/informacionPaginaConcursosDetalles.php",
+    "public_base_url": "https://fomento.culturaypatrimonio.gob.ec/",
+    "institucion_hash": "c4ca4238a0b923820dcc509a6f75849b",
+    "section": "oportunidades",
+    "default_type": "fondo_concursable",
+    "default_disciplines": ["general"],
+    "default_city": "Todo el Ecuador",
+    "default_alcance": "Nacional",
+    "max_items": 15
+  },
+  {
+    "id": "ifaic-agenda",
+    "name": "IFAIC — Clases Magistrales y Eventos",
+    "type": "rss",
+    "url": "https://www.creatividad.gob.ec/feed/",
+    "section": "agenda",
+    "default_disciplines": ["general"],
+    "default_city": "Nacional",
+    "filter_events": true,
+    "max_items": 10
   },
   {
     "id": "cce-noticias",
@@ -177,5 +202,124 @@
     "default_disciplines": ["general"],
     "default_city": "Nacional",
     "max_items": 8
+  },
+  {
+    "id": "oei-ecuador-noticias",
+    "name": "OEI Ecuador",
+    "type": "oei_html",
+    "url": "https://oei.int/oficinas/ecuador/",
+    "path_filter": "/oficinas/ecuador/noticias/",
+    "section": "noticias",
+    "default_disciplines": ["general"],
+    "default_city": "Quito",
+    "filter_cultural": true,
+    "max_items": 6
+  },
+  {
+    "id": "oei-ecuador-convocatorias",
+    "name": "OEI Ecuador — Convocatorias",
+    "type": "oei_html",
+    "url": "https://oei.int/oficinas/ecuador/",
+    "path_filter": "/oficinas/ecuador/contrataciones/",
+    "section": "oportunidades",
+    "default_type": "fondo_concursable",
+    "default_disciplines": ["general"],
+    "default_city": "Todo el Ecuador",
+    "default_alcance": "Nacional",
+    "max_items": 6
+  },
+  {
+    "id": "tsa-samborondon-agenda",
+    "name": "Teatro Sánchez Aguilar",
+    "type": "html_events",
+    "url": "https://www.teatrosanchezaguilar.org/",
+    "path_filter": "/web-tsa/evento/",
+    "section": "agenda",
+    "default_disciplines": ["teatro", "musica", "danza"],
+    "default_city": "Guayaquil / Samborondón",
+    "default_venue": "Teatro Sánchez Aguilar · Samborondón",
+    "max_items": 8
+  },
+  {
+    "id": "elteatro-quito-agenda",
+    "name": "El Teatro (Quito)",
+    "type": "html_events",
+    "url": "https://www.elteatro.com.ec/",
+    "path_filter": "/eventos/",
+    "section": "agenda",
+    "default_disciplines": ["teatro", "danza", "musica"],
+    "default_city": "Quito",
+    "default_venue": "El Teatro · CCI / Scala / Paseo San Francisco",
+    "max_items": 8
+  },
+  {
+    "id": "casadelamusica-quito-agenda",
+    "name": "Casa de la Música (Quito)",
+    "type": "html_events",
+    "url": "https://www.casadelamusica.ec/programacion/",
+    "path_filter": "/programacion/",
+    "section": "agenda",
+    "default_disciplines": ["musica"],
+    "default_city": "Quito",
+    "default_venue": "Casa de la Música · Quito",
+    "max_items": 12
+  },
+  {
+    "id": "tca-guayaquil-agenda",
+    "name": "Teatro Centro de Arte (Guayaquil)",
+    "type": "html_events",
+    "url": "https://www.teatrocentrodearte.org/eventos",
+    "path_filter": "evento/",
+    "section": "agenda",
+    "default_disciplines": ["teatro", "musica", "danza"],
+    "default_city": "Guayaquil",
+    "default_venue": "Teatro Centro de Arte · Km 4.5 Vía a la Costa, Guayaquil",
+    "max_items": 10
+  },
+  {
+    "id": "af-quito-agenda",
+    "name": "Alianza Francesa de Quito",
+    "type": "wp_page_agenda",
+    "url": "https://www.afquito.org.ec/wp-json/wp/v2/pages?slug=agenda-cultural",
+    "public_url": "https://www.afquito.org.ec/agenda-cultural/",
+    "section": "agenda",
+    "default_disciplines": ["cine", "musica", "visuales", "literatura"],
+    "default_city": "Quito",
+    "default_venue": "Alianza Francesa de Quito · Av. Eloy Alfaro N32-468 y Bélgica"
+  },
+  {
+    "id": "af-guayaquil-agenda",
+    "name": "Alianza Francesa de Guayaquil",
+    "type": "tribe_events",
+    "url": "https://afguayaquil.org.ec/af/wp-json/tribe/events/v1/events?categories=cultura,entretenimiento&per_page=10",
+    "section": "agenda",
+    "default_disciplines": ["cine", "musica", "visuales", "literatura"],
+    "default_city": "Guayaquil",
+    "default_venue": "Alianza Francesa de Guayaquil · Hurtado 436 y José Mascote",
+    "max_items": 10
+  },
+  {
+    "id": "ccea-guayaquil-agenda",
+    "name": "Centro Cultural Ecuatoriano Alemán (Guayaquil)",
+    "type": "mec_events",
+    "url": "https://centroaleman.org/wp-json/wp/v2/mec-events?per_page=10",
+    "section": "agenda",
+    "default_disciplines": ["cine", "musica", "visuales", "teatro"],
+    "default_city": "Guayaquil",
+    "default_venue": "Centro Cultural Ecuatoriano Alemán · Av. Francisco Boloña 719, Guayaquil",
+    "max_age_days": 90,
+    "max_items": 10
+  },
+  {
+    "id": "humboldt-quito-agenda",
+    "name": "Asociación Humboldt / Centro Goethe (Quito)",
+    "type": "mec_events",
+    "url": "https://asociacion-humboldt.org.ec/wp-json/wp/v2/mec-events?per_page=10",
+    "section": "agenda",
+    "default_disciplines": ["cine", "musica", "visuales", "teatro"],
+    "default_city": "Quito",
+    "default_venue": "Asociación Humboldt / Centro Goethe · Vancouver E5-54 y Polonia, Quito",
+    "max_age_days": 90,
+    "max_items": 10
   }
 ]

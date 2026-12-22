@@ -1,6 +1,6 @@
 {
-  "version": 1797944569,
-  "updatedAt": "2026-12-22T13:02:49.939492+00:00",
+  "version": 1797957001,
+  "updatedAt": "2026-12-22T16:30:01.791172+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -133,6 +133,45 @@
       "destacado": false
     },
     {
+      "id": "opp-oei-ecuador-convocatorias",
+      "tipo": "fondo_concursable",
+      "titulo": "OEI Ecuador — Concursos, Convocatorias y Licitaciones Culturales",
+      "institucion": "OEI — Organización de Estados Iberoamericanos (Ecuador)",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2027-12-31",
+      "monto_o_beneficio": "Convocatorias, consultorías y premios culturales",
+      "resumen": "Portal oficial de convocatorias, concursos, licitaciones y asistencias técnicas de la OEI en Ecuador e Iberoamérica para proyectos de cultura, patrimonio e industrias creativas.",
+      "url_oficial": "https://oei.int/licitaciones-y-convocatorias/"
+    },
+    {
+      "id": "opp-oei-rutas-culturales",
+      "tipo": "fondo_concursable",
+      "titulo": "OEI — Programa de Rutas, Premios y Cooperación Cultural Iberoamericana",
+      "institucion": "OEI — Organización de Estados Iberoamericanos",
+      "disciplinas": [
+        "general",
+        "visuales",
+        "musica",
+        "literatura",
+        "teatro"
+      ],
+      "alcance": "Internacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2027-12-31",
+      "monto_o_beneficio": "Certificaciones, redes y fondos regionales",
+      "resumen": "Iniciativas iberoamericanas de la OEI para salvaguarda del patrimonio inmaterial, industrias creativas, educación artística y circulación cultural desde Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/"
+    },
+    {
       "id": "ifci-convocatorias-d6a524b76f",
       "titulo": "Plan Institucional 2025-2029 IFAIC",
       "disciplinas": [
@@ -143,7 +182,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/12/21/plan-institucional-2025-2029-ifaic/",
       "contenido": "Plan Institucional 2025-2029 IFAIC-signed-signed-signed",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -158,7 +197,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/08/06/nace-la-red-ameroibericana-para-la-movilidad-artistica-y-abre-su-primera-convocatoria-internacional/",
       "contenido": "Con el objetivo de transformar la manera en que se entienden y gestionan las artes escénicas en la región, la Red Ameroibericana para la Movilidad Artística (RAMA) ha anunciado oficialmente la apertura de su primera convocatoria. Esta iniciativa busca reunir a artistas, personas gestoras, programadoras y agentes del sector en todo el Espacio Cultural Iberoamericano para fortalecer sus capacidades de internacionalización, circulación y cooperación.\n\nEl proyecto concibe la movilidad no solo como el traslado físico entre países, sino como una herramienta clave para el intercambio de conocimientos, la construcción de alianzas colectivas y el fortalecimiento de los ecosistemas culturales desde un enfoque descentralizado, inclusivo y comunitario.\n\nRAMA surge como respuesta directa a los hallazgos del estudio “El futuro de la movilidad de las Artes Escénicas en Iberoamérica” (2023) y del IBERESCENA Lab (2025). La iniciativa cuenta con la coordinación de un equipo multidisciplinario integrado por Daisy Servigna (Venezuela/Costa Rica), Magdalena Morales Valdés (Guatemala), Nicolás Lozano Galindo (Colombia) y Pamela Mondaca (Chile/España), además del impulso del Programa IBERESCENA, la Secretaría General Iberoamericana (SEGIB) y el apoyo de la Agencia Española de Cooperación Internacional para el Desarrollo (AECID).\n\nDetalles y claves de la convocatoria\n\nA quién va dirigida: Artistas, gestores, colectivos y agentes de las artes escénicas con trayectoria media o alta en proyectos de movilidad que busquen aportar su experiencia a una red de aprendizaje entre pares.\n\nCupos: Se seleccionará a 10 participantes representantes de diversos países del espacio ameroibericano.\n\nModalidad y fechas del programa: Se realizará en formato virtual mediante siete encuentros de dos horas (entre el 2 de septiembre y el 7 de octubre de 2026).\n\nResultado clave: El grupo participante construirá la Caja de Herramientas RAMA , un recurso interactivo de acceso abierto que compilará metodologías, estrategias y buenas prácticas para la movilidad regional.\n\nFechas de postulación y contacto\n\nPlazo de inscripción: Del 5 al 19 de agosto de 2026.\n\nAnuncio de resultados: 28 de agosto de 2026.\n\nInformación y consultas: Quienes tengan interés pueden solicitar las bases, acceder al formulario de inscripción o enviar sus dudas directamente al correo electrónico rama.movilidad@gmail.com .",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -173,7 +212,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/07/21/programa-puentes-un-ciclo-de-clases-magistrales-para-impulsar-la-industria-musical-independiente/",
       "contenido": "En el marco del programa Puentes: Aprende y Conecta , el Instituto de Fomento a las Creatividades e Innovación (IFAIC) anuncia el inicio de un ciclo de tres clases magistrales diseñado para fortalecer las capacidades profesionales de artistas, gestores, productores y sellos del sector musical independiente .\n\nEl objetivo general de este ciclo de formación intensiva es dotar al sector de herramientas teóricas y prácticas para dar el salto al mercado internacional, comprender la lógica de los territorios y dinámicas de circulación, y consolidar redes de asociatividad que sostengan la autonomía y el desarrollo de la música independiente .\n\nProgramación y Fichas de los Talleres\n\nClase 1: La Estrategia Global (Con BIME)\n\nObjetivo del taller: Entender qué buscan los grandes mercados internacionales y cómo preparar un proyecto artístico para dar el salto de forma estratégica.\n\nExperiencia del Mentor: Felipe Jaramillo (Colombia) es una de las voces más destacadas de la industria musical latinoamericana. Con más de 20 años de trayectoria, dirige BIME Bogotá, es cofundador de Last Tour América y fundador de DIEZ, habiendo liderado proyectos junto a artistas, marcas y plataformas globales entre América Latina y Europa.\n\n¿Qué aprenderán las y los participantes?\n\nClaves para la internacionalización de proyectos musicales en mercados globales.\n\nCriterios de evaluación sobre lo que buscan los grandes mercados e inversionistas de la industria.\n\nEstrategias prácticas de preparación y posicionamiento antes de encarar mercados internacionales.\n\nFecha y Hora: Lunes 27 de julio de 2026 | 15:00 a 17:00.\n\nModalidad: Virtual (Zoom).\n\nEnlace de Registro: Inscríbete aquí para el Día 1 (BIME)\n\nClase 2: Antes de salir: diagnóstico, mercados y rutas para la circulación musical\n\nObjetivo del taller: Proponer herramientas para que los actores del ecosistema diagnostiquen su punto de partida, reconozcan sus activos circulables y tracen rutas sostenibles en el tiempo.\n\nExperiencia de la Mentora: Gricel Onofre (Ecuador) es gestora cultural y agente musical, directora de Astilla Agencia y A&R de AYAU! Music. Cuenta con amplia trayectoria en el desarrollo de artistas, booking y circulación internacional, habiendo participado en plataformas de referencia como BIME, MICSUR, Circulart y Bogotá Music Market, acompañando proyectos como Estamos Perdidos, LaTorre y Flix Pussy Cola.\n\n¿Qué aprenderán las y los participantes?\n\nComprender las lógicas de los mercados y reconocer los actores e intercambios que coexisten en ellos.\n\nIdentificar su propia posición en el ecosistema y reconocer qué repertorios, servicios o conocimientos poner en circulación.\n\nFormular objetivos claros de circulación diferenciando aprendizaje, posicionamiento, redes y ventas.\n\nAnalizar la pertinencia de un mercado y detectar cuando una oportunidad es estratégica o prematura.\n\nMapear redes profesionales como infraestructura estratégica y proyectar pasos concretos y sostenibles.\n\nFecha y Hora: Miércoles 29 de julio de 2026 | 15:00 a 17:00.\n\nModalidad: Virtual (Zoom).\n\nEnlace de Registro: Inscríbete aquí para el Día 2 (Astilla Agencia)\n\nClase 3: Unidos somos más fuertes: redes nacionales e internacionales (Con WIN)\n\nObjetivo del taller: Explorar el papel de las asociaciones como herramientas de cooperación, representación y defensa gremial, ofreciendo una hoja de ruta práctica para crear asociatividad sectorial desde cero.\n\nExperiencia de la Mentora: Noemí Planas Varon (España) es CEO de la Worldwide Independent Network (WIN), la organización global que conecta a la comunidad musical independiente. Fue miembro de la junta directiva de IMPALA (Europa) y fundadora de la UFI (España). Reconocida por Billboard como Indie Power Player y galardonada con el Caldas Award 2023, posee una vasta trayectoria en sellos, festivales y defensa de intereses gremiales.\n\n¿Qué aprenderán las y los participantes?\n\nEl valor estratégico de la asociación colectiva para fortalecer la posición frente a plataformas, gobiernos y multinacionales.\n\nPasos concretos para crear una asociación sectorial adaptando lecciones prácticas de Chile, Paraguay, Brasil y Argentina al contexto ecuatoriano.\n\nDetectar oportunidades de acceso a beneficios y economías de escala que resultan difíciles de alcanzar de forma individual.\n\nFecha y Hora: Jueves 30 de julio de 2026 | 15:00 a 17:00.\n\nModalidad / Lugar: Presencial en el Auditorio de la Biblioteca Nacional Eugenio Espejo, Quito (Aforo: 150 cupos).\n\nEnlace de Registro: Inscríbete aquí para el Día 3 (WIN)\n\nDatos Generales y Convocatoria\n\nDirigido a: Músicos, agrupaciones, gestores culturales, managers , productores, sellos discográficos, editoriales y distribuidores digitales .\n\nAcceso: Totalmente libre, previo registro obligatorio en los formularios individuales de cada taller .",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -188,7 +227,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/07/02/colombia-sera-la-sede-de-la-cuarta-edicion-de-la-orquesta-juvenil-iberoamericana-2026/",
       "contenido": "Del 14 al 20 de julio de 2026, Colombia se convertirá en el epicentro musical de la región al acoger la cuarta edición de la Orquesta Juvenil Iberoamericana (OJI 2026). Esta destacada iniciativa del Programa Iberorquestas Juveniles reunirá a 78 jóvenes intérpretes provenientes de 15 países: Argentina, Brasil, Chile, Colombia, Costa Rica, Cuba, Ecuador, El Salvador, España, Guatemala, Honduras, México, Panamá, Portugal y Uruguay.\n\nEl encuentro, liderado por el Ministerio de las Culturas, las Artes y los Saberes de Colombia en articulación con Iberorquestas Juveniles, la Cooperación Española y la Secretaría General Iberoamericana, cuenta además con el apoyo de la Fundación Caucamerata. El proceso estará estructurado en tres momentos clave: una residencia artística, el Foro Juvenil Iberoamericano y una agenda de conciertos.\n\nResidencia en Cajicá y el orgullo de la delegación ecuatoriana\n\nBajo la dirección de la maestra colombiana María Camila Barbosa Aristizábal, la orquesta desarrollará una residencia artística entre el 14 y el 19 de julio en el Instituto Municipal de Cultura y Turismo de Cajicá (Cundinamarca). Los jóvenes músicos contarán con ensayos seccionales y de conjunto guiados por talleristas de la Orquesta Sinfónica Nacional de Colombia.\n\nDentro de la selecta delegación internacional, Ecuador marca una presencia destacada gracias al talento de dos jóvenes músicos de la provincia del Azuay, quienes resultaron ganadores de las plazas tras un riguroso proceso de selección: el violinista Bryan Beltrán y el trompetista Fabian Tigre, quienes dejarán en alto el nombre del país en este importante escenario regional.\n\nEl repertorio de la OJI 2026 estará integrado por seis obras del patrimonio musical iberoamericano, entre las que figuran dos estrenos mundiales y dos estrenos en Colombia. Uno de los hitos principales de esta edición será el estreno oficial de «Rapsodia Agreste» , una obra original de Adriana Rocío Aponte Burbano que fue seleccionada mediante la convocatoria impulsada por el Ministerio de las Culturas de Colombia denominada “Mujeres Compositoras: Obra para Orquesta Sinfónica”.\n\nDiálogo y Conciertos Clausura\n\nDe forma paralela a los ensayos, se llevará a cabo el Foro Juvenil Iberoamericano. Este espacio de debate permitirá a los integrantes intercambiar reflexiones y plasmar sus propuestas en un documento de recomendaciones que buscará optimizar las futuras acciones de cooperación cultural y del Programa Iberorquestas Juveniles.\n\nComo cierre de esta experiencia de integración regional, la Orquesta Juvenil Iberoamericana ofrecerá dos conciertos con entrada libre:\n\nAuditorio del Instituto Municipal de Cultura y Turismo de Cajicá: Sábado 18 de julio de 2026, a las 7:00 p.m.\n\nTeatro Colón de Bogotá (Calle 10 No. 5-32): Lunes 20 de julio de 2026, a las 11:00 a.m.\n\nCon esta edición, la OJI 2026 reafirma el rol de la música como una herramienta para la movilidad cultural, la participación de las juventudes y la construcción de una ciudadanía iberoamericana más conectada, inclusiva y diversa.",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -203,7 +242,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/06/30/camino-a-loja-2026-convocatoria-prioriza-la-descentralizacion-artistica-en-cuatro-provincias-con-usd-60-000-en-incentivos/",
       "contenido": "Con un enfoque técnico diseñado para fortalecer las capacidades creativas en territorio, el Instituto de Fomento a las Artes, Innovación y Creatividades (IFAIC) formalizó los lineamientos de la convocatoria pública para el Programa Nacional Camino a Loja 2026 . Esta edición destinará un fondo total de USD 60.000,00 para financiar proyectos que dinamicen las artes vivas y escénicas fuera de los nodos centrales tradicionales .\n\nEl concurso seleccionará hasta un máximo de cuatro proyectos , otorgando a cada propuesta ganadora con un incentivo financiero de hasta USD 15.000,00 . La iniciativa cuenta con la articulación de la Dirección de Artes y Gestión Cultural del Festival Internacional de Artes Vivas de Loja (FIAVL), que coordinará la inclusión de los resultados artísticos en la programación oficial del festival, y de la Casa de la Cultura Ecuatoriana, que brindará soporte logístico y espacios técnicos en las localidades participantes.\n\nEnfoque territorial y requisitos de postulación\n\nPara postular, los creadores (personas naturales ecuatorianas, extranjeras con residencia permanente o personas jurídicas privadas) deberán certificar que la persona postulante reside de manera continua al menos los últimos tres años (2023, 2024 y 2025) en una de las provincias convocadas: Pastaza, Morona Santiago, Tungurahua o Santa Elena . Asimismo, se exige cargar obligatoriamente evidencias de actividad artístico-cultural correspondiente a cada uno de esos años.\n\nLas propuestas deberán estructurarse bajo la modalidad de laboratorios de creación o residencias artísticas, con una duración máxima de seis semanas y un mínimo de 54 horas efectivas de trabajo formativo. Los proyectos deberán estar dirigidos a colectivos o artistas locales y culminar, de forma obligatoria, en dos muestras públicas: una en la provincia de origen y otra en el FIAVL 2026. En concordancia con los lineamientos del festival, las obras resultantes deben alinearse conceptualmente hacia el público infantil, adolescente y juvenil.\n\nCondiciones técnicas del equipo y desembolsos\n\nEl diseño metodológico exige que los equipos de trabajo tengan un límite estricto de 12 integrantes y cuenten de manera obligatoria con una persona mentora encargada del acompañamiento pedagógico . Esta figura de mentoría puede ser externa a la provincia de origen, pero no podrá figurar como la postulante directa del proyecto .\n\nTras la publicación de los resultados y la formalización de los convenios de fomento —que tendrán una vigencia de ocho meses—, los seleccionados podrán optar por dos vías para la liberación de los recursos:\n\nA través de Pagaré (por el 80% del monto): Liberación de un primer desembolso del 80% tras la firma del convenio y el 20% restante posterior al acta de cierre.\n\nA través de Póliza o Garantía Bancaria (por el 90% del monto): Un primer desembolso del 90% tras suscribir el convenio y el 10% restante al concluir el proceso.\n\nLas postulaciones se recibirán de manera exclusiva a través de la plataforma digital del IFAIC.",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -218,7 +257,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/06/19/la-tecnica-detras-de-la-escena-como-producir-en-espacios-medianos-y-pequenos/",
       "contenido": "El Instituto de Fomento de las Artes, Innovación y Creatividades (IFAIC), a través de su programa de formación continua «Puentes: aprende y conecta» , abre las inscripciones para una nueva clase magistral enfocada en la producción técnica y logística para escenarios de formato mediano y pequeño. La iniciativa se realiza en articulación con la Secretaría de Cultura a través del Teatro Capitol.\n\nEsta masterclass propone una mirada práctica sobre aquello que muchas veces no se ve, pero sostiene cada presentación: la planificación técnica . A partir de experiencias reales en conciertos, teatros, festivales y montajes escénicos, las y los participantes podrán conocer criterios clave para organizar mejor los recursos técnicos, anticipar necesidades de montaje y optimizar los tiempos antes, durante y después de una actividad artística en vivo.\n\nDurante la sesión se abordarán herramientas y recomendaciones metodológicas orientadas a mejorar el flujo de trabajo, fortalecer la coordinación interna entre equipos y aprovechar de manera eficiente la infraestructura disponible en espacios culturales independientes o de mediana escala.\n\nUn mentor con trayectoria en territorio\n\nLa clase estará a cargo de Silvio Dario Benavides Hinojosa , profesional ecuatoriano especializado en producción técnica e ingeniería de sonido. Con dos décadas de experiencia en conciertos, teatros, festivales y giras internacionales, Benavides ha trabajado con un amplio catálogo de artistas nacionales e internacionales en Ecuador y el exterior. Actualmente se desempeña como Jefe Técnico del Teatro Capitol.\n\nCon este encuentro, el programa «Puentes: aprende y conecta» continúa impulsando espacios de aprendizaje colectivo para fortalecer las capacidades operativas, creativas y de gestión de los trabajadores de la cultura, sumando esfuerzos con instituciones clave que aportan conocimiento desde la práctica escénica diaria.\n\nDetalles del evento y registro\n\nLa convocatoria está dirigida a creadores escénicos, técnicos de audio, gestores culturales, productores musicales y personas vinculadas a la realización de espectáculos en vivo.\n\nFecha: Miércoles 24 de junio de 2026\n\nHora: 15:00 (Hora de Ecuador)\n\nDuración: 1 hora y 30 minutos\n\nModalidad: Virtual (Plataforma Zoom)\n\nAcceso: Libre, previa inscripción\n\nPara asegurar tu cupo y recibir el enlace de acceso, ingresa al siguiente enlace de registro:\n\nRegístrate aquí\n\nPara consultas o mayor información sobre el proceso, la ciudadanía puede escribir directamente al correo electrónico: fortalecimiento@creatividad.gob.ec",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -233,7 +272,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/06/19/sin-estrategia-la-ia-solo-multiplica-el-caos-ifaic-abre-clase-magistral-de-inteligencia-artificial-para-el-sector-cultural/",
       "contenido": "Hay miles de tutoriales, trucos y supuestas fórmulas mágicas circulando en redes sociales. Sin embargo, en el entorno profesional casi nadie lo dice con claridad: la Inteligencia Artificial no hace milagros, solo amplifica el criterio de quien la utiliza. Sin una estrategia clara detrás, la IA no ordena el caos digital; de hecho, puede multiplicarlo.\n\nCon esta premisa crítica, el Instituto de Fomento a la Creatividad y la Innovación (IFAIC) invita a artistas, músicos, gestores culturales y profesionales de las industrias creativas a participar en la clase magistral virtual “Introducción a la IA para gestores culturales 101” . Este espacio de formación es de acceso libre, requiere inscripción previa y se desarrolla en el marco del programa institucional PUENTES: aprende y conecta .\n\nHerramientas reales para el sector creativo\n\nEl encuentro busca desmitificar la tecnología y dotar a los asistentes de conceptos básicos y herramientas aplicables al trabajo diario en el sector cultural. Durante la sesión, que tendrá un enfoque teórico e interactivo con ejercicios de aplicación, se abordarán temas clave como:\n\nEl uso correcto y eficiente de prompts (instrucciones).\n\nLa comunicación efectiva con plataformas de Inteligencia Artificial.\n\nLa configuración de un primer entorno de trabajo en herramientas líderes como ChatGPT, Claude y Gemini.\n\nUn stack inicial de recursos tecnológicos para optimizar procesos creativos, organizativos y de productividad.\n\nUn mentor con experiencia en territorio\n\nLa clase estará a cargo de Jorge Asanza , un profesional que combina las facetas de músico, abogado y productor, con 18 años de trayectoria en la creación, operación y escalamiento de proyectos dentro de las industrias creativas. Asanza es fundador de iniciativas de gran impacto como la Isla Viva Galápagos Music Conference , MAGMA Booking Agency y Highway Producciones . En la actualidad, integra herramientas de IA de forma estratégica para potenciar el crecimiento de emprendedores y líderes culturales, alejándose del uso superficial de la tecnología.\n\nCoordenadas del evento\n\nEl IFAIC invita a la comunidad artística a no quedarse fuera de este espacio y agendar los detalles del evento:\n\nFecha: Martes, 23 de junio de 2026\n\nHora: 15:00 (Hora de Ecuador)\n\nDuración: 1 hora y 30 minutos\n\nPlataforma: Virtual (Vía Zoom, con interacción mediante el chat)\n\nCosto: Acceso libre, previa inscripción.\n\nMás información: fortalecimiento@creatividad.gob.ec\n\nPara asegurar tu cupo y recibir el enlace de acceso, regístrate directamente en el siguiente enlace:\n\nRegístrate aquí",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -248,7 +287,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/06/09/detras-del-telon-la-magia-y-seguridad-de-la-tramoya-escenica-se-revelan-en-una-clase-magistral-gratuita/",
       "contenido": "Cada función teatral es el resultado de un complejo trabajo de coordinación entre artistas, equipos técnicos y personal de apoyo. Aunque gran parte de la atención suele centrarse en lo que ocurre sobre el escenario, detrás de cada puesta en escena existe una estructura técnica invisible que permite que la experiencia llegue al público de manera segura, fluida y efectiva.\n\nCon el objetivo de acercar estos conocimientos a la ciudadanía y fortalecer las capacidades del sector, el Instituto de Fomento a las Artes, Innovación y Creatividades (IFAIC) , en el marco de su programa PUENTES: aprende y conecta , presenta la clase magistral «Tramoya Escénica: fundamentos para el trabajo técnico en teatro» . Este espacio formativo gratuito está orientado a desvelar los principios básicos que intervienen en la operación técnica de los espectáculos teatrales.\n\nLa capacitación estará liderada por Daniel González , artista escénico especializado en nuevas tecnologías del espectáculo, diseño de video y mapping. González cuenta con una destacada trayectoria en el sector: actualmente se desempeña como jefe de tramoya y rigging del Teatro Benjamín Carrión Mora de Loja y ha participado de forma activa en las nueve ediciones del prestigioso Festival Internacional de Artes Vivas de Loja , colaborando de cerca con compañías nacionales e internacionales.\n\nDurante la sesión, los asistentes podrán familiarizarse de forma práctica con:\n\nConceptos fundamentales de la tramoya escénica.\n\nOrganización y distribución de los espacios teatrales.\n\nUso básico de elementos técnicos de escenario.\n\nCriterios esenciales de seguridad para los procesos de montaje, operación en vivo y desmontaje.\n\nLa actividad se desarrollará en modalidad virtual y está abierta a artistas, gestores culturales y a toda la ciudadanía interesada en las artes escénicas.\n\nFecha: Martes, 16 de junio de 2026\n\nHorario: 15h00 a 16h30\n\nModalidad: Virtual (vía Zoom)\n\nInversión: Acceso libre, previa inscripción.\n\n¿Cómo participar? Los interesados pueden asegurar su cupo registrándose directamente a través del siguiente enlace: INSCRIPCIÓN\n\nPara obtener más información o resolver dudas, el IFAIC ha habilitado el correo electrónico: fortalecimiento@creatividad.gob.ec .\n\nEsta iniciativa forma parte de la agenda de PUENTES: aprende y conecta , un programa permanente del IFAIC enfocado en el intercambio de conocimientos, la formación continua y el fortalecimiento técnico del sector cultural en todo el país.",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -263,7 +302,7 @@
       "url_oficial": "https://creatividad.gob.ec/2026/06/01/ibermusicas-celebra-15-anos-con-el-lanzamiento-de-15-convocatorias-historicas-para-el-sector-musical/",
       "contenido": "El programa de cooperación internacional Ibermúsicas tira la casa por la ventana. En conmemoración de sus quince años de trayectoria uniendo escenas, festivales y comunidades, la plataforma anunció oficialmente la apertura de su ciclo de convocatorias 2026, presentando un abanico histórico de 15 líneas de apoyo y concursos diseñados para potenciar la internacionalización del sector musical iberoamericano.\n\nNacido originalmente como un puente regional, el programa se ha consolidado como un eje clave de políticas públicas que democratizan el acceso a la cultura, promueven la profesionalización y fomentan la cultura de paz. Para este año, la oferta no solo cubre las tradicionales ayudas a la movilidad presencial y virtual, sino que expande sus fronteras mediante alianzas estratégicas con mercados e instituciones de Europa, África, Asia y Estados Unidos.\n\nRadiografía de las 15 convocatorias 2026\n\nLas líneas de financiamiento y premios se dividen en formatos de circulación, residencias, especialización técnica, coproducción internacional y composición:\n\nMovilidad, Gestión y Programación\n\nAyuda a la circulación de profesionales de la música: Apoyo económico para la compra de pasajes aéreos destinados a giras, conciertos, investigación e intercambios de saberes en cualquier parte del mundo.\n\nAyuda a la programación musical: Financiamiento de pasajes para que festivales, ferias, mercados de música, salas de conciertos u orquestas inviten a artistas internacionales a sus programaciones.\n\nConvocatoria especial Ibermúsicas – Mid Atlantic Arts: Impulso específico para la circulación de artistas iberoamericanos en Estados Unidos , brindando soporte económico clave para los costos y procesos de visados de trabajo.\n\nConvocatoria especial Ibermúsicas – Arts Council England: Alianza estratégica para asegurar la presencia de proyectos musicales de la región en Inglaterra durante la temporada 2027.\n\nConvocatoria especial Ibermúsicas – CPLP: Línea de apoyo orientada a promover los «Viajes por la música de los países de lengua portuguesa», facilitando la llegada de profesionales de África y Asia al espacio iberoamericano.\n\nResidencias y Perfeccionamiento Técnico\n\nAyuda a artistas e investigadores para residencias: Financiamiento para proyectos creativos o de investigación colaborativa de mínimo tres semanas de duración en cualquier parte del planeta.\n\nAyuda a instituciones para residencias: Espacio para que organismos públicos o privados, coros o agrupaciones musicales actúen como anfitriones e inviten a profesionales del mundo a co-crear en sus sedes.\n\nAyuda a la especialización y el perfeccionamiento artístico y técnico: Becas financieras aplicables a estudios avanzados dentro del quehacer musical, válidas tanto en la academia institucional como en el aprendizaje particular con grandes maestras y maestros de la cultura popular.\n\nInnovación Digital y Difusión de Repertorios\n\nAyuda a proyectos virtuales: Financiamiento para iniciativas en plataformas digitales como grabación de álbumes, videoclips, streaming, talleres online o podcasts.\n\nAyuda a la promoción del repertorio iberoamericano: Apoyo económico dirigido a orquestas, coros y ensambles para la grabación en alta calidad de las obras que integran el «Catálogo Iberoamericano de Partituras».\n\nPremio Brasil – Ibermúsicas: Reconocimiento especial a proyectos o espacios que se dedican activamente a la difusión y programación de la música brasileña en circuitos internacionales.\n\nCoproducción y Concursos de Composición\n\nPremio Ibermúsicas a la creación de canciones: Concurso de co-creación de canciones populares realizado por duplas de artistas de dos países miembros diferentes, con total libertad estilística y apertura al uso de lenguas originarias.\n\nPremio Ibermúsicas a la creación de canciones para las infancias: Concurso en dupla creativa enfocado en el universo infantil, priorizando este año temáticas de ecología y cuidado ambiental.\n\nPremio Ibermúsicas de composición de obra para Orquesta Sinfónica: Creación de repertorio contemporáneo iberoamericano. Las obras ganadoras recibirán un incentivo económico y serán estrenadas oficialmente por la Orquesta Sinfónica Nacional de Cuba o la Orquesta Filarmónica Nacional de Venezuela , según corresponda.\n\nCronograma y Fechas Clave del Proceso\n\nEl sector musical de la región deberá estructurar sus carpetas técnicas bajo los siguientes plazos oficiales:\n\n1 de junio: Publicación y descarga de las bases técnicas en el portal web.\n\n15 de junio: Apertura oficial del sistema de postulaciones en línea.\n\n31 de julio: Cierre de postulaciones exclusivo para la línea Arts Council England .\n\n1 de octubre: Cierre general de postulaciones para las 14 líneas restantes.\n\n27 de noviembre: Anuncio oficial de los proyectos seleccionados y ganadores.\n\nBases y postulaciones: Las bases reglamentarias de cada concurso, los montos máximos asignados por categoría y los formularios de inscripción ya pueden revisarse directamente en: www.ibermusicas.org",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
       "destacado": false
     },
@@ -278,8 +317,50 @@
       "url_oficial": "https://creatividad.gob.ec/2026/05/29/comunidades-para-el-futuro-abre-dos-convocatorias-iberoamericanas-para-jovenes-de-las-artes-escenicas/",
       "contenido": "El programa regional IBERESCENA, en articulación con la Secretaría General Iberoamericana (SEGIB) y con el apoyo de la Agencia Española de Cooperación Internacional para el Desarrollo (AECID), anunció la apertura de dos convocatorias internacionales bajo la iniciativa “Comunidades para el Futuro. Tejiendo territorios” .\n\nEste programa de acompañamiento está dirigido específicamente a jóvenes de entre 18 y 30 años que formen parte del sector de las Artes Escénicas en los Países Miembros de IBERESCENA, impulsando el relevo generacional y el acceso equitativo a oportunidades globales.\n\nEl origen de la iniciativa\n\nEl proyecto nace como respuesta a las dificultades de acceso a fondos, redes y movilidad internacional que enfrentan los jóvenes artistas y gestores culturales en la región. Estas brechas fueron identificadas en el estudio “El futuro de la movilidad de las Artes Escénicas en Iberoamérica” (2023) y durante el IBERESCENA Lab: Laboratorio de Movilidad de las Artes Escénicas realizado en 2025.\n\nA partir de estas reflexiones, un equipo de profesionales de Colombia, Costa Rica, Perú, México y Chile ideó un formato más accesible, sostenible y descentralizado de intercambio cultural. Actualmente, el programa es liderado por las gestoras Joss Faúndez Silva (Chile) y Urpi Castro Chávez (Perú).\n\nDetalles de la primera convocatoria abierta\n\nEn esta fase se seleccionará a 18 participantes (una persona por cada País Miembro de IBERESCENA) que cuenten con proyectos en marcha vinculados a:\n\nCreación en Residencia.\n\nCoproducción de Espectáculos.\n\nProgramación de Espacios Escénicos, Festivales y Mercados.\n\n¿En qué consiste el acompañamiento? Los seleccionados formarán parte de seis encuentros virtuales entre junio y agosto de 2026 . Este espacio estará orientado al intercambio de experiencias, el acompañamiento colectivo y el fortalecimiento técnico de sus proyectos, con miras a preparar futuras postulaciones exitosas a los fondos de IBERESCENA y otras plataformas internacionales.\n\n¿Cómo postular?\n\nLas postulaciones se encuentran abiertas desde el 27 de mayo hasta el 14 de junio de 2026 . Los interesados pueden revisar los requisitos de participación y llenar el formulario de inscripción en línea a través de los canales oficiales de la plataforma de fomento.\n\nBases de la convocatoria\n\nFormulario",
       "tipo": "fondo_concursable",
-      "institucion": "IFCI Ecuador",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-8097ba6ba4",
+      "titulo": "FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=9431c87f273e507e6040fcb07dcb4509",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-812890db59",
+      "titulo": "FORTALECIMIENTO DE EMPRENDIMIENTOS CULTURALES",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — FORTALECIMIENTO DE EMPRENDIMIENTOS CULTURALES",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=e44fea3bec53bcea3b7513ccef5857ac",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-b35f4b0bbf",
+      "titulo": "MENTORÍA ESPECIALIZADA ITINERANTE",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — MENTORÍA ESPECIALIZADA ITINERANTE",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=98b297950041a42470269d56260243a1",
       "destacado": false
     },
     {
@@ -433,6 +514,45 @@
       "institucion": "Ibermúsicas",
       "alcance": "Internacional",
       "destacado": false
+    },
+    {
+      "id": "oei-ecuador-convocatorias-cc691f0c4b",
+      "titulo": "Ecuador 30 Nov. 2026 · 23:59 (Hora ECU) Ref. Diseñar, contextualizar, virtualizar e implementar un proceso formativo en mediación lectora dirigido a bibliotecar",
+      "institucion": "OEI Ecuador — Convocatorias",
+      "disciplinas": [
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Ecuador 30 Nov. 2026 · 23:59 (Hora ECU) Ref. Diseñar, contextualizar, virtualizar e implementar un proceso formativo en mediación lectora dirigido a bibliotecarios, gestores culturales y mediadores de — Publicado por OEI Ecuador — Convocatorias.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/contrataciones/cot-008-2026/",
+      "tipo": "fondo_concursable",
+      "alcance": "Nacional"
+    },
+    {
+      "id": "oei-ecuador-convocatorias-285409bb70",
+      "titulo": "Ecuador 31 Jul. 2026 · 23:59 (Hora ECU) Ref. Contratar los servicios especializados de asistencia técnica para la construcción, formulación técnica, y desarroll",
+      "institucion": "OEI Ecuador — Convocatorias",
+      "disciplinas": [
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Ecuador 31 Jul. 2026 · 23:59 (Hora ECU) Ref. Contratar los servicios especializados de asistencia técnica para la construcción, formulación técnica, y desarrollo de herramientas metodológicas para la  — Publicado por OEI Ecuador — Convocatorias.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/contrataciones/cot-ecu-017-2026/",
+      "tipo": "fondo_concursable",
+      "alcance": "Nacional"
+    },
+    {
+      "id": "oei-ecuador-convocatorias-c1c50f5faa",
+      "titulo": "Ecuador 2 Jul. 2026 · 23:59 (Hora ECU) Ref. levantamiento de información estadística de las encuestas dirigidas a artistas, gestores culturales y graduados · En",
+      "institucion": "OEI Ecuador — Convocatorias",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Ecuador 2 Jul. 2026 · 23:59 (Hora ECU) Ref. levantamiento de información estadística de las encuestas dirigidas a artistas, gestores culturales y graduados · En evaluación COT/ECU/006/2026 — Publicado por OEI Ecuador — Convocatorias.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/contrataciones/cot-ecu-006-2026/",
+      "tipo": "fondo_concursable",
+      "alcance": "Nacional"
     }
   ],
   "agenda": [
@@ -844,6 +964,168 @@
       "precio": "Entrada libre hasta llenar aforo",
       "resumen": "Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre.",
       "url_oficial": "https://teatrosucre.com/"
+    },
+    {
+      "id": "ag-oei-ecuador-eventos",
+      "titulo": "OEI Ecuador — Agenda de Eventos, Simposios y Encuentros Culturales",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "general",
+        "visuales",
+        "musica",
+        "literatura",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "fecha_inicio": "2026-12-21",
+      "fecha_cierre": "2027-12-31",
+      "hora": "Consultar programación",
+      "lugar": "Quito / Virtual · OEI Ecuador",
+      "precio": "Acceso libre / según evento",
+      "resumen": "Calendario oficial de encuentros iberoamericanos, simposios de patrimonio, mercados de industrias culturales, festivales y foros organizados o apoyados por la OEI en Ecuador.",
+      "url_oficial": "https://oei.int/eventos/"
+    },
+    {
+      "id": "ag-tsa-encendido-navidad-2026",
+      "titulo": "Encendido de la Navidad — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-11-24",
+      "fecha_cierre": "2026-11-24",
+      "hora": "18:00",
+      "lugar": "Exteriores del Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Acceso libre",
+      "resumen": "Evento familiar al aire libre en los exteriores del Teatro Sánchez Aguilar con feria infantil, coros, conciertos en vivo e inicio de la temporada navideña.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#encendido-navidad-2026"
+    },
+    {
+      "id": "ag-tsa-navidad-sinfonica-2026",
+      "titulo": "Navidad Sinfónica — Teatro Sánchez Aguilar & Orquesta Sinfónica de Guayaquil",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-12-05",
+      "fecha_cierre": "2026-12-07",
+      "hora": "19:30",
+      "lugar": "Sala Principal · Teatro Sánchez Aguilar (Samborondón)",
+      "precio": "Consultar boletería",
+      "resumen": "Concierto especial de Navidad a cargo de la Orquesta Sinfónica de Guayaquil junto al Coro Comunitario y artistas invitados en la Sala Principal del TSA.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#navidad-sinfonica-2026"
+    },
+    {
+      "id": "ag-tsa-cierre-temporada-dic-2026",
+      "titulo": "Funciones Especiales de Temporada y Clausura — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-12-15",
+      "fecha_cierre": "2026-12-23",
+      "hora": "Consultar programación",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Según función",
+      "resumen": "Cierre de temporada «Conexiones, historias que nos unen» con funciones familiares de diciembre y clausura de talleres formativos del teatro.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#cierre-temporada-2026"
+    },
+    {
+      "id": "ag-tsa-luz-pinos-2027",
+      "titulo": "Luz Pinos en Concierto — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2027-01-09",
+      "fecha_cierre": "2027-01-09",
+      "hora": "16:00",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Desde $35",
+      "resumen": "La cantautora ecuatoriana Luz Pinos presenta un concierto íntimo y cercano en el Teatro Sánchez Aguilar de Samborondón.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#luz-pinos-2027"
+    },
+    {
+      "id": "ag-tsa-giselle-ballet-2027",
+      "titulo": "Giselle (Ballet Clásico) — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "danza",
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2027-01-30",
+      "fecha_cierre": "2027-01-30",
+      "hora": "15:00 y 18:00",
+      "lugar": "Sala Principal · Teatro Sánchez Aguilar (Samborondón)",
+      "precio": "Desde $21.74",
+      "resumen": "Obra maestra del ballet romántico en dos funciones (15:00 y 18:00) en la Sala Principal del Teatro Sánchez Aguilar.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#giselle-2027"
+    },
+    {
+      "id": "ag-teatro-centro-civico-temporada",
+      "titulo": "Temporada de Conciertos — Teatro Centro Cívico Eloy Alfaro (Casa de la OSG)",
+      "institucion": "Teatro Centro Cívico / Orquesta Sinfónica de Guayaquil",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "fecha_inicio": "2026-12-21",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Consultar programación OSG",
+      "lugar": "Teatro Centro Cívico Eloy Alfaro · Parque Forestal, Guayaquil",
+      "precio": "Entrada libre / según función",
+      "resumen": "Programación sinfónica, galas y espectáculos culturales en el Teatro Centro Cívico Eloy Alfaro, sede permanente de la Orquesta Sinfónica de Guayaquil.",
+      "url_oficial": "https://osg.gob.ec/#agenda-centro-civico"
+    },
+    {
+      "id": "ev-af-cuenca-agenda-cultural",
+      "titulo": "Agenda Cultural Semanal y Mensual — Alianza Francesa de Cuenca",
+      "institucion": "Alianza Francesa de Cuenca",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Cuenca",
+      "fecha_inicio": "2026-12-22",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Consultar programación semanal",
+      "lugar": "Alianza Francesa de Cuenca · Tadeo Torres 1-92 y Av. Solano",
+      "precio": "Entrada libre / según actividad",
+      "resumen": "Programación cultural semanal y mensual en Cuenca: cine-foros, exposiciones, talleres, conciertos y encuentros en la mediateca.",
+      "url_oficial": "https://afcuenca.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "ev-ifaic-instagram-agenda",
+      "titulo": "Agenda de Eventos y Clases Magistrales — IFAIC (@creatividad_ec)",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "fecha_inicio": "2026-12-22",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Publicaciones diarias en Instagram",
+      "lugar": "Instagram @creatividad_ec · Nacional",
+      "precio": "Acceso público / según evento",
+      "resumen": "El IFAIC difunde sus eventos presenciales, clases magistrales, convocatorias y activaciones culturales diariamente en su cuenta oficial de Instagram @creatividad_ec.",
+      "url_oficial": "https://www.instagram.com/creatividad_ec/"
     },
     {
       "id": "mz14-agenda-0cd741ab9d",
@@ -1378,6 +1660,607 @@
       "contenido": "El Teatro Universitario Bolívar será el escenario para el Concierto de apertura de la Primera Temporada 2022 de la Orquesta Sinfónica de Loja, con la dirección del maestro William Vergara, Director Titular de la OSL. La cita se desarrollará el día viernes 04 de febrero a las 20h00. No se entregarán pases para el ingreso.\n\nEl repertorio que se interpretará en la noche es el siguiente:\n\nConcierto de Brandenburgo Nro. 3 en sol mayor de Johann Sebastian Bach , con sus tres movimientos: Allegro, Cadenza y Allegro. Estos conciertos conocidos por su dedicación, son uno de los ejemplos más perfectos del concierto barroco que tenemos hoy en día. Pocas obras en la historia de la música se comparan con su incansable invención, su colorida instrumentación, o las tremendas demandas que hacen a los intérpretes.\n\nSerenata para Cuerdas en mi menor, opus 20 de Edward Elgar con sus movimientos Allegro piacevole, Larghetto y Allegretto. La escribió en marzo de 1892 y su primera representación privada fue ese mismo año, a cargo de la Worcester Ladies Orchestral Class, con la dirección del propio compositor. Su primera representación pública tuvo lugar en Amberes el 21 de julio de 1896. La obra está dedicada al filósofo Edward W. Whinfield y tiene una duración aproximada de 12 minutos.\n\nSt. Paul’s Suite , opus 29, Nro. 2 de Gustav Holst con sus movimientos Giga, Ostinato, Intermezzo y Finale. Fue compuesta en 1912, pero debido a varias revisiones no se publicó hasta 1922. Su nombre es un homenaje a la St Paul’s Girls’ School de Reino Unido, institución de la que Holst fue Director de Música de 1905 a 1934, en agradecimiento a la construcción un estudio insonorizado para sus fines. Esta suite es la pieza más famosa de todas las que compuso para la Escuela de Niñas de St. Paul. Originalmente escrito para orquesta de cuerdas, más tarde hizo una versión que incluía instrumentos de viento de madera para que otros estudiantes pudieran unirse.",
       "institucion": "Orquesta Sinfónica de Loja (OSL)",
       "fecha_inicio": "2022-02-04"
+    },
+    {
+      "id": "ifaic-agenda-a7f98b5b98",
+      "titulo": "El IFAIC presenta el Ciclo de Clases Magistrales «Puentes»: Herramientas para la internacionalización de la música independiente",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "En el marco del programa Puentes: Aprende y Conecta, el Instituto de Fomento a las Creatividades e Innovación (IFAIC) anuncia el inicio de un ciclo de tres clases magistrales diseñado para fortalecer las capacidades profesionales de artistas, gestores, product",
+      "url_oficial": "https://creatividad.gob.ec/2026/07/21/programa-puentes-un-ciclo-de-clases-magistrales-para-impulsar-la-industria-musical-independiente/",
+      "contenido": "En el marco del programa Puentes: Aprende y Conecta , el Instituto de Fomento a las Creatividades e Innovación (IFAIC) anuncia el inicio de un ciclo de tres clases magistrales diseñado para fortalecer las capacidades profesionales de artistas, gestores, productores y sellos del sector musical independiente .\n\nEl objetivo general de este ciclo de formación intensiva es dotar al sector de herramientas teóricas y prácticas para dar el salto al mercado internacional, comprender la lógica de los territorios y dinámicas de circulación, y consolidar redes de asociatividad que sostengan la autonomía y el desarrollo de la música independiente .\n\nProgramación y Fichas de los Talleres\n\nClase 1: La Estrategia Global (Con BIME)\n\nObjetivo del taller: Entender qué buscan los grandes mercados internacionales y cómo preparar un proyecto artístico para dar el salto de forma estratégica.\n\nExperiencia del Mentor: Felipe Jaramillo (Colombia) es una de las voces más destacadas de la industria musical latinoamericana. Con más de 20 años de trayectoria, dirige BIME Bogotá, es cofundador de Last Tour América y fundador de DIEZ, habiendo liderado proyectos junto a artistas, marcas y plataformas globales entre América Latina y Europa.\n\n¿Qué aprenderán las y los participantes?\n\nClaves para la internacionalización de proyectos musicales en mercados globales.\n\nCriterios de evaluación sobre lo que buscan los grandes mercados e inversionistas de la industria.\n\nEstrategias prácticas de preparación y posicionamiento antes de encarar mercados internacionales.\n\nFecha y Hora: Lunes 27 de julio de 2026 | 15:00 a 17:00.\n\nModalidad: Virtual (Zoom).\n\nEnlace de Registro: Inscríbete aquí para el Día 1 (BIME)\n\nClase 2: Antes de salir: diagnóstico, mercados y rutas para la circulación musical\n\nObjetivo del taller: Proponer herramientas para que los actores del ecosistema diagnostiquen su punto de partida, reconozcan sus activos circulables y tracen rutas sostenibles en el tiempo.\n\nExperiencia de la Mentora: Gricel Onofre (Ecuador) es gestora cultural y agente musical, directora de Astilla Agencia y A&R de AYAU! Music. Cuenta con amplia trayectoria en el desarrollo de artistas, booking y circulación internacional, habiendo participado en plataformas de referencia como BIME, MICSUR, Circulart y Bogotá Music Market, acompañando proyectos como Estamos Perdidos, LaTorre y Flix Pussy Cola.\n\n¿Qué aprenderán las y los participantes?\n\nComprender las lógicas de los mercados y reconocer los actores e intercambios que coexisten en ellos.\n\nIdentificar su propia posición en el ecosistema y reconocer qué repertorios, servicios o conocimientos poner en circulación.\n\nFormular objetivos claros de circulación diferenciando aprendizaje, posicionamiento, redes y ventas.\n\nAnalizar la pertinencia de un mercado y detectar cuando una oportunidad es estratégica o prematura.\n\nMapear redes profesionales como infraestructura estratégica y proyectar pasos concretos y sostenibles.\n\nFecha y Hora: Miércoles 29 de julio de 2026 | 15:00 a 17:00.\n\nModalidad: Virtual (Zoom).\n\nEnlace de Registro: Inscríbete aquí para el Día 2 (Astilla Agencia)\n\nClase 3: Unidos somos más fuertes: redes nacionales e internacionales (Con WIN)\n\nObjetivo del taller: Explorar el papel de las asociaciones como herramientas de cooperación, representación y defensa gremial, ofreciendo una hoja de ruta práctica para crear asociatividad sectorial desde cero.\n\nExperiencia de la Mentora: Noemí Planas Varon (España) es CEO de la Worldwide Independent Network (WIN), la organización global que conecta a la comunidad musical independiente. Fue miembro de la junta directiva de IMPALA (Europa) y fundadora de la UFI (España). Reconocida por Billboard como Indie Power Player y galardonada con el Caldas Award 2023, posee una vasta trayectoria en sellos, festivales y defensa de intereses gremiales.\n\n¿Qué aprenderán las y los participantes?\n\nEl valor estratégico de la asociación colectiva para fortalecer la posición frente a plataformas, gobiernos y multinacionales.\n\nPasos concretos para crear una asociación sectorial adaptando lecciones prácticas de Chile, Paraguay, Brasil y Argentina al contexto ecuatoriano.\n\nDetectar oportunidades de acceso a beneficios y economías de escala que resultan difíciles de alcanzar de forma individual.\n\nFecha y Hora: Jueves 30 de julio de 2026 | 15:00 a 17:00.\n\nModalidad / Lugar: Presencial en el Auditorio de la Biblioteca Nacional Eugenio Espejo, Quito (Aforo: 150 cupos).\n\nEnlace de Registro: Inscríbete aquí para el Día 3 (WIN)\n\nDatos Generales y Convocatoria\n\nDirigido a: Músicos, agrupaciones, gestores culturales, managers , productores, sellos discográficos, editoriales y distribuidores digitales .\n\nAcceso: Totalmente libre, previo registro obligatorio en los formularios individuales de cada taller .",
+      "institucion": "IFAIC — Clases Magistrales y Eventos",
+      "fecha_inicio": "2026-07-21"
+    },
+    {
+      "id": "ifaic-agenda-49b2081d1b",
+      "titulo": "La técnica detrás de la escena: cómo producir en espacios medianos y pequeños",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "El Instituto de Fomento de las Artes, Innovación y Creatividades (IFAIC), a través de su programa de formación continua «Puentes: aprende y conecta», abre las inscripciones para una nueva clase magistral enfocada en la producción técnica y logística para escen",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/19/la-tecnica-detras-de-la-escena-como-producir-en-espacios-medianos-y-pequenos/",
+      "contenido": "El Instituto de Fomento de las Artes, Innovación y Creatividades (IFAIC), a través de su programa de formación continua «Puentes: aprende y conecta» , abre las inscripciones para una nueva clase magistral enfocada en la producción técnica y logística para escenarios de formato mediano y pequeño. La iniciativa se realiza en articulación con la Secretaría de Cultura a través del Teatro Capitol.\n\nEsta masterclass propone una mirada práctica sobre aquello que muchas veces no se ve, pero sostiene cada presentación: la planificación técnica . A partir de experiencias reales en conciertos, teatros, festivales y montajes escénicos, las y los participantes podrán conocer criterios clave para organizar mejor los recursos técnicos, anticipar necesidades de montaje y optimizar los tiempos antes, durante y después de una actividad artística en vivo.\n\nDurante la sesión se abordarán herramientas y recomendaciones metodológicas orientadas a mejorar el flujo de trabajo, fortalecer la coordinación interna entre equipos y aprovechar de manera eficiente la infraestructura disponible en espacios culturales independientes o de mediana escala.\n\nUn mentor con trayectoria en territorio\n\nLa clase estará a cargo de Silvio Dario Benavides Hinojosa , profesional ecuatoriano especializado en producción técnica e ingeniería de sonido. Con dos décadas de experiencia en conciertos, teatros, festivales y giras internacionales, Benavides ha trabajado con un amplio catálogo de artistas nacionales e internacionales en Ecuador y el exterior. Actualmente se desempeña como Jefe Técnico del Teatro Capitol.\n\nCon este encuentro, el programa «Puentes: aprende y conecta» continúa impulsando espacios de aprendizaje colectivo para fortalecer las capacidades operativas, creativas y de gestión de los trabajadores de la cultura, sumando esfuerzos con instituciones clave que aportan conocimiento desde la práctica escénica diaria.\n\nDetalles del evento y registro\n\nLa convocatoria está dirigida a creadores escénicos, técnicos de audio, gestores culturales, productores musicales y personas vinculadas a la realización de espectáculos en vivo.\n\nFecha: Miércoles 24 de junio de 2026\n\nHora: 15:00 (Hora de Ecuador)\n\nDuración: 1 hora y 30 minutos\n\nModalidad: Virtual (Plataforma Zoom)\n\nAcceso: Libre, previa inscripción\n\nPara asegurar tu cupo y recibir el enlace de acceso, ingresa al siguiente enlace de registro:\n\nRegístrate aquí\n\nPara consultas o mayor información sobre el proceso, la ciudadanía puede escribir directamente al correo electrónico: fortalecimiento@creatividad.gob.ec",
+      "institucion": "IFAIC — Clases Magistrales y Eventos",
+      "fecha_inicio": "2026-06-19"
+    },
+    {
+      "id": "ifaic-agenda-02b3e651b4",
+      "titulo": "Sin estrategia, la IA solo multiplica el caos: IFAIC abre clase magistral de Inteligencia Artificial para el sector cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "Hay miles de tutoriales, trucos y supuestas fórmulas mágicas circulando en redes sociales. Sin embargo, en el entorno profesional casi nadie lo dice con claridad: la Inteligencia Artificial no hace milagros, solo amplifica el criterio de quien la utiliza. Sin ",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/19/sin-estrategia-la-ia-solo-multiplica-el-caos-ifaic-abre-clase-magistral-de-inteligencia-artificial-para-el-sector-cultural/",
+      "contenido": "Hay miles de tutoriales, trucos y supuestas fórmulas mágicas circulando en redes sociales. Sin embargo, en el entorno profesional casi nadie lo dice con claridad: la Inteligencia Artificial no hace milagros, solo amplifica el criterio de quien la utiliza. Sin una estrategia clara detrás, la IA no ordena el caos digital; de hecho, puede multiplicarlo.\n\nCon esta premisa crítica, el Instituto de Fomento a la Creatividad y la Innovación (IFAIC) invita a artistas, músicos, gestores culturales y profesionales de las industrias creativas a participar en la clase magistral virtual “Introducción a la IA para gestores culturales 101” . Este espacio de formación es de acceso libre, requiere inscripción previa y se desarrolla en el marco del programa institucional PUENTES: aprende y conecta .\n\nHerramientas reales para el sector creativo\n\nEl encuentro busca desmitificar la tecnología y dotar a los asistentes de conceptos básicos y herramientas aplicables al trabajo diario en el sector cultural. Durante la sesión, que tendrá un enfoque teórico e interactivo con ejercicios de aplicación, se abordarán temas clave como:\n\nEl uso correcto y eficiente de prompts (instrucciones).\n\nLa comunicación efectiva con plataformas de Inteligencia Artificial.\n\nLa configuración de un primer entorno de trabajo en herramientas líderes como ChatGPT, Claude y Gemini.\n\nUn stack inicial de recursos tecnológicos para optimizar procesos creativos, organizativos y de productividad.\n\nUn mentor con experiencia en territorio\n\nLa clase estará a cargo de Jorge Asanza , un profesional que combina las facetas de músico, abogado y productor, con 18 años de trayectoria en la creación, operación y escalamiento de proyectos dentro de las industrias creativas. Asanza es fundador de iniciativas de gran impacto como la Isla Viva Galápagos Music Conference , MAGMA Booking Agency y Highway Producciones . En la actualidad, integra herramientas de IA de forma estratégica para potenciar el crecimiento de emprendedores y líderes culturales, alejándose del uso superficial de la tecnología.\n\nCoordenadas del evento\n\nEl IFAIC invita a la comunidad artística a no quedarse fuera de este espacio y agendar los detalles del evento:\n\nFecha: Martes, 23 de junio de 2026\n\nHora: 15:00 (Hora de Ecuador)\n\nDuración: 1 hora y 30 minutos\n\nPlataforma: Virtual (Vía Zoom, con interacción mediante el chat)\n\nCosto: Acceso libre, previa inscripción.\n\nMás información: fortalecimiento@creatividad.gob.ec\n\nPara asegurar tu cupo y recibir el enlace de acceso, regístrate directamente en el siguiente enlace:\n\nRegístrate aquí",
+      "institucion": "IFAIC — Clases Magistrales y Eventos",
+      "fecha_inicio": "2026-06-19"
+    },
+    {
+      "id": "ifaic-agenda-4c81cd8c1e",
+      "titulo": "Detrás del telón: La magia y seguridad de la tramoya escénica se revelan en una clase magistral gratuita",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "Cada función teatral es el resultado de un complejo trabajo de coordinación entre artistas, equipos técnicos y personal de apoyo. Aunque gran parte de la atención suele centrarse en lo que ocurre sobre el escenario, detrás de cada puesta en escena existe una e",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/09/detras-del-telon-la-magia-y-seguridad-de-la-tramoya-escenica-se-revelan-en-una-clase-magistral-gratuita/",
+      "contenido": "Cada función teatral es el resultado de un complejo trabajo de coordinación entre artistas, equipos técnicos y personal de apoyo. Aunque gran parte de la atención suele centrarse en lo que ocurre sobre el escenario, detrás de cada puesta en escena existe una estructura técnica invisible que permite que la experiencia llegue al público de manera segura, fluida y efectiva.\n\nCon el objetivo de acercar estos conocimientos a la ciudadanía y fortalecer las capacidades del sector, el Instituto de Fomento a las Artes, Innovación y Creatividades (IFAIC) , en el marco de su programa PUENTES: aprende y conecta , presenta la clase magistral «Tramoya Escénica: fundamentos para el trabajo técnico en teatro» . Este espacio formativo gratuito está orientado a desvelar los principios básicos que intervienen en la operación técnica de los espectáculos teatrales.\n\nLa capacitación estará liderada por Daniel González , artista escénico especializado en nuevas tecnologías del espectáculo, diseño de video y mapping. González cuenta con una destacada trayectoria en el sector: actualmente se desempeña como jefe de tramoya y rigging del Teatro Benjamín Carrión Mora de Loja y ha participado de forma activa en las nueve ediciones del prestigioso Festival Internacional de Artes Vivas de Loja , colaborando de cerca con compañías nacionales e internacionales.\n\nDurante la sesión, los asistentes podrán familiarizarse de forma práctica con:\n\nConceptos fundamentales de la tramoya escénica.\n\nOrganización y distribución de los espacios teatrales.\n\nUso básico de elementos técnicos de escenario.\n\nCriterios esenciales de seguridad para los procesos de montaje, operación en vivo y desmontaje.\n\nLa actividad se desarrollará en modalidad virtual y está abierta a artistas, gestores culturales y a toda la ciudadanía interesada en las artes escénicas.\n\nFecha: Martes, 16 de junio de 2026\n\nHorario: 15h00 a 16h30\n\nModalidad: Virtual (vía Zoom)\n\nInversión: Acceso libre, previa inscripción.\n\n¿Cómo participar? Los interesados pueden asegurar su cupo registrándose directamente a través del siguiente enlace: INSCRIPCIÓN\n\nPara obtener más información o resolver dudas, el IFAIC ha habilitado el correo electrónico: fortalecimiento@creatividad.gob.ec .\n\nEsta iniciativa forma parte de la agenda de PUENTES: aprende y conecta , un programa permanente del IFAIC enfocado en el intercambio de conocimientos, la formación continua y el fortalecimiento técnico del sector cultural en todo el país.",
+      "institucion": "IFAIC — Clases Magistrales y Eventos",
+      "fecha_inicio": "2026-06-09"
+    },
+    {
+      "id": "ifaic-agenda-c449969596",
+      "titulo": "Ibermúsicas celebra 15 años con el lanzamiento de 15 convocatorias históricas para el sector musical",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Nacional",
+      "resumen": "El programa de cooperación internacional Ibermúsicas tira la casa por la ventana. En conmemoración de sus quince años de trayectoria uniendo escenas, festivales y comunidades, la plataforma anunció oficialmente la apertura de su ciclo de convocatorias 2026, pr",
+      "url_oficial": "https://creatividad.gob.ec/2026/06/01/ibermusicas-celebra-15-anos-con-el-lanzamiento-de-15-convocatorias-historicas-para-el-sector-musical/",
+      "contenido": "El programa de cooperación internacional Ibermúsicas tira la casa por la ventana. En conmemoración de sus quince años de trayectoria uniendo escenas, festivales y comunidades, la plataforma anunció oficialmente la apertura de su ciclo de convocatorias 2026, presentando un abanico histórico de 15 líneas de apoyo y concursos diseñados para potenciar la internacionalización del sector musical iberoamericano.\n\nNacido originalmente como un puente regional, el programa se ha consolidado como un eje clave de políticas públicas que democratizan el acceso a la cultura, promueven la profesionalización y fomentan la cultura de paz. Para este año, la oferta no solo cubre las tradicionales ayudas a la movilidad presencial y virtual, sino que expande sus fronteras mediante alianzas estratégicas con mercados e instituciones de Europa, África, Asia y Estados Unidos.\n\nRadiografía de las 15 convocatorias 2026\n\nLas líneas de financiamiento y premios se dividen en formatos de circulación, residencias, especialización técnica, coproducción internacional y composición:\n\nMovilidad, Gestión y Programación\n\nAyuda a la circulación de profesionales de la música: Apoyo económico para la compra de pasajes aéreos destinados a giras, conciertos, investigación e intercambios de saberes en cualquier parte del mundo.\n\nAyuda a la programación musical: Financiamiento de pasajes para que festivales, ferias, mercados de música, salas de conciertos u orquestas inviten a artistas internacionales a sus programaciones.\n\nConvocatoria especial Ibermúsicas – Mid Atlantic Arts: Impulso específico para la circulación de artistas iberoamericanos en Estados Unidos , brindando soporte económico clave para los costos y procesos de visados de trabajo.\n\nConvocatoria especial Ibermúsicas – Arts Council England: Alianza estratégica para asegurar la presencia de proyectos musicales de la región en Inglaterra durante la temporada 2027.\n\nConvocatoria especial Ibermúsicas – CPLP: Línea de apoyo orientada a promover los «Viajes por la música de los países de lengua portuguesa», facilitando la llegada de profesionales de África y Asia al espacio iberoamericano.\n\nResidencias y Perfeccionamiento Técnico\n\nAyuda a artistas e investigadores para residencias: Financiamiento para proyectos creativos o de investigación colaborativa de mínimo tres semanas de duración en cualquier parte del planeta.\n\nAyuda a instituciones para residencias: Espacio para que organismos públicos o privados, coros o agrupaciones musicales actúen como anfitriones e inviten a profesionales del mundo a co-crear en sus sedes.\n\nAyuda a la especialización y el perfeccionamiento artístico y técnico: Becas financieras aplicables a estudios avanzados dentro del quehacer musical, válidas tanto en la academia institucional como en el aprendizaje particular con grandes maestras y maestros de la cultura popular.\n\nInnovación Digital y Difusión de Repertorios\n\nAyuda a proyectos virtuales: Financiamiento para iniciativas en plataformas digitales como grabación de álbumes, videoclips, streaming, talleres online o podcasts.\n\nAyuda a la promoción del repertorio iberoamericano: Apoyo económico dirigido a orquestas, coros y ensambles para la grabación en alta calidad de las obras que integran el «Catálogo Iberoamericano de Partituras».\n\nPremio Brasil – Ibermúsicas: Reconocimiento especial a proyectos o espacios que se dedican activamente a la difusión y programación de la música brasileña en circuitos internacionales.\n\nCoproducción y Concursos de Composición\n\nPremio Ibermúsicas a la creación de canciones: Concurso de co-creación de canciones populares realizado por duplas de artistas de dos países miembros diferentes, con total libertad estilística y apertura al uso de lenguas originarias.\n\nPremio Ibermúsicas a la creación de canciones para las infancias: Concurso en dupla creativa enfocado en el universo infantil, priorizando este año temáticas de ecología y cuidado ambiental.\n\nPremio Ibermúsicas de composición de obra para Orquesta Sinfónica: Creación de repertorio contemporáneo iberoamericano. Las obras ganadoras recibirán un incentivo económico y serán estrenadas oficialmente por la Orquesta Sinfónica Nacional de Cuba o la Orquesta Filarmónica Nacional de Venezuela , según corresponda.\n\nCronograma y Fechas Clave del Proceso\n\nEl sector musical de la región deberá estructurar sus carpetas técnicas bajo los siguientes plazos oficiales:\n\n1 de junio: Publicación y descarga de las bases técnicas en el portal web.\n\n15 de junio: Apertura oficial del sistema de postulaciones en línea.\n\n31 de julio: Cierre de postulaciones exclusivo para la línea Arts Council England .\n\n1 de octubre: Cierre general de postulaciones para las 14 líneas restantes.\n\n27 de noviembre: Anuncio oficial de los proyectos seleccionados y ganadores.\n\nBases y postulaciones: Las bases reglamentarias de cada concurso, los montos máximos asignados por categoría y los formularios de inscripción ya pueden revisarse directamente en: www.ibermusicas.org",
+      "institucion": "IFAIC — Clases Magistrales y Eventos",
+      "fecha_inicio": "2026-06-01"
+    },
+    {
+      "id": "tsa-samborondon-agenda-153feac1c4",
+      "titulo": "Muestra final JANA Musicales 2027",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "resumen": "Prepárate para entrar en un mundo donde los sueños se hacen realidad y la magia del espectáculo cobra vida. Los alumnos de la Escuela de Artes Escénicas JANA pr",
+      "url_oficial": "https://teatrosanchezaguilar.org/web-tsa/evento/452"
+    },
+    {
+      "id": "tsa-samborondon-agenda-08c61b3871",
+      "titulo": "Muestra final JANA Jr 2027",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "resumen": "Prepárate para viajar a un mundo donde la magia, la fantasía y la diversión se unen para dar vida a una aventura inolvidable. Entre risas, bailes, música y much",
+      "url_oficial": "https://teatrosanchezaguilar.org/web-tsa/evento/455"
+    },
+    {
+      "id": "tsa-samborondon-agenda-a891162317",
+      "titulo": "Muestra final JANA Jr 2027",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "resumen": "Prepárate para viajar a un mundo donde la magia, la fantasía y la diversión se unen para dar vida a una aventura inolvidable. Entre risas, bailes, música y much",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/web-tsa/evento/455"
+    },
+    {
+      "id": "tsa-samborondon-agenda-8193e44141",
+      "titulo": "Muestra final JANA Musicales 2027",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "resumen": "Prepárate para entrar en un mundo donde los sueños se hacen realidad y la magia del espectáculo cobra vida. Los alumnos de la Escuela de Artes Escénicas JANA pr",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/web-tsa/evento/452"
+    },
+    {
+      "id": "tsa-samborondon-agenda-e6913f9da7",
+      "titulo": "Funciones Escolares 2027",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "resumen": "Te invitamos a formar parte de nuestra Cartelera Escolar 2027. Durante el año contaremos con propuestas artísticas que inspiran, educan y transforman. A través",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/web-tsa/evento/137"
+    },
+    {
+      "id": "elteatro-quito-agenda-c6794033d7",
+      "titulo": "El Grincho en Cumbayá",
+      "institucion": "El Teatro (Quito)",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "lugar": "El Teatro · CCI / Scala / Paseo San Francisco",
+      "resumen": "Función y programación en cartelera de El Teatro (Quito).",
+      "url_oficial": "https://www.elteatro.com.ec/eventos/el-grincho-en-cumbaya"
+    },
+    {
+      "id": "elteatro-quito-agenda-a13f445b7a",
+      "titulo": "Shrek, el musical",
+      "institucion": "El Teatro (Quito)",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "lugar": "El Teatro · CCI / Scala / Paseo San Francisco",
+      "resumen": "Función y programación en cartelera de El Teatro (Quito).",
+      "url_oficial": "https://www.elteatro.com.ec/eventos/shrek-el-musical"
+    },
+    {
+      "id": "elteatro-quito-agenda-3bc56a9e30",
+      "titulo": "Tributo a ColdPlay",
+      "institucion": "El Teatro (Quito)",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "lugar": "El Teatro · CCI / Scala / Paseo San Francisco",
+      "resumen": "Función y programación en cartelera de El Teatro (Quito).",
+      "url_oficial": "https://www.elteatro.com.ec/eventos/tributo-a-coldplay"
+    },
+    {
+      "id": "elteatro-quito-agenda-ed78f8b4ae",
+      "titulo": "Cenicienta-3er Festival Internacional de Ballet",
+      "institucion": "El Teatro (Quito)",
+      "disciplinas": [
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Quito",
+      "lugar": "El Teatro · CCI / Scala / Paseo San Francisco",
+      "resumen": "Función y programación en cartelera de El Teatro (Quito).",
+      "url_oficial": "https://www.elteatro.com.ec/eventos/cenicienta-3er-festival-internacional-de-ballet"
+    },
+    {
+      "id": "elteatro-quito-agenda-60c61aea88",
+      "titulo": "Aladdín-3er Festival Internacional de Ballet",
+      "institucion": "El Teatro (Quito)",
+      "disciplinas": [
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Quito",
+      "lugar": "El Teatro · CCI / Scala / Paseo San Francisco",
+      "resumen": "Función y programación en cartelera de El Teatro (Quito).",
+      "url_oficial": "https://www.elteatro.com.ec/eventos/aladdin-3er-festival-internacional-de-ballet"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-7c15dfed37",
+      "titulo": "Primera función: Concierto de Año Nuevo",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "El encanto musical de Viena regresa a Quito. La Casa de la Música y &nbsp;la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los vals",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/primera-funcion-concierto-de-anio-nuevo-2026"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-7df1ede51a",
+      "titulo": "Segunda función: Concierto de Año Nuevo",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "El encanto musical de Viena regresa a Quito. La Casa de la Música y &nbsp;la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los vals",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/segunda-funcion-concierto-de-anio-nuevo-2026"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-010a241a6f",
+      "titulo": "Vintage Vibes",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "La Casa de la Música presenta Vintage Vibes, un recorrido por grandes&nbsp;melodías, jazz, blues, recuerdos y nuevas emociones, con una estética elegante y cercana. Con la participación de Tigran Ter-Minasyan (corno francés) y como invitada",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/vintage-vibes"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-f96133f5d9",
+      "titulo": "Festival de Tríos",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "La Casa de la Música y WT Shows presentan el FESTIVAL DE TRÍOS, un maravilloso encuentro del&nbsp;Trío Pambil, Trío Valentino y Trío Los Ramary. Sala de Conciertos 19h00 Valor butaca baja $40 y butaca alta $30 + $1,75 de tarifa de servicio ",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/festival-de-trios-2026"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-42b4c3cc48",
+      "titulo": "Dominic Miller en Ecuador",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "LLEGA DOMINIC MILLER LA LEYENDA MUNDIAL DE LA GUITARRA Guitarrista de Sting y coautor de Shape of My Heart, la icónica canción de Léon: El Profesional. Invitado especial: Andrés Cabas Sala de Conciertos&nbsp; 20h00 MEET &amp; GREET $400 Fil",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/dominic-miller-en-ecuador"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-e7922d4382",
+      "titulo": "Clase Magistral con Dominic Miller",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "Consorcio Mujeres sin Fronteras tiene el agrado de invitar a estudiantes, guitarristas y músicos en general a la CLASE MAGISTRAL CON DOMINIC MILLER , uno de los guitarristas más influyentes de la música contemporánea y principal colaborador",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/clase-magistral-con-dominic-miller"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-c95ddd084c",
+      "titulo": "Ipalpiti: Orchestra of International Laureates",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "La Casa de la Música presenta IPALPITI: ORCHESTRA OF INTERNATIONAL LAUREATES, una agrupación que reúne a músicos laureados de distintas nacionalidades, cuyas trayectorias están vinculadas a importantes orquestas del mundo. Esta orquesta cos",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/ipalpiti-orchestra-of-international-laureates"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-088b779d22",
+      "titulo": "Primera función: Mozart para pequeños oídos",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "En su espacio Domingo Chiquito, la Casa de la Música presenta MOZART PARA PEQUEÑOS OÍDOS una experiencia musical diseñada especialmente para bebés y sus familias con el ensamble de cámara Concierto UIo. Descubre el universo de Wolfgang Amad",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/primera-funcion-mozart-para-pequenos-oidos"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-bfd1a74bc5",
+      "titulo": "Segunda función: Mozart para pequeños oídos",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "En su espacio Domingo Chiquito, la Casa de la Música presenta MOZART PARA PEQUEÑOS OÍDOS una experiencia musical diseñada especialmente para bebés y sus familias con el ensamble de cámara Concierto UIo. Descubre el universo de Wolfgang Amad",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/segunda-funcion-mozart-para-pequenos-oidos"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-8a8d742a40",
+      "titulo": "Triple Concierto de Beethoven",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan el Concierto para violín, violonchelo y piano en do mayor, Op. 56, también conocido como Triple Concierto de Ludwig van Beethoven, bajo la dirección del maestro Dav",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/triple-concierto-de-beethoven-2026"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-d3ede5d4f9",
+      "titulo": "Cuarta función: El Cascanueces",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "Esta Navidad, comparte la magia de «El Cascanueces», con música interpretada 100% en vivo por la Orquesta Sinfónica Nacional del Ecuador. Vive esta gran tradición en La Casa de la Música bajo la dirección musical del Maestro Davit Harutyuny",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/4funcionelcascanueces2026"
+    },
+    {
+      "id": "casadelamusica-quito-agenda-59edfdf007",
+      "titulo": "Tercera función: El Cascanueces",
+      "institucion": "Casa de la Música (Quito)",
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Casa de la Música · Quito",
+      "resumen": "Esta Navidad, comparte la magia de «El Cascanueces», con música interpretada 100% en vivo por la Orquesta Sinfónica Nacional del Ecuador. Vive esta gran tradición en La Casa de la Música bajo la dirección musical del Maestro Davit Harutyuny",
+      "url_oficial": "https://www.casadelamusica.ec/programacion/3funcionelcascanueces2026"
+    },
+    {
+      "id": "tca-guayaquil-agenda-cba12ff7ea",
+      "titulo": "Orquesta Sinfónica de Guayaquil: Gala de Año Nuevo “Viena en Guayaquil 2027”",
+      "institucion": "Teatro Centro de Arte (Guayaquil)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "lugar": "Teatro Centro de Arte · Km 4.5 Vía a la Costa, Guayaquil",
+      "resumen": "¡Recibe el 2027 con la elegancia y magia de Viena! La Orquesta Sinfónica de Guayaquil presenta la Gala de Año Nuevo &quot;Viena en Guayaquil 2027&quot; ...",
+      "url_oficial": "https://www.teatrocentrodearte.org/evento/1612-orquesta-sinfnica-de-guayaquil-gala-de-ao-nuevo-viena-en-guayaquil-2027"
+    },
+    {
+      "id": "tca-guayaquil-agenda-d9c3e6b0db",
+      "titulo": "Lucho Miranda - Abriendo las manos Guayaquil",
+      "institucion": "Teatro Centro de Arte (Guayaquil)",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "lugar": "Teatro Centro de Arte · Km 4.5 Vía a la Costa, Guayaquil",
+      "resumen": "El comediante chileno Lucho Miranda llega a Guayaquil con su exitoso espectáculo de stand-up comedy titulado Abriendo las manos. Un evento cargado de hu...",
+      "url_oficial": "https://www.teatrocentrodearte.org/evento/1536-lucho-miranda-abriendo-las-manos-guayaquil"
+    },
+    {
+      "id": "tca-guayaquil-agenda-f4787eec35",
+      "titulo": "Gala de las Escuelas del Centro de Arte",
+      "institucion": "Teatro Centro de Arte (Guayaquil)",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "lugar": "Teatro Centro de Arte · Km 4.5 Vía a la Costa, Guayaquil",
+      "resumen": "La Fundación Inge Brückmann se enorgullece en presentar una extraordinaria gala artística que exhibirá el talento de más de 100 estudiantes de sus Escue...",
+      "url_oficial": "https://www.teatrocentrodearte.org/evento/1610-gala-de-las-escuelas-del-centro-de-arte"
+    },
+    {
+      "id": "af-quito-agenda-c6af23ed13",
+      "titulo": "NOVIEMBRE | PROGRAMA CULTURAL — Alianza Francesa de Quito",
+      "institucion": "Alianza Francesa de Quito",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Quito",
+      "lugar": "Alianza Francesa de Quito · Av. Eloy Alfaro N32-468 y Bélgica",
+      "resumen": "NOVIEMBRE | PROGRAMA CULTURAL Nixon Córdova, Presidente de la Alianza Francesa de Quito Nathalie Pouchin, Directora general Benjamin Leclerc, Director cultural ¡Noviembre es el mes de las artes digitales! En el marco de Noviembre Digital , la Alianza Francesa ",
+      "url_oficial": "https://www.afquito.org.ec/agenda-cultural/",
+      "fecha_inicio": "2026-11-10",
+      "contenido": "NOVIEMBRE | PROGRAMA CULTURAL\n\nNixon Córdova, Presidente de la Alianza Francesa de Quito\n\nNathalie Pouchin, Directora general\n\nBenjamin Leclerc, Director cultural\n\n¡Noviembre es el mes de las artes digitales!\n\nEn el marco de Noviembre Digital , la Alianza Francesa de Quito propone un mes de talleres, experiencias y encuentros para explorar las posibilidades creativas de las nuevas tecnologías .\n\nEn la Alianza tendremos dos talleres abiertos a todos los públicos . Junto al artista francés Vincent Moulinet, dedicaremos dos días al diseño y la fabricación de mandos para videojuegos y otros dispositivos interactivos. Con Tekné, colectivo radicado en Quito, experimentaremos con sensores analógicos para transformar estímulos y datos físicos en información digital . Dos talleres para aprender, crear y experimentar de manera colectiva.\n\nDurante todo el mes, tendremos también actividades en nuestras mediatecas, con experiencias de realidad virtual, torneos de videojuegos y otras propuestas interactivas . El cine se suma a la programación con un nuevo ciclo, Futuros Posibles , dedicado al futuro de nuestras vidas, con las máquinas, la inteligencia artificial y las nuevas relaciones entre humanos y tecnología.\n\nNoviembre será también el mes de la Bienal Panamericana de Arquitectura de Quito . En este marco, invitados franceses propondrán laboratorios de urbanismo y talleres de dibujo arquitectónico , entre otras actividades. Una oportunidad para descubrir y experimentar nuevas maneras de observar y pensar la ciudad.\n\nHAGA CLICK AQUÍ PARA DESCARGAR EL PROGRAMA CULTURAL\n\nPrograma descargable (PDF): https://www.afquito.org.ec/wp-content/uploads/2026/11/novembre-digital-2026_compressed.pdf"
+    },
+    {
+      "id": "ccea-guayaquil-agenda-e6e0945e2d",
+      "titulo": "Inauguración Exposición Culturas del Agua",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "A través de fotografía, video, instalación y arte multimedia, la muestra reunirá artistas ecuatorianos en un recorrido que explorará este elemento vital como paisaje, memoria y futuro. Abierto a todo el público hasta el 3 de enero de 2027.",
+      "url_oficial": "https://centroaleman.org/eventos/inauguracion-exposicion-culturas-del-agua/",
+      "contenido": "A través de fotografía, video, instalación y arte multimedia, la muestra reunirá artistas ecuatorianos en un recorrido que explorará este elemento vital como paisaje, memoria y futuro.\n\nAbierto a todo el público hasta el 3 de enero de 2027.",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (Guayaquil)",
+      "fecha_inicio": "2026-12-03",
+      "lugar": "Auditorio CCEA"
+    },
+    {
+      "id": "ccea-guayaquil-agenda-639cfaf459",
+      "titulo": "Inauguración Exposición “NEOVERSOS: Tres artistas, múltiples realidades”",
+      "disciplinas": [
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Tres artistas, múltiples realidades reúne a Marcos Ribadeneira, Raymundo Valdéz y Juan Carlos Elzalde en una exposición colectiva de pintura contemporánea. Es una invitación al público a descubrir nuevas maneras de percibir el mundo. Abierto a todo el público ",
+      "url_oficial": "https://centroaleman.org/eventos/inauguracion-exposicion-neoversos-tres-artistas-multiples-realidades/",
+      "contenido": "Tres artistas, múltiples realidades reúne a Marcos Ribadeneira, Raymundo Valdéz y Juan Carlos Elzalde en una exposición colectiva de pintura contemporánea. Es una invitación al público a descubrir nuevas maneras de percibir el mundo.\n\nAbierto a todo el público hasta el 30 de noviembre de 2026.",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (Guayaquil)",
+      "fecha_inicio": "2026-11-12",
+      "lugar": "Auditorio CCEA"
+    },
+    {
+      "id": "ccea-guayaquil-agenda-4bcecb1603",
+      "titulo": "Inauguración exposición: ‘Identidades” de un colectivo internacional.",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Es una exposición internacional de artes plásticas que reúne a artistas de Ecuador y Perú, con la participación del artista invitado cubano Osvaldo Polo. La curaduría está a cargo de Arte en Acción Abierto a todo el público hasta el 6 de noviembre de 2026.",
+      "url_oficial": "https://centroaleman.org/eventos/inauguracion-exposicion-identidades-de-un-colectivo-internacional/",
+      "contenido": "Es una exposición internacional de artes plásticas que reúne a artistas de Ecuador y Perú, con la participación del artista invitado cubano Osvaldo Polo. La curaduría está a cargo de Arte en Acción\n\nAbierto a todo el público hasta el 6 de noviembre de 2026.",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (Guayaquil)",
+      "fecha_inicio": "2026-10-08",
+      "lugar": "Auditorio CCEA"
+    },
+    {
+      "id": "ccea-guayaquil-agenda-2125b98dfc",
+      "titulo": "Misa Luterana en alemán",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Una ceremonia pensada para compartir la fe, renovar la esperanza y estrechar lazos en la época de Navidad",
+      "url_oficial": "https://centroaleman.org/eventos/misa-luterana-en-aleman-4/",
+      "contenido": "Una ceremonia pensada para compartir la fe, renovar la esperanza y estrechar lazos en la época de Navidad",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (Guayaquil)",
+      "fecha_inicio": "2026-12-20",
+      "lugar": "Auditorio CCEA"
+    },
+    {
+      "id": "humboldt-quito-agenda-70971c0803",
+      "titulo": "Érase una vez en Quito",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Quito",
+      "resumen": "CINE DOCUMENTAL Érase una vez en Quito de Iñaki Oñate Sábado 19 de diciembre, 16h30 Sala Goethe, Asociación Humboldt Entrada gratuita Con la llegada de las grandes cadenas cinematográficas internacionales hacia fines de los años 90, la era de los cines de anta",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/erase-una-vez-en-quito-2/",
+      "contenido": "CINE DOCUMENTAL\n\nÉrase una vez en Quito\n\nde Iñaki Oñate\n\nSábado 19 de diciembre, 16h30\n\nSala Goethe, Asociación Humboldt\n\nEntrada gratuita\n\nCon la llegada de las grandes cadenas cinematográficas internacionales hacia fines de los años 90, la era de los cines de antaño en Quito llegó a su fin. Por más de 80 años, en la ciudad reinaron emblemáticos cines-teatro que cautivaron al público como ningún otro espectáculo lo hacía. Los cines Bolívar, Variedades, Atahualpa, Alhambra, Capitol, Fénix, entre otros, fueron los dioses del cine que, en su época de esplendor, proyectaron sobre la gran pantalla ilusiones, deseos y fantasías para los espectadores. Este documental es un viaje en el tiempo, una reconstrucción de esa memoria cinematográfica a través de testimonios, vestigios y recuerdos.\n\nEcuador, 2025. Documental, 97 min., color, español",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-12-16",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-c22e31d4b3",
+      "titulo": "Die Theorie von Allem (La teoría del todo)",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Quito",
+      "resumen": "CINE ALEMÁN Die Theorie von Allem (La teoría del todo) de Timm Kröger Martes 15 de diciembre, 18h Studio Theater, Asociación Humboldt Entrada gratuita Foto: Neue Visionen Filmverleih, DFF En 1962, las mentes más brillantes de su campo se reúnen en los Alpes su",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/die-theorie-von-allem/",
+      "contenido": "CINE ALEMÁN\n\nDie Theorie von Allem\n\n( La teoría del todo )\n\nde Timm Kröger\n\nMartes 15 de diciembre, 18h\n\nStudio Theater, Asociación Humboldt\n\nEntrada gratuita\n\nFoto: Neue Visionen Filmverleih, DFF\n\nEn 1962, las mentes más brillantes de su campo se reúnen en los Alpes suizos con motivo de un congreso de física para debatir una «Teoría del Todo» capaz de explicar el mundo. Sin embargo, pronto empiezan a suceder cosas misteriosas e inexplicables —al menos para una mente racional—. Un apasionante thriller sobre la mecánica cuántica, rodado en un blanco y negro impresionante.\n\n«Cuando La teoría del todo (…) se presentó en Venecia como la contribución alemana a la competición, casi nadie tenía en el radar el nombre de Timm Kröger. Sin embargo, el salto a la fama de este director de 37 años no ocurrió de la noche a la mañana. Detrás de la película alemana visualmente más fascinante de esta temporada cinematográfica hay ocho años de trabajo. Asimismo, en esta historia —que gira en torno a encuentros enigmáticos, una supuesta muerte y una desaparición aún más misteriosa durante un encuentro ficticio de físicos en 1962—, el espectador debe prepararse para más de una sorpresa». (Daniel Kothenschulte, Frankfurter Rundschau , 25/10/2023)\n\nThriller, 118 min., color y blanco y negro, 2023. Alemán con subtítulos en español. Película presentada gracias al Goethe-Institut y a la Embajada de Alemania.",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-12-15",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-54864fb574",
+      "titulo": "Weihnachtsmarkt",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "resumen": "BAZAR NAVIDEÑO Weihnachtsmarkt Productos artesanales y actividades culturales Sábado 12 de diciembre, de 11h a 17h Asociación Humboldt Entrada gratuita La Asociación Humboldt ofrece un día especial para celebrar la Navidad al estilo alemán, con una variada ofe",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/weihnachtsmarkt-2/",
+      "contenido": "BAZAR NAVIDEÑO\n\nWeihnachtsmarkt\n\nProductos artesanales y actividades culturales\n\nSábado 12 de diciembre, de 11h a 17h\n\nAsociación Humboldt\n\nEntrada gratuita\n\nLa Asociación Humboldt ofrece un día especial para celebrar la Navidad al estilo alemán, con una variada oferta de productos artesanales selectos junto a un ameno programa conformado por participaciones artísticas y rifas de regalos. ¡Participe junto con sus niñxs en los talleres de preparación y decoración de galletas navideñas alemanas! También se podrá disfrutar de especialidades culinarias como pasteles, salchichas, Glühwein (vino caliente), café de especialidad y cerveza.\n\n¡Habrá gran variedad de productos para sus regalos navideños!",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-12-12",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-e604a09099",
+      "titulo": "Cine Club del Gato Naranja",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Quito",
+      "resumen": "CINE CLUB Cine Club del Gato Naranja Las formas del terror y la ciencia ficción Segundo martes de cada mes; 18h Studio Theater, Aso. Humboldt Entrada: donación voluntaria para un centro de rescate animal El Cineclub del Gato Naranja nace como una trinchera par",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/cine-club-del-gato-naranja-10/",
+      "contenido": "CINE CLUB\n\nCine Club del Gato Naranja\n\nLas formas del terror y la ciencia ficción\n\nSegundo martes de cada mes; 18h\n\nStudio Theater, Aso. Humboldt\n\nEntrada: donación voluntaria para un centro de rescate animal\n\nEl Cineclub del Gato Naranja nace como una trinchera para ver, analizar, desmenuzar y compartir películas emblemáticas o alternativas del terror y la ciencia ficción que suelen ser difíciles de encontrar en otros lados. En esta ocasión, estaremos aportando con nuestro granito de arena en 3 aristas: difusión de cortometrajes nacionales antes de la proyección principal de cada largometraje, divulgación de obras cinematográficas y recepción de donaciones para fundaciones de rescate animal.\n\nMartes 8 de diciembre, 18h\n\nMarcel, el caracol con zapatos\n\nde Dean Fleischer Camp\n\nMarcel es un adorable caracol de apenas una pulgada de alto que lleva una vida ingeniosa y colorida junto a su abuela Connie y su mascota, una pelusa llamada Alan. Antaño parte de una extensa comunidad de caracoles, ahora viven solos como los únicos supervivientes de una misteriosa tragedia ocurrida en la casa donde habitan. Cuando un documentalista que alquila el lugar los descubre y publica un cortometraje sobre ellos en internet, Marcel gana millones de seguidores, enfrentándose a peligros sin precedentes y a una nueva esperanza de encontrar a su familia perdida.\n\nCombinando animación stop-motion con acción real en formato de falso documental, esta aclamada cinta independiente estuvo nominada al Óscar a Mejor Película de Animación y conquistó a la crítica con su mezcla de humor absurdo y ternura.\n\nEstados Unidos, 2021, 90 min., animación, comedia, drama, todo público.",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-12-08",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-6bb87a0e4e",
+      "titulo": "Píramo y Tisbe: 111 modos de largarse",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "resumen": "TEATRO Píramo y Tisbe: 111 modos de largarse La Cantera del Estudio de Actores 19, 20, 21; 26, 27, 28 de noviembre Jueves y viernes, 19h; sábados, 18h Studio Theater, Asociación Humboldt Entrada general: $12(*) de venta en www.buenplan.com.ec (*) Personas con ",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/piramo-y-tisbe-111-modos-de-largarse-2/",
+      "contenido": "TEATRO\n\nPíramo y Tisbe: 111 modos de largarse\n\nLa Cantera del Estudio de Actores\n\n19, 20, 21; 26, 27, 28 de noviembre\n\nJueves y viernes, 19h; sábados, 18h\n\nStudio Theater, Asociación Humboldt\n\nEntrada general: $12 (*)\n\nde venta en www.buenplan.com.ec\n\n(*) Personas con capacidades especiales, estudiantes y 3 ra edad $6 en boletería; a todas las entradas se aplican comisiones de la plataforma BuenPlan.\n\nEl romano Ovidio, en 111 versos, recoge un mito griego ambientado en Babilonia, en el que dos jóvenes vecinos se enamoran y sus padres les prohíben estar juntos. Es una historia que, más de veinticinco siglos después, aún resuena en relatos, poemas y cafés.\n\nEn esta versión contemporánea, Píramo y Tisbe: 111 modos de largarse , se aleja del amor trágico como destino inevitable. Aquí el mito se reescribe desde las preguntas del amor moderno y los actores se enfrentan a la interrogante: ¿cómo se habita la ruptura, la distancia, el desamor? ¿Cómo vivimos o decidimos el momento de decir adiós?\n\nIdea original : Carmen Elena Jijón\n\nDirigido por : Carmen Elena Jijón | Daniela Sánchez | Diego Coral\n\nActúan : Silvana Vaca Díaz, Dida Córdova Cruz, Irina Jaramillo, Lennyn Santacruz",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-28",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-0d5d78160d",
+      "titulo": "Píramo y Tisbe: 111 modos de largarse",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "resumen": "TEATRO Píramo y Tisbe: 111 modos de largarse La Cantera del Estudio de Actores 19, 20, 21; 26, 27, 28 de noviembre Jueves y viernes, 19h; sábados, 18h Studio Theater, Asociación Humboldt Entrada general: $12(*) de venta en www.buenplan.com.ec (*) Personas con ",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/piramo-y-tisbe-111-modos-de-largarse/",
+      "contenido": "TEATRO\n\nPíramo y Tisbe: 111 modos de largarse\n\nLa Cantera del Estudio de Actores\n\n19, 20, 21; 26, 27, 28 de noviembre\n\nJueves y viernes, 19h; sábados, 18h\n\nStudio Theater, Asociación Humboldt\n\nEntrada general: $12 (*)\n\nde venta en www.buenplan.com.ec\n\n(*) Personas con capacidades especiales, estudiantes y 3 ra edad $6 en boletería; a todas las entradas se aplican comisiones de la plataforma BuenPlan.\n\nEl romano Ovidio, en 111 versos, recoge un mito griego ambientado en Babilonia, en el que dos jóvenes vecinos se enamoran y sus padres les prohíben estar juntos. Es una historia que, más de veinticinco siglos después, aún resuena en relatos, poemas y cafés.\n\nEn esta versión contemporánea, Píramo y Tisbe: 111 modos de largarse , se aleja del amor trágico como destino inevitable. Aquí el mito se reescribe desde las preguntas del amor moderno y los actores se enfrentan a la interrogante: ¿cómo se habita la ruptura, la distancia, el desamor? ¿Cómo vivimos o decidimos el momento de decir adiós?\n\nIdea original : Carmen Elena Jijón\n\nDirigido por : Carmen Elena Jijón | Daniela Sánchez | Diego Coral\n\nActúan : Silvana Vaca Díaz, Dida Córdova Cruz, Irina Jaramillo, Lennyn Santacruz",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-27",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-c738847f74",
+      "titulo": "Festival Equis",
+      "disciplinas": [
+        "cine"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "FESTIVAL DE CINE Festival Equis Festival de cine feminista del Ecuador Loja, Guaranda, Portoviejo, Ibarra, Riobamba, Lago Agrio y Guayaquil Del 17 al 22 de noviembre Inauguración: martes 17 de noviembre, 19h, Cinemateca de la CCE Entrada gratuita La octava edi",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/festival-equis/",
+      "contenido": "FESTIVAL DE CINE\n\nFestival Equis\n\nFestival de cine feminista del Ecuador\n\nLoja, Guaranda, Portoviejo, Ibarra, Riobamba, Lago Agrio y Guayaquil\n\nDel 17 al 22 de noviembre\n\nInauguración: martes 17 de noviembre, 19h, Cinemateca de la CCE\n\nEntrada gratuita\n\nLa octava edición del Festival EQUIS, el Festival de Cine Feminista de Ecuador, bajo la dirección de Virginia Sotomayor y Estefanía Arregui, proyectará de forma gratuita 17 películas que abordan realidades diversas y descentralizan los estereotipos de género. El evento se inaugurará en Quito con el largometraje Chicas Tristes y en Cuenca con Being Maria , cerrando en la capital con La hija cóndor . La muestra se expandirá además a siete sedes satélite y a seis centros educativos mediante la Red de Cineclubes del Ecuador.\n\nJunto a la selección internacional —que abarca géneros como el documental, el terror y el cine fantástico ( Black Snow , Animale , Elaha , entre otras)—, la agenda incluye tres cineforos temáticos en la Cinemateca de la Casa de la Cultura Ecuatoriana de Quito. Estos espacios profundizarán en las condiciones del trabajo del hogar remunerado, el legado histórico del colectivo Cine Mujer y los roles de género más allá del binarismo. Adicionalmente, el festival ofrecerá el programa familiar «Cine para todas las familias» con cortometrajes enfocados en temas como el cuidado ambiental, las neurodiversidades y la solidaridad.\n\nLa programación académica se complementa con el taller «Activar el archivo: curaduría feminista en acción», dictado por la curadora, investigadora y autora alemana Camilla Baier (cofundadora del colectivo fílmico Invisible Women), el cual abordará los desafíos de la preservación fílmica con perspectiva de género e incluirá una visita a la Cinemateca Nacional del Ecuador. Todas las funciones en las sedes oficiales de Quito (Cinemateca de la CCE y Yaku Parque Museo del Agua) y Cuenca (Alianza Francesa, Sala Alfonso Carrasco y Teatro Pumapungo) serán de acceso libre.\n\nPara consultar la cartelera detallada, horarios, sedes y más información del evento, puedes visitar su página web oficial: www.festivalequis.com .",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-17",
+      "lugar": "Casa de la Cultura Ecuatoriana"
+    },
+    {
+      "id": "humboldt-quito-agenda-732b264d65",
+      "titulo": "Draw A Line – Trazar una línea",
+      "disciplinas": [
+        "danza",
+        "cine"
+      ],
+      "ciudad": "Quito",
+      "resumen": "CINE ALEMÁN Draw A Line – Richard Siegal and the Ballet of Difference (Trazar una línea – Richard Siegal y el Ballet de la Diferencia) de Benedict Mirow Martes 17 de noviembre, 18h Studio Theater, Asociación Humboldt Entrada gratuita Foto: Ray Demski Los límit",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/draw-a-line-trazar-una-linea/",
+      "contenido": "CINE ALEMÁN\n\nDraw A Line – Richard Siegal and the Ballet of Difference (Trazar una línea – Richard Siegal y el Ballet de la Diferencia)\n\nde Benedict Mirow\n\nMartes 17 de noviembre, 18h\n\nStudio Theater, Asociación Humboldt\n\nEntrada gratuita\n\nFoto: Ray Demski\n\nLos límites existen para ser traspasados: esto es válido para la vida, para el arte y, por supuesto, para los bailarines. El coreógrafo Richard Siegal dirige el «BoD» —«Ballet of Difference»—, con sede en Múnich y Colonia; se trata de una de las compañías independientes más fascinantes del panorama actual. Para Siegal, el ballet no debería ser una disciplina encorsetada —aunque los corpiños que aparecen en su exitosa y vibrante obra *UNITXT* podrían interpretarse como una alusión a ello—, sino un lenguaje universal que apunta hacia el futuro. Lo que comenzó a gestarse en Lagos junto a bailarines africanos es ahora reinterpretado por el BoD, tras haber sido abordado previamente por el Ballet Estatal de Baviera. Siegal lo resume como «Danza 2.1». En Draw A Line , los ritmos y las secuencias de danza se entrelazan con vistazos a la «familia» del BoD. Su optimismo y energía son contagiosos: ¿puede el arte cambiar el mundo? El BoD ya ha empezado a intentarlo.\n\nDocumental, 85 min., color, 2019. Alemán con subtítulos en español. Película presentada gracias al Goethe-Institut y a la Embajada de Alemania",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-17",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-7c3e55457d",
+      "titulo": "Digital Concert Hall",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "resumen": "CONCIERTO Digital Concert Hall Berliner Philharmoniker Sábado 14 de noviembre, 12h30 Studio Theater, Aso. Humboldt Entrada gratuita Charla introductoria: Dr. Gustavo Lovato Foto: Cheryl Mazak DIGITAL CONCERT HALL es una plataforma de la Orquesta Filarmónica de",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/digital-concert-hall-17/",
+      "contenido": "CONCIERTO\n\nDigital Concert Hall\n\nBerliner Philharmoniker\n\nSábado 14 de noviembre, 12h30\n\nStudio Theater, Aso. Humboldt\n\nEntrada gratuita\n\nCharla introductoria: Dr. Gustavo Lovato\n\nFoto: Cheryl Mazak\n\nDIGITAL CONCERT HALL es una plataforma de la Orquesta Filarmónica de Berlín que ofrece transmisiones en vivo o de archivo de los conciertos de esta gran orquesta. Este proyecto llega a Quito gracias al Goethe-Institut, que ha adquirido los derechos para las retransmisiones en varios Institutos y Centros Goethe alrededor del mundo.\n\nZubin Mehta y Pinchas Zukerman\n\nAntonín Dvořák se hizo famoso por los ecos del folclore bohemio que suenan en su música. Con su Séptima Sinfonía se mostró desde una perspectiva totalmente diferente: sombrío, melancólico, incluso combativo. Por su parte, el Primer Concierto para violín de Max Bruch cautiva con sus melodías seductoramente íntimas y un elegante virtuosismo. El solista es Pinchas Zukerman, quien, al igual que el director Zubin Mehta, lleva décadas vinculado a los Philharmoniker.\n\nPROGRAMA\n\nWolfgang Amadeus Mozart : Obertura de la ópera Le nozze di Figaro\n\nMax Bruch: Concierto para violín y orquesta núm. 1 en Sol menor, op. 26\n\nCon Pinchas Zukerman (violín)\n\nAntonín Dvořák: Sinfonía núm. 7 en Re menor, op. 70\n\nEsta sesión de Digital Concert Hall estará conducida por el Dr. Gustavo Lovato , reconocido músico ecuatoriano de larga trayectoria como flautista, director de orquesta y coros y gestor musical de nuestro medio, quien hará una introducción al programa con una explicación acerca de los contextos históricos de los compositores y los estilos de cada una de las obras, brindando la oportunidad de conocer y apreciar de una manera más profunda la música, sus creadores e intérpretes. Gustavo Lovato estudió en el Conservatorio Nacional de Música y la Universidad de Alabama y tiene un título de Doctor en Artes Musicales. Ha promovido y dirigido programas de difusión de ópera, música clásica y popular en importantes instituciones culturales del país y es reconocido nacional e internacionalmente por su calidad musical.",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-14",
+      "lugar": "Asociación Humboldt"
+    },
+    {
+      "id": "humboldt-quito-agenda-c69ef5a3a1",
+      "titulo": "Las Reinas Indias",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "resumen": "ÓPERA Las Reinas Indias Colectiva Yama Teatro Nacional Sucre Jueves 12, viernes 13 y sábado 14 de noviembre; 19h Entrada $20, de venta en la boletería del Teatro Nacional Sucre y en línea en teatrosucre.com La Colectiva Yama regresa a los escenarios con una pr",
+      "url_oficial": "https://asociacion-humboldt.org.ec/events/las-reinas-indias/",
+      "contenido": "ÓPERA\n\nLas Reinas Indias\n\nColectiva Yama\n\nTeatro Nacional Sucre\n\nJueves 12, viernes 13 y sábado 14 de noviembre; 19h\n\nEntrada $20,\n\nde venta en la boletería del Teatro Nacional Sucre y en línea en teatrosucre.com\n\nLa Colectiva Yama regresa a los escenarios con una producción de gran formato que articula investigación, música y testimonios de mujeres cuidadoras y defensoras del agua en Perú y Ecuador.\n\nEl proyecto surge como un hackeo a la semi-ópera The Indian Queen (1695) de Henry Purcell y nace a partir de un encargo del Theater Aachen al Colectivo Yama en 2023 para reescribir la obra desde una perspectiva decolonial latinoamericana. La obra original es un producto de su época: narra un relato ficticio de América antes de la colonización, profundamente atravesado por estereotipos coloniales y visiones exotizadas de los pueblos originarios. Las mujeres, en este relato, son representadas de forma cosificada o demonizadas como brujas.\n\nEsta versión “sudaka” busca responder a una pregunta central: ¿quiénes realmente son las reinas indias y cómo suena hoy la colonización? Esta inquietud da lugar a una dramaturgia contemporánea que entrelaza ficción, documento, ritualidad y memoria territorial. Frente a ese relato, más de 70 artistas en escena —junto a la Orquesta de Instrumentos Andinos, el Coro Mixto Ciudad de Quito y el ensamble InConcerto— intervienen el escenario para intervenir la ópera tradicional y transformarla en una propuesta que confronta el pasado y desborda el presente.\n\nEl proyecto es una coproducción entre la Colectiva Yama, el Theater Aachen de Alemania, la Fundación Teatro Nacional Sucre y el ensamble InConcerto. Cuenta con el respaldo del Fondo Internacional de Coproducción (IKF) del Goethe-Institut y los fondos concursables del IFAIC.\n\nDirección general y dramaturgia: Carlina Derks Bustamante\n\nDirección musical: Lorena Suárez\n\nCoordinación musical: Simón Gangotena\n\nEscenografía y vestuario: Fernando Derks\n\nVideomapping, diseño visual e iluminación: Matías Canales\n\nProducción general: Natalia Ortiz",
+      "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
+      "fecha_inicio": "2026-11-14",
+      "lugar": "Teatro Sucre"
     }
   ],
   "noticias": [
@@ -1513,6 +2396,141 @@
       "contenido": "El Seminario Permanente del ILIA rompió su formato académico tradicional para dar paso a una conferencia performática que trasladó la investigación fuera de los límites de la palabra escrita o hablada. La jornada se desarrolló la tarde del martes 1 de diciembre en la Plaza Pública del MZ14 Centro de Producción e Innovación UArtes, donde se presentaron los hallazgos del proyecto “Dislocar”, dirigido por la docente Sofía Mera.\n\nEn esta puesta en escena participaron los académicos investigadores Blanca Rivadeneira, Cindy Cantos y Juan José Ripalda, junto con Giovanna Ricaurte, de la Dirección de Acompañamiento al Éxito Académico, así como integrantes de la Fundación de Sordos de Babahoyo (FUNSIBA).\n\nMás que asistir como público, los miembros de FUNSIBA actuaron como cocreadores de la experiencia artística, articulando recursos del teatro, el sonido, el video y la palabra para evidenciar el rol activo de las personas con discapacidad en la generación de sentidos y saberes desde las artes.\n\nComo eje metodológico de “Dislocar, la palabra”, la propuesta aplicó la transducción —el desplazamiento de significados entre distintos lenguajes y modalidades sensoriales— como una herramienta aliada de la accesibilidad. A través del cuerpo, los gestos, las imágenes y los estímulos sonoros, el equipo exploró junto con la comunidad universitaria cómo la accesibilidad se construye en el vínculo y el encuentro con el otro, demostrando que el conocimiento investigativo también se produce y transmite desde lo corporal.\n\nSegún destacó el ILIA, esta sesión formó parte de la estrategia para socializar con el público interno los avances de la convocatoria 2026 para la circulación nacional e internacional de creación artística, investigación y vinculación, iniciativa que impulsó a varios docentes a exponer sus proyectos en el extranjero.\n\nTexto: Carmen Cortez/Dircom, con información compartida por el Instituto Latinoamericano de Investigación en Artes (ILIA) en sus redes. Fotos: Tyrone Maridueña/Dircom.",
       "fuente": "Universidad de las Artes (UArtes)",
       "fecha": "2026-12-04"
+    },
+    {
+      "id": "mincultura-noticias-3bae7cc50b",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta concierto con obras de Suppé, Reinecke y Beethoven",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 12 de mayo de 2026.- La Orquesta Sinfónica de Cuenca ofrecerá un nuevo concierto de temporada, este viernes 15 de mayo de 2026, a las 20:00, en el Auditorio General de la Universidad del Azuay, bajo la batuta de su directora titular, Andrea Vela, y con",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-concierto-con-obras-de-suppe-reinecke-y-beethoven/",
+      "contenido": "Cuenca, 12 de mayo de 2026.- La Orquesta Sinfónica de Cuenca ofrecerá un nuevo concierto de temporada, este viernes 15 de mayo de 2026, a las 20:00, en el Auditorio General de la Universidad del Azuay, bajo la batuta de su directora titular, Andrea Vela, y con la participación de la destacada flautista ecuatoriana, Tatiana Dumas Tello, como solista invitada.\n\nEl programa reunirá tres importantes obras del repertorio orquestal europeo: la vibrante obertura Poeta y Aldeano de Franz von Suppé, el refinado Concierto para flauta en Re Mayor, Op. 283 de Carl Reinecke y la magistral Sinfonía No. 4 en Si bemol Mayor, Op. 60 de Ludwig van Beethoven.\n\nUno de los momentos más especiales de la velada será el estreno en Cuenca del Concierto para flauta en Re Mayor de Carl Reinecke, una obra de gran lirismo y virtuosismo escrita en los últimos años de vida del compositor alemán. La interpretación estará a cargo de Tatiana Dumas Tello, reconocida por su versatilidad artística y su activa presencia en la escena musical ecuatoriana.\n\nTatiana Dumas inició su formación musical en el Conservatorio José María Rodríguez y posteriormente obtuvo la Licenciatura en Artes Musicales y Sonoras en la Universidad Hemisferios. Actualmente, cursa una maestría en Jazz y Música Moderna en la Universidad Internacional de La Rioja, España. A lo largo de su trayectoria ha representado al Ecuador en encuentros internacionales y ha participado en importantes proyectos orquestales en Europa y América Latina. Entre sus experiencias más destacadas constan su participación en las Olimpiadas Corales realizadas en Latvia y su trabajo como flautista y piccolista en la Orquesta Bläserjugend Baden-Württemberg, en Alemania. Además, en 2023 obtuvo el segundo lugar en el II Concurso Nacional de Flauta. Su formación artística se ha fortalecido mediante clases maestras con importantes referentes internacionales de la flauta contemporánea y clásica. Ahora, forma parte de la Orquesta Sinfónica de Cuenca y desarrolla una intensa actividad artística en diversos géneros musicales, incluyendo jazz, música latinoamericana, folklore, fusión y música experimental, consolidándose como una intérprete de amplia sensibilidad y gran proyección artística.\n\nEl concierto abrirá con la célebre obertura Poeta y Aldeano , una de las páginas más populares de Franz von Suppé, reconocida por su energía teatral y brillante color orquestal. La noche culminará con la Sinfonía No. 4 de Beethoven, considerada una de las obras más elegantes y luminosas del repertorio sinfónico del compositor alemán.\n\nLa Orquesta Sinfónica de Cuenca invita a toda la ciudadanía a disfrutar de este encuentro musical que reúne tradición, virtuosismo y excelencia artística en uno de los escenarios culturales más importantes de la ciudad.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-05-13"
+    },
+    {
+      "id": "mincultura-noticias-98e19a622e",
+      "titulo": "Orquesta Sinfónica de Cuenca presenta un encuentro sinfónico con Don Medardo y sus Players",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 06 de mayo de 2026.- El jueves 7 y viernes 8 de mayo, a las 20:00, en el Teatro Casa de la Cultura, la Orquesta Sinfónica de Cuenca (OSC) presenta dos conciertos que entregarán al público una propuesta artística que conjuga el repertorio académico con ",
+      "url_oficial": "https://educacion.gob.ec/cultura/orquesta-sinfonica-de-cuenca-presenta-un-encuentro-sinfonico-con-don-medardo-y-sus-players/",
+      "contenido": "Cuenca, 06 de mayo de 2026.- El jueves 7 y viernes 8 de mayo, a las 20:00, en el Teatro Casa de la Cultura, la Orquesta Sinfónica de Cuenca (OSC) presenta dos conciertos que entregarán al público una propuesta artística que conjuga el repertorio académico con la riqueza de la música popular.\n\nBajo la dirección de la maestra Andrea Vela, destacada figura de la dirección orquestal en el Ecuador y con una sólida trayectoria internacional, la OSC ofrecerá un programa que inicia con “La marcha de los soldados suizos” de la obertura de la ópera Guillermo Tell de Gioachino Rossini, una obra emblemática del repertorio sinfónico universal.\n\nEl programa se complementa con una serie de mosaicos musicales que recorren parte fundamental del repertorio popular, integrando obras como La novia, Ladrón de amor, El ausente, Cumbia chonera, Aguacerito, Solo tú, entre muchas otras, en un formato dinámico que celebra la memoria musical colectiva del país.\n\nComo invitados especiales participará la emblemática agrupación Don Medardo y sus Players, referente indiscutible de la música popular ecuatoriana, con más de cinco décadas de trayectoria y una producción discográfica que supera el centenar de grabaciones. Su presencia en este programa representa un encuentro artístico entre dos tradiciones musicales que dialogan desde la identidad y el patrimonio sonoro nacional.\n\nLa dirección estará a cargo de Andrea Vela, reconocida como la primera mujer directora de orquesta del Ecuador con presencia sostenida en orquestas profesionales del país. Su formación académica internacional y su experiencia al frente de importantes agrupaciones en América, Europa y Asia la consolidan como una figura de alto nivel artístico. Su labor ha estado marcada por el impulso al talento ecuatoriano y la creación de proyectos pedagógicos y de difusión musical de gran impacto.\n\nEste concierto propone una experiencia que trasciende lo estrictamente musical, invitando al público a redescubrir la riqueza del repertorio popular en diálogo con el lenguaje sinfónico, en una puesta en escena que conjuga tradición, excelencia e identidad.\n\nEntradas disponibles en:\n\nAlmacén El Surtido (Borrero y Bolívar) y Ticket In https://ticketin.ec/\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-05-07"
+    },
+    {
+      "id": "mincultura-noticias-a91870fb3e",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta dos conciertos homenaje a la revista Chispiola en su vigésimo aniversario",
+      "disciplinas": [
+        "musica",
+        "cine"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 15 de abril de 2026.- La Orquesta Sinfónica de Cuenca (OSC), bajo la batuta titular del maestro Augusto Carrión Rodas, en colaboración con Verónica Tola, Titi Guillén y Lúa Astudillo y la animación del violista de las filas de la OSC, Julio Peralta Apa",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-dos-conciertos-homenaje-a-la-revista-chispiola-en-su-vigesimo-aniversario/",
+      "contenido": "Cuenca, 15 de abril de 2026.- La Orquesta Sinfónica de Cuenca (OSC), bajo la batuta titular del maestro Augusto Carrión Rodas, en colaboración con Verónica Tola, Titi Guillén y Lúa Astudillo y la animación del violista de las filas de la OSC, Julio Peralta Aparicio, presentan dos conciertos didácticos “Alegría Sinfónica” en Homenaje a la revista infantil , Chispiola, en su vigésimo aniversario,este jueves 16 de abril a las 8:30 y 10:45 en el Teatro Sucre, ubicado en la calle Sucre y Luis Cordero con la entrada coordinada por la revista Chispiola.\n\nEstos conciertos son una invitación a un recorrido donde la música se transforma en relato, juego y celebración. Es la propuesta a un viaje sonoro que atraviesa épocas, estilos y emociones: desde la elegancia del clasicismo hasta la vitalidad de los ritmos populares latinoamericanos. Cada obra abre una puerta distinta: la contemplación, la risa, el misterio, la memoria y la fiesta compartida.\n\nEl recorrido inicia con la delicadeza de Mozart y la vitalidad de Strauss, continúa con el carácter narrativo de Saint-Saëns y se adentra en la identidad ecuatoriana con el emblemático pasillo El Aguacate . La velada culmina con arreglos vibrantes que celebran la música popular, llevando al público hacia un cierre lleno de energía y participación.\n\nEste concierto no solo propone escuchar, sino sentir la música como un lenguaje vivo que narra historias, despierta emociones y conecta generaciones y contar con la colaboración especial de la destacada cantante cuencana Verónica Tola y de sus hijas Titi y Lúa seguramente hará de este concierto una experiencia inolvidable.\n\nLa Orquesta Sinfónica de Cuenca reafirma así su compromiso con la formación de públicos y la democratización del acceso a la música, ofreciendo experiencias que permanecen en la memoria colectiva.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-15"
+    },
+    {
+      "id": "mincultura-noticias-4b12b04296",
+      "titulo": "La Orquesta Sinfónica de Cuenca rinde homenaje al Padre Carlos Crespi",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 08 de abril de 2026 La Orquesta Sinfónica de Cuenca, la Universidad Politécnica Salesiana y el Santuario María Auxiliadora presentan el concierto Homenaje al Padre Carlos Crespi, este viernes 10 de abril a las 20:00 en el Santuario María Auxiliadora (V",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-rinde-homenaje-al-padre-carlos-crespi/",
+      "contenido": "Cuenca, 08 de abril de 2026\n\nLa Orquesta Sinfónica de Cuenca, la Universidad Politécnica Salesiana y el Santuario María Auxiliadora presentan el concierto Homenaje al Padre Carlos Crespi, este viernes 10 de abril a las 20:00 en el Santuario María Auxiliadora (Vega Muñoz entre General Torres y Padre Aguirre) con la entrada libre hasta llenar aforo. El concierto estará bajo la batuta titular del maestro Augusto Carrión Rodas\n\nEl Padre Carlos Crespi Croci (1891–1982) fue un sacerdote, misionero y educador italiano radicado en Ecuador, recordado por su profunda labor social en la ciudad de Cuenca. Miembro de la Congregación Salesiana, dedicó su vida al servicio de comunidades vulnerables, especialmente niños y jóvenes. Destacó como promotor de la educación, la cultura, el cine y la asistencia humanitaria. Su obra trascendió el ámbito religioso, convirtiéndose en una figura emblemática de solidaridad y compromiso. Su legado permanece vivo en la memoria colectiva como símbolo de entrega y generosidad.\n\nLa música es capaz de narrar lo invisible, de transformar emociones en paisajes sonoros y de conducirnos por universos donde la pasión, el misterio y la celebración conviven en un mismo pulso. Bajo esta premisa, la OSC presenta un programa que transita entre la ligereza brillante del clasicismo y la intensidad emocional del Romanticismo, culminando en la energía vibrante del siglo XX.\n\nEl concierto abre con la chispeante obertura de Gioachino Rossini, La italiana en Argel , una obra donde el ingenio y el humor se despliegan con elegancia contagiosa. A continuación, el espíritu festivo se intensifica con la obertura Carnaval Romano de Hector Berlioz, un torbellino orquestal que evoca la vitalidad de las celebraciones populares.\n\nEl programa se adentra luego en territorios más oscuros con Una noche en el Monte Calvo de Modest Músorgski, una experiencia sonora inquietante que transporta al oyente a un aquelarre de fuerzas sobrenaturales. En contraste, la obertura-fantasía Romeo y Julieta de Piotr Ilich Chaikovski ofrece uno de los retratos más conmovedores del amor trágico en la historia de la música.\n\nComo cierre, la Obertura Festiva de Dmitri Shostakóvich irrumpe con una explosión de júbilo, coronando la velada con un despliegue de virtuosismo y energía desbordante.\n\nEste concierto invita al público a recorrer un arco emocional que va desde la risa hasta el estremecimiento, desde la penumbra hasta la celebración, recordándonos que la música, en todas sus formas, sigue siendo un espejo vibrante de la condición humana.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-08"
+    },
+    {
+      "id": "mincultura-noticias-b81accb663",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto “De la Tragedia al Resplandor”",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 31 de marzo de 2026.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas, presenta el concierto ¡De la Tragedia al Resplandor! entre la oscuridad del destino y la luz de la redención, una obra que revela lo más pr",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-de-la-tragedia-al-resplandor/",
+      "contenido": "Cuenca, 31 de marzo de 2026.- La Orquesta Sinfónica de Cuenca,  bajo la batuta titular del maestro Augusto Carrión Rodas,  presenta el concierto ¡De la Tragedia al Resplandor! entre la oscuridad del destino y la luz de la redención, una obra que revela lo más profundo del alma humana, este jueves 02 de abril a las 20:00 en el Teatro Casa de la Cultura, Núcleo del Azuay, ubicada en la calle Luis Cordero entre Sucre y Presidente Córdova, con la entrada libre.\n\n¡De la Tragedia al Resplandor! es un concierto que invita al público a recorrer un intenso paisaje emocional donde la tragedia, el conflicto y la esperanza se entrelazan con poderosa elocuencia musical.\n\nEl programa abre con la imponente suite del ballet “Romeo y Julieta” de Serguéi Prokófiev, específicamente el célebre fragmento “Montescos y Capuletos”. Inspirada en la tragedia de William Shakespeare, esta música encarna la rivalidad ancestral, el peso del destino y la solemnidad de un mundo marcado por el honor y la confrontación. Su carácter majestuoso, casi ceremonial, se convierte en un retrato sonoro de la tensión dramática que define una de las historias de amor más universales de todos los tiempos.\n\nEn la segunda parte, la Orquesta interpretará la Sinfonía No. 2 en Mi Menor, op. 27 de Serguéi Rachmáninov, una obra monumental que representa el renacer creativo del compositor tras un periodo de profunda crisis personal. A través de una riqueza melódica inigualable y una orquestación profundamente expresiva, la sinfonía despliega un viaje que transita desde la introspección y la melancolía hacia una afirmación luminosa y esperanzadora.\n\nEste concierto propone un arco narrativo que va desde la oscuridad del conflicto humano hasta la posibilidad de redención emocional, va ¡De la Tragedia al Resplandor! , revelando la capacidad de la música sinfónica para conmover, transformar y trascender.\n\nUna experiencia imperdible que reafirma el poder del arte como espejo del alma y celebración de la vida.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-01"
+    },
+    {
+      "id": "mincultura-noticias-b564bcc830",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto “Ecos del Alma: Pasión, Memoria y Luz”",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 26 de marzo de 2025 La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de la soprano cuencana Vanessa Freire y el contratenor Lissandro Loor presenta el concierto “Ecos del Alma: Pasión, Memori",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-ecos-del-alma-pasion-memoria-y-luz/",
+      "contenido": "Cuenca, 26 de marzo de 2025\n\nLa Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de la soprano cuencana Vanessa Freire y el contratenor Lissandro Loor presenta el concierto “Ecos del Alma: Pasión, Memoria y Luz”, un repertorio que evoca ese viaje que une la despedida íntima, la intensidad interior y la contemplación sagrada, como si el público atravesara distintas habitaciones del espíritu, este encuentro con la música será este viernes 27 de marzo a las 19:30 en la Iglesia de La Merced (Borrero y Honorato Vázquez, esquina) con la entrada libre.\n\nLa música tiene el poder de revelar aquello que las palabras apenas rozan. Con esta premisa, la Orquesta Sinfónica de Cuenca invita a un concierto que explora las emociones más profundas del ser humano “Ecos del Alma: Pasión, Memoria y Luz” propone un recorrido íntimo y conmovedor. El repertorio reúne tres obras que dialogan desde distintas dimensiones expresivas. Desde la ternura de La muerte de Åase, de Edvard Grieg, se abre un espacio de contemplación serena. Esta obra ofrece una despedida cargada de sensibilidad y recogimiento. A continuación, la intensidad de la Sinfonía No. 49 “La Passione”, de Joseph Haydn, conduce al público hacia un paisaje emocional más profundo. Su carácter introspectivo revela una fuerza contenida de gran impacto. La obra despliega contrastes que invitan a una escucha atenta y reflexiva. El concierto culmina con el Stabat Mater de Giovanni Battista Pergolesi. Esta creación se erige como una de las expresiones más sublimes del repertorio sacro. En ella, la voz humana adquiere un rol central como vehículo de emoción y significado. La participación de solistas invitados aporta una dimensión única a la interpretación. Sus timbres y matices enriquecen el diálogo musical con la Orquesta.\n\nCada obra, desde su singularidad, construye un relato emocional compartido. El público será testigo de un viaje que transita entre la memoria, la pasión y la trascendencia. La experiencia propone un encuentro directo con la sensibilidad. Más que un concierto, es una invitación a sentir profundamente. La Orquesta reafirma así su compromiso con propuestas artísticas de alto nivel con una velada que promete dejar una huella imborrable en el corazón de sus asistentes.\n\nVanessa Freire – Soprano invitada. Soprano ecuatoriana con destacada trayectoria en repertorio operístico y sinfónico-coral, reconocida por su versatilidad vocal y presencia escénica. Formada en el Conservatorio de Cuenca y la Universidad de Cuenca, ha trabajado con directores nacionales e internacionales de renombre.\n\nHa interpretado roles principales en óperas de Wolfgang Amadeus Mozart, Gaetano Donizetti y Giuseppe Verdi, junto a importantes orquestas del país. Su repertorio sinfónico incluye obras emblemáticas como la Novena Sinfonía de Beethoven y el Réquiem de Mozart. Complementa su carrera con una amplia labor pedagógica y de gestión cultural, siendo fundadora de proyectos corales y directora de su propia academia de canto.\n\nLissandro Loor – Contratenor invitado. Formado en la Academia Nacional de Música de Odessa, desarrolló una sólida trayectoria artística en Europa del Este como solista y músico de cámara. Ha representado al Ecuador en festivales internacionales en Europa y América Latina, combinando su labor escénica con la dirección coral.\n\nSu repertorio se centra en la música sacra y barroca, con especial afinidad por Georg Friedrich Händel y Johann Sebastian Bach. Cultiva además la canción de cámara romántica, abordando obras de Franz Schubert y Robert Schumann. Actualmente se desempeña como maestro de canto y solista invitado en orquestas, ensambles y festivales dentro y fuera del país.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-27"
+    },
+    {
+      "id": "mincultura-noticias-261d05caa9",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto Pink Floyd Sinfónico, ecos de un universo sonoro",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de los connotados cantantes Santiago Muñoz y Carolina Padrón, presenta el concierto ¡PINK FLOYD SINFÓNICO, ECOS DE UN UNIVERSO SONORO! un homenaje sin",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-pink-floyd-sinfonico-ecos-de-un-universo-sonoro/",
+      "contenido": "La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de los connotados cantantes Santiago Muñoz y Carolina Padrón, presenta el concierto ¡PINK FLOYD SINFÓNICO, ECOS DE UN UNIVERSO SONORO! un homenaje sinfónico a una de las bandas más influyentes de la historia del rock, este viernes 20 de marzo a las 20:00 en el Teatro Casa de la Cultura. Entradas a la venta en: Ticketmas: https://www.ticketmas.com.ec/event-details/pink-floyd-sinfonico-cuenca\n\nHomenaje a Pink Floyd\n\nPreparar un homenaje a Pink Floyd es casi como tender un puente entre dos mundos musicales: la arquitectura sinfónica y la imaginación infinita del rock progresivo. Pink Floyd transformó el rock en una poderosa metáfora sobre la soledad, la alienación y las barreras invisibles que los seres humanos construyen alrededor de sí mismos. Pink Floyd no solo levantó un muro en la música: lo convirtió en un espejo donde generaciones enteras han visto reflejadas sus miedos, su rebeldía y su deseo de libertad.\n\nA lo largo de la historia del rock, pocas bandas han logrado expandir los límites de la música popular con la profundidad artística y la audacia sonora de Pink Floyd . Desde finales de la década de 1960, el grupo británico desarrolló un lenguaje musical propio que fusionó el rock progresivo, la experimentación sonora y una poderosa dimensión conceptual, convirtiendo sus álbumes en auténticas obras narrativas.\n\nDiscos emblemáticos como The Dark Side of the Moon , Wish You Were Here , Animals y The Wall transformaron la manera de concebir la música contemporánea. En ellos, la banda exploró temas universales como el paso del tiempo, la alienación, la memoria, la crítica social y la fragilidad de la condición humana, construyendo paisajes sonoros de extraordinaria riqueza emocional.\n\nEl legado de Pink Floyd también reside en su visión artística integral: conciertos concebidos como experiencias inmersivas, innovaciones en la producción sonora y una profunda relación entre música, imagen y narrativa. Esta capacidad para unir experimentación musical con una reflexión poética sobre la vida convirtió a la banda en uno de los referentes culturales más influyentes del siglo XX.\n\nEl concierto de esta noche propone un recorrido por algunas de las obras más representativas de su repertorio, piezas que han marcado generaciones y que hoy continúan resonando con la misma fuerza emocional. En este homenaje, la potencia expresiva del rock se encuentra con la dimensión sinfónica, permitiendo redescubrir la música de Pink Floyd desde nuevas texturas sonoras y una perspectiva interpretativa renovada.\n\nMás que un tributo, este programa invita al público a sumergirse en un universo musical donde la imaginación, la introspección y la emoción se entrelazan para crear una experiencia artística inolvidable.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-20"
+    },
+    {
+      "id": "mincultura-noticias-2bf7481ed1",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto sinfónico “Del misterio a la luz: Dvořák y Mahler”",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 11 de marzo de 2025.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas y con la participación de la soprano cuencana, Vanessa Freire, presenta un programa que recorre dos universos musicales: el poema sinfónico ",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-sinfonico-del-misterio-a-la-luz-dvorak-y-mahler/",
+      "contenido": "Cuenca, 11 de marzo de 2025.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas y con la participación de la soprano cuencana, Vanessa Freire, presenta un programa que recorre dos universos musicales: el poema sinfónico “La Bruja del Mediodía” de Antonín Dvořák y la Sinfonía No. 4 de Gustav Mahler, una de las obras más delicadas y evocadoras del repertorio sinfónico, este viernes 13 de marzo, a las 20:00 , en el Teatro Casa de la Cultura Ecuatoriana, Núcleo del Azuaz,  con la entrada libre.\n\nEntre la intensidad narrativa de Antonín Dvořák y la delicada arquitectura sonora de Gustav Mahler , el público vivirá un viaje que va desde una leyenda inquietante hasta una visión luminosa del cielo. Un arco emocional digno de una gran velada sinfónica.\n\nLa Sinfonía No. 4 en Sol Mayor de Gustav Mahler posee una particularidad única dentro del repertorio sinfónico: su cuarto movimiento incorpora una voz solista de soprano que canta el poema “Das himmlische Leben” (La vida celestial) , procedente del ciclo poético Des Knaben Wunderhorn . Esta intervención vocal no es un simple añadido, sino el destino expresivo de toda la sinfonía . La soprano se convierte en una especie de voz infantil o angelical que describe, con ingenuidad luminosa, la vida en el cielo. Por ello, el compositor concibió la parte vocal con características muy específicas que se detallan a continuación:\n\nPureza tímbrica y ligereza vocal. Mahler imaginó una voz clara, casi etérea. La soprano debe sonar ligera, transparente y luminosa , evocando la inocencia de un niño que relata un sueño celestial.\n\nInocencia expresiva. La interpretación exige una expresión ingenua y candorosa . El texto describe imágenes del cielo con sencillez y cierta ironía mahleriana. La cantante debe transmitir naturalidad y frescura .\n\nClaridad en la dicción alemana. El texto es fundamental. Cada palabra del poema debe comprenderse claramente, porque la música está íntimamente ligada al contenido poético. La soprano necesita dicción precisa y elegante en alemán .\n\nMusicalidad camerística. Aunque se trata de una sinfonía, la escritura del último movimiento tiene un carácter casi de música de cámara . La soprano dialoga constantemente con instrumentos solistas de la orquesta.\n\nCapacidad narrativa. La cantante actúa como narradora del mundo celestial . Debe saber colorear cada imagen del texto: los santos, los ángeles, la música celestial, la comida del cielo.\n\nControl dinámico y sutileza. Mahler escribe muchos pasajes suaves y delicados . La soprano debe manejar pianísimos muy controlados y una emisión flexible para no romper la atmósfera transparente del movimiento.\n\nCarácter casi infantil en algunos pasajes. Mahler incluso indica en la partitura que el canto debe sonar “muy simple y completamente sin parodia” . La voz debe evocar una visión ingenua del paraíso , más cercana a la mirada de un niño que a la de un personaje operístico.\n\n¡Vive la experiencia de este concierto sinfónicode manera presencial o telemática!\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-12"
+    },
+    {
+      "id": "mincultura-noticias-8b7fe45190",
+      "titulo": "Los museos de Manabí presentan su agenda cultural de febrero",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Manta",
+      "resumen": "Manta, 6 de febrero de 2026. – Durante el mes de febrero, el Museo Manta, el Museo Bahía de Caráquez y el Museo Portoviejo y Archivo Histórico invitan a la ciudadanía a participar de una variada agenda cultural, diseñada para promover el acceso a la cultura, e",
+      "url_oficial": "https://educacion.gob.ec/cultura/los-museos-de-manabi-presentan-su-agenda-cultural-de-febrero/",
+      "contenido": "Manta, 6 de febrero de 2026. – Durante el mes de febrero, el Museo Manta, el Museo Bahía de Caráquez y el Museo Portoviejo y Archivo Histórico invitan a la ciudadanía a participar de una variada agenda cultural, diseñada para promover el acceso a la cultura, el arte, la lectura y la memoria histórica.\n\nLa programación contempla actividades dirigidas a públicos de todas las edades, con propuestas que fomentan la participación comunitaria, el aprendizaje y el disfrute de los espacios museísticos como lugares vivos de encuentro y diálogo cultural.\n\nMuseo Manta: durante febrero, este repositorio de la memoria desarrollará actividades culturales y educativas que incluyen:\n\n6 de febrero | 10:00 h – Simposio “Manta Ancestral: Navegación oceánica y cacao”: dictador por el catedrático Carlos Núñez Calderón de la Barca, invita a conocer la riqueza histórica y ancestral del territorio mantense, destacando su papel como centro de navegación, intercambio y saberes prehispánicos de la costa del actual Ecuador.\n\n12 y 13 de febrero | 09:00 a 12:00 h y de 14:00 a 16:00 h – Taller: Fotografía sin cámara por María Fernanda García, inicia desde el concepto de “fotografía expandida” que rescata procesos básicos de la imagen.\n\n12 de febrero | 18:00 h – Tertulia Café Poesía y Algo Más, espacio cultural donde se fusionan la literatura, la música y el café para crear un ambiente acogedor y creativo.\n\n13 de febrero | 10:00 h – Taller «Creación de cuentos», producción literaria donde los niños pueden realizar sus propias historias y poemas.\n\n19 de febrero | 10:00 h – Arteterapia de pinturas para niños y jovenes por Waira Ortega, espacio creativo donde las personas pueden expresar sus emociones y pensamientos a través del arte.\n\n20 de febrero | 18:00 h – Cine foro: «La Guitarra de Darío” dirigida por Esteban Fuertes, documental ecuatoriano de 2023 que explora la música ecuatoriana.\n\nMuseo Bahía de Caráquez: presenta una agenda enfocada en la identidad local y la participación ciudadana, con actividades como:\n\n12 de febrero | 08:30 h – Taller: «El país mirado por ellas; mujeres que crean legados patrimoniales», mediación lectora sobre la escritora Rosa Emelia Galarza, un trabajo realizado en conjunto con el INPC.\n\n20 de febrero | 08:30 h – Taller «Pequeños Valientes del futuro», dirigido a niñas y niños de la comunidad, con el propósito de acompañar su desarrollo integral a través del juego, la creatividad y el aprendizaje.\n\n25 de febrero | 08:30 h – Presentación musical «Tocando con el Alma», se interpretarán temas de pasillo y baladas.\n\n26 de febrero | 15:00 h – Reinauguración «Iconografías Ritual de Manabí», en un espacio renovado se exhibirán piezas las diferentes culturas de la reserva arqueológica del Museo Bahía de Caráquez.\n\nMuseo Portoviejo y Archivo Histórico ofrecerá una programación diversa que integra arte, historia y literatura, entre ellas:\n\nDurante el mes de febrero | 11:00 h – Programa itinerante de mediación «Biblioteca Viajera: la lectura llega a tu comunidad”, programa de promoción lectora que lleva libros, historias y actividades culturales a diferentes comunidades, escuelas y espacios públicos.\n\nTodos los martes de febrero | 16:00 h – Programa cultural y conversatorio «Cita con la memoria», conformado por literatos, docentes, investigadores y diversos cronistas de la ciudad, los cuales ayudan a recrear por medio del reconocimiento de fotografías la memoria histórica de Manabí con énfasis en Portoviejo.\n\n18 de febrero | 10:00 h – Mediación lectora «Kiosko de los cuentos: La gotita viajera», a través de cuentos, narraciones, juegos lectores y actividades creativas, el programa fortalece la comprensión lectora, el pensamiento crítico y los valores, al mismo tiempo que promueve el encuentro con la cultura, la identidad y la convivencia\n\n19 y 20 de febrero | de 09:00 a 14:00 h – Feria gastronómica y artesanal, reúne el talento y la tradición de artesanos locales, ofreciendo piezas únicas en cerámica, textiles, madera y más, para llevar un pedazo de nuestra cultura a casa.\n\n25 de febrero | 10:00 h – Encuentro literario Nuestra Tinta, “Voces que escriben nuestra memoria”, espacio que reúne a escritores, narradores y poetas para compartir la palabra, la creación y el pensamiento.\n\n27 de febrero | 10:00 h – Exhibición «Batalla de Tarqui (1829)», mediante documentos del archivo histórico se evidenciará el enfrentamiento entre las tropas de la Gran Colombia.\n\n27 de febrero | 15:00 h – Concierto de piano «Melodías del alma», recital lírico musical donde se entrelazan diferentes artistas bajo las partituras que reposan en el Archivo Histórico de Portoviejo.\n\nLas actividades se desarrollarán a lo largo del mes de febrero y contarán con entrada libre, reafirmando el compromiso de los museos con el acceso democrático a la cultura y el fortalecimiento de la identidad cultural de la provincia.",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-02-06"
+    },
+    {
+      "id": "mincultura-noticias-e4481dfe76",
+      "titulo": "El Museo de Manta presenta una noche dedicada a los videojuegos y la música contemporánea",
+      "disciplinas": [
+        "musica",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Manta",
+      "resumen": "Manta, 21 de enero de 2026. _ El Museo de Manta será escenario de una noche especial que articula videojuegos, música y creación contemporánea, con la presentación del videojuego ecuatoriano Despelote y un concierto en vivo a cargo de Pablo No y Pánico. El eve",
+      "url_oficial": "https://educacion.gob.ec/cultura/el-museo-de-manta-presenta-una-noche-dedicada-a-los-videojuegos-y-la-musica-contemporanea/",
+      "contenido": "Manta, 21 de enero de 2026. _ El Museo de Manta será escenario de una noche especial que articula videojuegos, música y creación contemporánea, con la presentación del videojuego ecuatoriano Despelote y un concierto en vivo a cargo de Pablo No y Pánico. El evento se realizará este viernes 30 de enero, a partir de las 17:00, en el auditorio de este espacio dedicado a la memoria y la cultura.\n\nDespelote, desarrollado por Julián Cordero y Sebastián Valbuena, fue nominado en dos categorías en The Game Awards 2025, uno de los reconocimientos más importantes de la industria de los videojuegos a nivel mundial. El juego propone una mirada íntima y cotidiana sobre la histórica clasificación de Ecuador al Mundial de Fútbol de 2002, ambientada en la ciudad de Quito.\n\nLa presentación estará a cargo de Sebastián Valbuena, responsable del diseño visual y de la banda sonora del videojuego, quien compartirá con el público los procesos creativos detrás de la obra. La propuesta sonora de Despelote dialoga con el lenguaje propio de los videojuegos, manteniendo una identidad marcada por el contexto y la sensibilidad ecuatoriana.\n\nLuego de la presentación, la jornada continuará con un concierto en vivo. Pablo No abrirá la noche con su proyecto musical, para dar paso al cierre a cargo de Pánico, consolidando un cruce entre música independiente y creación contemporánea.\n\nEl evento se plantea como un espacio de encuentro entre videojuegos, música y escena cultural actual, invitando a la escucha, el diálogo y la reflexión en torno a los procesos creativos, los cruces disciplinares y las nuevas formas de producción cultural.",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-01-20"
     },
     {
       "id": "cce-noticias-b290e19789",
@@ -1750,6 +2768,19 @@
       "fecha": "2026-12-14"
     },
     {
+      "id": "eluniverso-cultura-3b34e95099",
+      "titulo": "Paola Farías reúne a actrices ecuatorianas para un video navideño: “Amigas y hermanas del camino”",
+      "disciplinas": [
+        "teatro"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Las artistas, que han hecho carrera en TV y en teatro, reinterpretaron un 'trend' de abrazo grupal al ritmo de \"Santa Claus Is Coming to Town\".",
+      "url_oficial": "https://eluniverso.com/entretenimiento/gente/paola-farias-reune-a-actrices-ecuatorianas-para-un-video-navideno-amigas-y-hermanas-del-camino-nota/",
+      "contenido": "La actriz y cantante Paola Farías quiso animar la temporada navideña con un video grabado junto con sus amigas y colegas Miriam Murillo, Carolina Ossa, Claudia Gómez y Carmen Angulo , así como Prisca Bustamante , que pertenece a este grupo aunque no pudo estar.",
+      "fuente": "El Universo — Cultura",
+      "fecha": "2026-12-22"
+    },
+    {
       "id": "eluniverso-cultura-6fe83a09db",
       "titulo": "‘You Can See Everything’, la delgada línea entre realidad y ficción que apunta a los Óscar",
       "disciplinas": [
@@ -1841,17 +2872,17 @@
       "fecha": "2026-12-21"
     },
     {
-      "id": "eluniverso-cultura-3607a62e9c",
-      "titulo": "Muere Frankie Valli a los 92 años, la voz de ‘Can’t Take My Eyes Off You’ y líder de The Four Seasons",
+      "id": "primicias-cultura-0b44d2a86b",
+      "titulo": "'Tu canción favorita de Daniel Betancourth', el 'trend' de redes sociales que recuerda al querido artista de Ecuador",
       "disciplinas": [
-        "general"
+        "musica"
       ],
-      "ciudad": "Guayaquil",
-      "resumen": "El artista, reconocido por su característico falsete, consiguió éxitos con The Four Seasons y como solista. Su fallecimiento fue comunicado por su familia.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/musica/muere-frankie-valli-a-los-92-anos-la-voz-de-cant-take-my-eyes-off-you-y-lider-de-the-four-seasons-nota/",
-      "contenido": "El cantante estadounidense Frankie Valli, una de las voces más reconocibles de la música popular y figura principal de The Four Seasons, murió a los 92 años. La noticia fue comunicada este lunes, 21 de diciembre, por sus familiares y The Four Seasons Organization, que destacaron tanto su legado artístico como el vínculo que construyó con varias generaciones de seguidores.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-21"
+      "ciudad": "Nacional",
+      "resumen": "La muerte de Daniel Betancourth, a los 46 años, ha conmocionado a Ecuador. En redes sociales, se le rinde homenaje compartiendo su música.",
+      "url_oficial": "https://www.primicias.ec/entretenimiento/musica/cancion-favorita-daniel-betancourth-trend-instagram-140032/",
+      "contenido": "Daniel Betancourth, fallecido el sábado 19 de diciembre , ha conmocionado al país.\n\nLeer más\n\n]]>",
+      "fuente": "Primicias — Cultura",
+      "fecha": "2026-12-22"
     },
     {
       "id": "primicias-cultura-abaeb41333",
@@ -1893,32 +2924,6 @@
       "fecha": "2026-12-21"
     },
     {
-      "id": "primicias-cultura-976504c9b1",
-      "titulo": "Murió Frankie Valli, voz de la canción 'Grease' en la película 'Vaselina'",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "Frankie Valli falleció a sus 92 años. El cantautor es recordado como el vocalista de The Four Seasons y creador de la famosa canción 'Grease', para la película homónima, que en español se conoce somo 'Vaselina'.",
-      "url_oficial": "https://www.primicias.ec/entretenimiento/musica/murio-frankie-valli-cancion-grease-pelicula-vaselina-thefourseason-139939/",
-      "contenido": "grande de los años 60 . Murió Frankie Valli, el cantante principal de The Four Seasons, cuyo vibrante falsete deleitó a los amantes de la música con éxitos imperecederos como 'Sherry' , e intérprete de la canción 'Grease' para la película homónima, que en español se conoce como 'Vaselina'.\n\nLeer más\n\n]]>",
-      "fuente": "Primicias — Cultura",
-      "fecha": "2026-12-21"
-    },
-    {
-      "id": "primicias-cultura-da19658fbc",
-      "titulo": "La muerte de Daniel Betancourth provoca la reacción de famosos como Jorge Luis del Hierro, Jorge Villamizar y Franco de Vita",
-      "disciplinas": [
-        "musica"
-      ],
-      "ciudad": "Nacional",
-      "resumen": "Daniel Betancourth, de 46 años, construyó una amplia trayectoria musical. Artistas nacionales e internacionales recordaron al cantante con sentidos mensajes en redes sociales.",
-      "url_oficial": "https://www.primicias.ec/entretenimiento/artistas-colegas-reacciones-muerte-daniel-betancourth-139883/",
-      "contenido": "muerte del cantante ecuatoriano Daniel Betancourth . El artista falleció a sus 46 años, en la ciudad de Guayaquil.\n\nLeer más\n\n]]>",
-      "fuente": "Primicias — Cultura",
-      "fecha": "2026-12-19"
-    },
-    {
       "id": "expreso-cultura-15ea932e08",
       "titulo": "Harry Styles prepara un documental sobre su gira 'Together, Together' que llegaría a los cines",
       "disciplinas": [
@@ -1956,6 +2961,19 @@
       "contenido": "Lo que debes saber\n\nKendall Jenner y Jacob Elordi posaron juntos por primera vez en la gala de Los Ángeles.\n\nEl 17 de octubre, videos captaron gestos de cariño entre Jenner y el protagonista de Euphoria.\n\nTaylor Swift y Emma Chamberlain también asistieron a la Gala del Museo de la Academia 2026.\n\nKendall Jenner y Jacob Elordi dieron un nuevo paso en su relación durante la Gala del Museo de la Academia 2026, celebrada el 17 de octubre en Los Ángeles . Aunque la modelo y el actor australiano llegaron por separado para evitar la atención de las cámaras, varios videos captaron sus gestos de complicidad. Más tarde, ambos aceptaron posar juntos durante la cena del evento.\n\nLa primera fotografía oficial de Kendall Jenner y Jacob Elordi como pareja se convirtió en uno de los momentos comentados de la gala . En la imagen, la integrante del clan Kardashian-Jenner aparece sonriente mientras apoya su mano sobre la del protagonista de Euphoria , quien mantuvo sus gafas de sol puestas. La escena marcó un cambio en la discreta forma en que han manejado su relación.\n\nLos gestos que dejaron ver su relación\n\nLa pareja evitó compartir la alfombra roja al inicio de la velada. Kendall Jenner acudió con un vestido de lunares confeccionado a medida por Valentino, acompañado de zapatos a juego. Jacob Elordi, por su parte, eligió un traje negro personalizado de Bottega Veneta, firma de la que es embajador.\n\nSin embargo, una vez terminado el posado ante los fotógrafos , ambos fueron captados mientras se esperaban para ingresar al recinto . En una de las grabaciones, el actor rodeó la cintura de Jenner con el brazo, mientras ella le tomó la mano. Las imágenes ofrecieron una perspectiva distinta de la pareja, que hasta ahora había evitado confirmar públicamente su vínculo.\n\nOtro video mostró a Elordi utilizando la cámara de su teléfono para fotografiar a la modelo mientras ella posaba ante los fotógrafos . El gesto recordó una escena captada semanas antes en la Semana de la Moda de Milán, cuando el actor fue visto tomando fotografías de Jenner con una cámara analógica durante su participación en un desfile de Bottega Veneta.\n\nDe los primeros rumores a su primera foto juntos\n\nAunque la noticia de su supuesto romance comenzó a circular hace unos meses, Kendall Jenner y Jacob Elordi se conocían desde antes . Según versiones difundidas sobre su relación, ambos habrían coincidido por primera vez en 2022, durante la celebración del cumpleaños de la modelo.\n\nEl interés volvió a surgir después de que fueran vistos conversando en la gala posterior a los premios Oscar organizada por Vanity Fai r. Un mes más tarde, las fotografías de ambos en Hawái alimentaron las especulaciones sobre un posible noviazgo. Después llegaron otras apariciones en ciudades como Londres.\n\nPese a las imágenes y los encuentros registrados, ninguno de los dos se ha referido directamente a su relación en una entrevista . Por eso, la fotografía tomada durante la gala representa un nuevo capítulo en la manera en que comparten su vida privada. Hasta entonces, sus apariciones habían estado marcadas por encuentros discretos y fotografías tomadas por terceros.\n\nEntretenimiento\n\n¿Nueva pareja en Hollywood? Jacob Elordi y Kendall Jenner fueron vistos juntos en varios países\n\nArianna Molina\n\nTaylor Swift y Emma Chamberlain también destacaron en la gala\n\nLa Gala del Museo de la Academia reunió a figuras del cine, la música y la moda para apoyar la labor de la institución en la conservación y celebración del séptimo arte . Entre los homenajeados estuvieron Charlize Theron y Colman Domingo , mientras que Taylor Swift formó parte de la programación musical de la noche.\n\nLa cantante llegó con un vestido azul hielo de Dior, diseñado a medida por Jonathan Anderson, y joyas de alta joyería de Chopard . La creación sin tirantes incorporaba pliegues y un detalle de cordones en la parte delantera. Swift completó el conjunto con pendientes de platino y diamantes, un anillo de oro y una pulsera de platino con piedras preciosas.\n\nLa elección de Anderson también llamó la atención por su vínculo con la vida personal de la artista. El diseñador fue responsable del vestido de novia que Swift llevó en su boda con el jugador de fútbol americano Travis Kelce, celebrada en julio, según la información difundida sobre el enlace.\n\nEntretenimiento\n\nTaylor Swift hace historia en Billboard: su álbum supera las 100 semanas en el número uno\n\nStefania Massa\n\nEmma Chamberlain se inspiró en Winona Ryder\n\nOtra de las invitadas que llamó la atención por su propuesta de moda fue Emma Chamberlain . La creadora de contenido apostó por un vestido rojo de Giorgio Armani confeccionado a medida y un maquillaje de Armani Beauty, con una referencia al glamour del Hollywood clásico.\n\nEn declaraciones a Vogue antes de la gala, Chamberlain explicó el enfoque que buscaba para la ocasión. “Es una velada muy al estilo del Hollywood clásico”, expuso. “La fiesta posterior es en el Chateau . Da la sensación de: ‘¡Esto es Los Ángeles, nena! Esto es Hollywood’. Y lo vamos a hacer exactamente así”.\n\nLa actriz también habló de la influencia de Winona Ryder en su cambio de cabello rubio a castaño oscuro. “ Cuando pasé de rubia a morena, Winona Ryder fue una gran fuente de inspiración para mí” , afirmó. “No paraba de mirar fotos suyas, para darme ánimos y atreverme a teñirme de castaño”.\n\nPara el maquillaje, Chamberlain buscó una imagen que combinara referencias clásicas con elementos menos convencionales . “Suelo preferir un toque gótico: tengo ojeras y una forma de ojos inquietante, o lo que sea, y simplemente me gusta resaltarlo”, señaló sobre su enfoque del maquillaje en general. “Algo un poco menos bonito y un poco más inquietante en el rostro”.\n\nLa creadora, que mantiene en pausa desde abril su pódcast Anything Goes , también adelantó que trabaja en un proyecto con un enfoque independiente, en el que participa como coproductora. Aunque la gala estuvo marcada por la moda y el cine, la primera fotografía de Kendall Jenner y Jacob Elordi juntos quedó entre los momentos más comentados de la noche .\n\nEntretenimiento\n\nKylie Jenner debuta en el Victoria’s Secret Fashion Show 2026 con un Fantasy Bra de $50 millones\n\nMadelayne Iveth Lynch Lucas",
       "fuente": "Diario Expreso — Cultura",
       "fecha": "2026-10-19"
+    },
+    {
+      "id": "elmercurio-cultura-8a0b335a80",
+      "titulo": "VIII Festival de Villancicos de Cuenca: conozca a los ganadores de 2026",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "La Unidad Educativa Ausubel obtuvo el primer lugar del VIII Festival de Villancicos de Almacenes Juan Eljuri de Cuenca, cuya final se realizó el 21 de diciembre de 2026. La Unidad Educativa Sor Teresa Valsé alcanzó el segundo puesto y también recibió el premio",
+      "url_oficial": "https://elmercurio.com.ec/cuenca/2026/12/22/ganadores-festival-villancicos-cuenca-2026/",
+      "contenido": "La Unidad Educativa Ausubel obtuvo el primer lugar del VIII Festival de Villancicos de Almacenes Juan Eljuri de Cuenca, cuya final se realizó el 21 de diciembre de 2026.\n\nLa Unidad Educativa Sor Teresa Valsé alcanzó el segundo puesto y también recibió el premio al coro más votado en redes sociales.\n\nEl tercer lugar fue para la Unidad Educativa Kennedy, según los resultados del certamen que reunió a 19 instituciones educativas fiscales y particulares de Azuay.\n\nCoro de la Unidad Educativa Sor Teresa Valsé.\n\nCoro de la Unidad Educativa Kennedy.\n\nLos premios económicos establecidos por la organización fueron de 1.200 dólares para el primer lugar, 800 para el segundo y 400 para el tercero.\n\nEl reconocimiento al coro con mayor votación en redes sociales recibió 300 dólares.\n\nEl VIII Festival de Villancicos convocó a cerca de 700 estudiantes, de entre 5 y 17 años, quienes participaron con interpretaciones de villancicos.\n\nComo requisito de esta edición, los coros incluyeron en su repertorio el Villancico Morlaco, composición de Rafael Carpio Abad y Ricardo Darquea.\n\nJurado\n\nEl jurado evaluó las presentaciones de los coros con base en tres criterios: afinación, trabajo vocal e interpretación.\n\nEstuvo integrado por Damián Motoche, docente del Conservatorio Superior José María Rodríguez, cantante y entrenador vocal; Angélica Sánchez, pianista, concertista y musicóloga; Wilson Gárate, periodista, investigador y docente de la Universidad de Cuenca; y Fernando Saquicela, delegado de Yamaha para el certamen.\n\nFernando Saquicela, integrante del equipo organizador, explicó que uno de los objetivos del certamen es promover los villancicos tradicionales y acercar a los estudiantes a la música cuencana. (I)\n\nMás noticias\n\nVirgen de la Nube en Azogues: fechas de la novena y horario de la procesión del 1 de enero\n\nCáritas Ecuador habilita canales de donación para afectados por el fenómeno de El Niño\n\nLa entrada VIII Festival de Villancicos de Cuenca: conozca a los ganadores de 2026 se publicó primero en Diario El Mercurio .",
+      "fuente": "El Mercurio — Cultura",
+      "fecha": "2026-12-22"
     },
     {
       "id": "elmercurio-cultura-c8c9f4af34",
@@ -2049,45 +3067,6 @@
       "contenido": "El Pase del Niño Rey del Azuay recorrerá el Centro Histórico de Cuenca el martes 5 de enero de 2027, desde las 14:00.\n\nLa procesión partirá del parque de San Blas y avanzará por la calle Bolívar hasta el parque Calderón, donde se escenificará el encuentro de los Reyes Magos con el rey Herodes.\n\nEl recorrido continuará hasta la iglesia del Santo Cenáculo, donde se celebrará la Eucaristía.\n\nGeovanny Lupercio, vicepresidente de los priostes del Niño Rey, indicó que esta manifestación religiosa tiene 102 años de historia.\n\n«La tradición comenzó con nuestros mayores, que durante décadas estuvieron al frente de la organización. Cuando ellos fallecieron, sus hijos y nietos asumimos esa responsabilidad para que la celebración continuara y pudiera transmitirse a las siguientes generaciones», aseguró.\n\nLa celebración está vinculada a la iglesia del Santo Cenáculo y su organización reúne a 180 priostes.\n\nLa denominación Pase del Niño Rey del Azuay permite distinguir esta manifestación de otras celebraciones con el mismo nombre, como la que se realiza en Riobamba.\n\n¿Por qué el Pase del Niño Rey se realiza el 5 de enero?\n\nEl Pase del Niño Rey del Azuay se realiza cada 5 de enero, como preparación para la Epifanía del Señor, que la Iglesia católica celebra el 6 de enero y recuerda la visita de los Reyes Magos al Niño Jesús.\n\nEl miércoles 6 de enero, los priostes participarán a las 07:00 en una misa en la iglesia del Santo Cenáculo, cuya celebración se coordinará con el arzobispo de Cuenca, monseñor Marcos Pérez.\n\nSeis meses de preparación\n\nLa organización del pase comienza en junio con las velaciones de la imagen del Niño Rey.\n\nDesde el 1 de julio, la imagen visita los hogares de las familias priostes, donde se reza el rosario y se realizan encuentros de convivencia.\n\nTres meses antes de la procesión, los organizadores convocan a una jornada comunitaria para coordinar las actividades y renovar los compromisos de participación.\n\nPara Lupercio, la preparación tiene una dimensión religiosa vinculada con la transmisión familiar de la fe.\n\n«Queremos que los niños se acerquen a esta devoción mediante su participación en el pase. Las familias encuentran en esta celebración una forma de transmitirles las enseñanzas y las prácticas religiosas que recibieron de sus padres y abuelos».\n\nEl calendario previo incluye la bendición de la chicha.\n\nParticipación de las familias\n\nEl Pase del Niño Rey está abierto a la ciudadanía.\n\nLos organizadores invitan a las familias a participar en la procesión con sus hijos, vestidos con trajes alusivos al nacimiento de Jesús.\n\nTambién pueden incorporarse grupos de danza y participantes con representaciones y vestimentas relacionadas con esta celebración religiosa.\n\nDurante el trayecto se repartirá el pan y la chicha, alimentos tradicionales del pase. (I)\n\nMás noticias\n\nEl Cisne prepara una peregrinación para recibir el 2027 junto a ‘La Churonita’\n\nEn el Parque Arqueológico Pumapungo se vivirá el Kapak Raymi Infantil\n\nLa entrada El Pase del Niño Rey recorrerá Cuenca el 5 de enero de 2027: así será la procesión se publicó primero en Diario El Mercurio .",
       "fuente": "El Mercurio — Cultura",
       "fecha": "2026-12-16"
-    },
-    {
-      "id": "elmercurio-cultura-bd7cb728f6",
-      "titulo": "Hermanos Jimbo tallan y restauran imágenes religiosas para la Navidad en Cuenca",
-      "disciplinas": [
-        "visuales"
-      ],
-      "ciudad": "Cuenca",
-      "resumen": "“Hay personas que prefieren pagar una restauración que cuesta más que comprar una imagen nueva, porque esa figura perteneció a sus padres o a sus abuelos. Los recuerdos que guarda hacen que quieran conservar la misma pieza”, explica Jaime Jimbo. El escultor cu",
-      "url_oficial": "https://elmercurio.com.ec/cuenca/2026/12/15/hermanos-jimbo-restauracion-imagenes-religiosas-cuenca/",
-      "contenido": "“Hay personas que prefieren pagar una restauración que cuesta más que comprar una imagen nueva, porque esa figura perteneció a sus padres o a sus abuelos. Los recuerdos que guarda hacen que quieran conservar la misma pieza”, explica Jaime Jimbo.\n\nEl escultor cuencano lleva alrededor de 52 años dedicado a la escultura y restauración de imágenes religiosas.\n\nRestauración\n\nEn esta temporada navideña, los encargos de Niños Jesús y figuras para los nacimientos aumentan en su taller, ubicado en las calles Luis Cordero y Vega Muñoz.\n\nAllí recibe imágenes de madera, yeso, resina, fibra de vidrio, aserrín y cera.\n\nSu vínculo con este oficio comenzó a los 10 años, cuando acompañaba a su padre, Julio César Jimbo, en el taller familiar.\n\nLas primeras tareas consistían en cubrir pequeñas alcancías de yeso. Después llegaron los encargos de mayor responsabilidad.\n\nUno de ellos fue una imagen del Señor del Gran Poder, de 70 centímetros, que elaboró hacia 1976, cuando su padre no podía atender el pedido. La pieza requirió tres meses de trabajo.\n\nJulio César aprendió escultura con el maestro Filoromo Quishpe, en cuyo taller ingresó a los 17 años. Jaime abrió su propio espacio hace 35 años y convirtió la actividad en el sustento de su familia.\n\nSobre la mesa de trabajo, Jaime talla un Niño Jesús de 35 centímetros en cedro. La elaboración de esta pieza toma unas tres semanas y cuesta 600 dólares.\n\nJaime prepara la madera antes de aplicar la policromía y fabrica los ojos de vidrio mediante un procedimiento artesanal que consiste en moldear el material con calor.\n\nCada componente requiere un tratamiento específico, desde el tallado de la figura hasta los acabados que definen sus facciones.\n\nDaños\n\nEntre los daños más frecuentes están la pérdida de dedos, manos y brazos, así como el deterioro de la cabeza.\n\nDon Jaime trabaja con Ernesto Parra, quien aprendió el oficio junto a Jimbo y regresó a Cuenca después de vivir 33 años en Estados Unidos.\n\nSu labor se concentra en reparaciones de figuras de resina y otros materiales.\n\n“La reconstrucción de unos dedos puede tomar entre dos y tres horas, dependiendo de la dificultad del moldeado, la adaptación y el pulido”, asegura.\n\nEl trabajo también continúa con Leonardo Jimbo, hijo de Julio César, quien estuvo cerca de 20 años junto a su padre y su hermano en el taller familiar.\n\nLeonardo Jimbo talla imágenes religiosas de madera y restaura figuras para la temporada navideña.\n\nTras el fallecimiento de su progenitor, hace cinco años, asumió la actividad y mantiene la producción de esculturas religiosas en madera, además de las restauraciones.\n\n“Las imágenes antiguas suelen ser herencias de los abuelos o de los padres. La gente quiere conservarlas y nos pide que recuperemos las partes dañadas”, comenta Leonardo.\n\nParte de su producción tiene como destino Estados Unidos y Europa, donde ecuatorianos residentes en esos países encargan imágenes religiosas talladas en madera.\n\nA partir de fotografías, Leonardo reproduce las facciones, la postura y los colores de las figuras solicitadas.\n\nAntigüedad\n\nLos artesanos reciben imágenes antiguas, algunas de hasta un siglo.\n\n“Cuando una imagen tiene muchos años, hay que cuidar los detalles y recuperar lo que está dañado sin alterar las partes que todavía se conservan”, explica Leonardo.\n\nEl cedro y el nogal son algunas de las maderas utilizadas por los artesanos.\n\nSin embargo, la disponibilidad de materia prima y la falta de relevo generacional son preocupaciones para quienes mantienen esta actividad.\n\nLos hermanos Jimbo son probablemente los últimos escultores de Cuenca.\n\nSus hijos conocieron el trabajo desde pequeños, pero varios eligieron otras profesiones.\n\nLeonardo Jimbo mantiene la esperanza de que su hijo menor, de 15 años, se interese por la escultura y continúe con la tradición familiar. (I)\n\nMás noticias\n\nPesebre en la Catedral Antigua de Cuenca reúne arte religioso y tradiciones: horarios y entrada libre\n\n«Inteligencia artesanal»: el corto de dos cuencanos que ganó un concurso de cine en España\n\nLa entrada Hermanos Jimbo tallan y restauran imágenes religiosas para la Navidad en Cuenca se publicó primero en Diario El Mercurio .",
-      "fuente": "El Mercurio — Cultura",
-      "fecha": "2026-12-15"
-    },
-    {
-      "id": "elheraldo-cultura-0c0b2b246d",
-      "titulo": "Niños disfrutaron la magia de la Navidad",
-      "disciplinas": [
-        "visuales"
-      ],
-      "ciudad": "Ambato",
-      "resumen": "El Gobierno Provincial, a través de la Viceprefectura, desarrolló la jornada navideña denominada “La Magia de la Navidad” en el Museo Provincial Casa del Portal, donde 150 niñas y niños […] La entrada Niños disfrutaron la magia de la Navidad se publicó primero",
-      "url_oficial": "https://www.elheraldo.com.ec/ninos-disfrutaron-la-magia-de-la-navidad/",
-      "contenido": "Fueron 150 niños disfrutaron de la magia de la navidad en la Casa del Portal.(Foto GPT)\n\nEl Gobierno Provincial, a través de la Viceprefectura, desarrolló la jornada navideña denominada “La Magia de la Navidad” en el Museo Provincial Casa del Portal, donde 150 niñas y niños compartieron una tarde de alegría, música, juegos y sorpresas, en un ambiente de unión y solidaridad.\n\nLa actividad fue liderada por la viceprefecta Vanessa Lozada y estuvo dirigida a los estudiantes de la Unidad Educativa Luis A. Martínez y a los participantes de los Talleres Permanentes para Personas con Discapacidad de la institución. Los menores disfrutaron de actividades recreativas, fundas de caramelos y helados, como parte de este encuentro especial.\n\nVanessa Lozada destacó la importancia de generar espacios de integración y compartir momentos significativos con la niñez, especialmente con quienes forman parte de los programas institucionales de atención e inclusión. El agasajo contó con la colaboración de los cinco concejales electos: Christian Meléndez, Mónica Salame, José Noroña, Vanessa Mora y Patricio Mayorga. También participó la empresa Bogati, que entregó helados y recibió un reconocimiento por su aporte.\n\nLa programación incluyó actividades artísticas y recreativas dirigidas por Carolina Ramírez y el equipo de Fresiplum. Posteriormente, la Banda Sinfónica Juvenil ‘Edisson Chiluisa’, bajo la dirección del maestro Christian Peralta, ofreció el concierto navideño con villancicos y melodías propias de la temporada.\n\nComo parte del encuentro, la viceprefecta entregó una distinción institucional al maestro Christian Peralta, en reconocimiento a su trayectoria y contribución a la formación musical de los jóvenes. La jornada permitió compartir el espíritu navideño y destacar la importancia de la cultura, la inclusión y la solidaridad en la provincia. (I)\n\nLa entrada Niños disfrutaron la magia de la Navidad  se publicó primero en El Heraldo .",
-      "fuente": "El Heraldo — Cultura",
-      "fecha": "2026-12-22"
-    },
-    {
-      "id": "elheraldo-cultura-cf626f4aa3",
-      "titulo": "Ambato, Cuna de Sol / Editorial",
-      "disciplinas": [
-        "literatura"
-      ],
-      "ciudad": "Ambato",
-      "resumen": "La tierra de los tres Juanes ya empieza a vivir su Fiesta Mayor. El Comité Permanente de la Fiesta de la Fruta y de las Flores dio a conocer que […] La entrada Ambato, Cuna de Sol / Editorial se publicó primero en El Heraldo .",
-      "url_oficial": "https://www.elheraldo.com.ec/ambato-cuna-de-sol-editorial/",
-      "contenido": "La tierra de los tres Juanes ya empieza a vivir su Fiesta Mayor. El Comité Permanente de la Fiesta de la Fruta y de las Flores dio a conocer que la edición 76, que se celebrará en febrero de 2027, llevará el lema «Ambato, Cuna de Sol», y anunció una programación previa que se desarrollará del 4 al 16 de enero. Habrá inscripción de candidatas y elección de la Reina Interparroquial, serenatas, el Festival del Mariachi, caravanas barriales, espectáculos de rock sinfónico y la presentación oficial de la fiesta, todo con entrada gratuita y pensado para todas las edades.\n\nEl lema no podía ser más acertado. Ambato es cuna de escritores, pensadores y artistas que iluminaron la historia del país, y es también una ciudad cálida, de gente trabajadora y hospitalaria. La Fiesta de la Fruta y de las Flores nació en 1951 para levantar el ánimo de un pueblo golpeado por el terremoto de 1949, y desde entonces es el símbolo de una ciudad que se reconstruyó con esfuerzo y alegría. Además de identidad, la fiesta es motor económico: llena hoteles y restaurantes, mueve el comercio y da trabajo a artesanos, floricultores, fruticultores y emprendedores de toda la provincia.\n\nPor eso, invitamos a los ambateños a participar desde ya en las actividades previas, a llenar los espacios públicos en familia y a recibir con cariño a quienes nos visiten. Que la Fiesta 76 se viva con orden, seguridad y respeto, y que sea una vitrina de lo mejor que tenemos. Que el sol de Ambato, el de su gente, su cultura y su tradición, vuelva a brillar este febrero para todo el Ecuador. (O)\n\nLa entrada Ambato, Cuna de Sol / Editorial se publicó primero en El Heraldo .",
-      "fuente": "El Heraldo — Cultura",
-      "fecha": "2026-12-22"
     },
     {
       "id": "sensorial-voces-66c030cf11",
@@ -2192,6 +3171,54 @@
       "contenido": "Edgar Manuel Luzuriaga Briceño con la melódica con la que hoy toca canciones de los Beatles. Foto: Mercy Briceño\n\nLos Beatles me volaron la cabeza.\n\nLa primera vez que los escuché, fue en el recordado ‘Show de Bernard’: programa musical de la televisión ecuatoriana, donde el carismático francés ‘Bernard Fougères’ tocaba el piano, hacía entrevistas y presentaba videos musicales. No tengo una memoria fotográfica, pero, haciendo conjeturas, considero que fue en el año de 1992 cuando los vi tocar en el mencionado show. La canción era “She Loves You”, e inmediatamente quedé prendido. Yo tenía 14 años, y era un adolescente obsesivo; entonces, después de esa epifanía, me consagré a buscar material de la banda.\n\nA inicios de los 90, prácticamente era una época analógica en la ciudad de Loja donde vivía. Los medios para escuchar música eran: vinilos, casetes y la radio. No existía la difusión ni la información musical que hay hoy con internet. En ese momento, no pude conseguir mucho de la producción de ‘Los Beatles’. Además, los amigos del barrio y del colegio poco o nada sabían de la banda. No fue sino hasta que llegó diciembre, cuando salí con mis padres a las compras navideñas, y advertí en la vitrina de una tienda musical: un CD con una portada negra que decía “The Beatles Past Masters”. Totalmente emocionado, le sugerí a mi padre: ¡Papi, cómprame ese disco!\n\n—¡Cuesta un ojo de la cara! —dijo mi mamá.\n\n—Mejor te compro ropa —añadió mi papá.\n\n—¡No me importa la ropa, yo quiero ese disco! —dije, casi que suplicando.\n\nVolví a la casa muy eufórico con mi CD. Cuando abrí el empaque, había un disco plateado y un libreto con información de la banda. Inmediatamente, lo coloqué en el sistema nuevo de mi papá, y la armónica de Lennon llenó el silencio. Mientras sonaban los tracks, yo revisaba las fotos, las letras y créditos del álbum. Era como entrar en un portal de un nuevo universo. Esas imágenes en blanco y negro de John, Paul, George y Ringo me hacían soñar. Estaba fascinado con las canciones, las armonías vocales, el idioma… Ahí también empezó mi frenesí por el inglés: años después, me costaría sangre, sudor y lágrimas aprender la lengua de Shakespeare.\n\nNo exagero si digo que ese CD lo escuché alrededor de tres años todos los días. Mis tardes después del colegio eran musicalizadas por los cuatro de Liverpool. Fueron tantas las revoluciones, que el disco terminó rayándose. Los compañeros de clase no entendían mi delirio por esa música extraña, y menospreciaban mi gusto musical. Claramente, había sido víctima de ‘La beatlemanía’, sin ser consciente yo de ese fenómeno, porque más allá del folleto del CD, no tenía otra información. A veces, yo mismo me interpelaba: ¿Será que solo a mí me gusta esa música? ¿Por qué el resto no se emociona con esta banda?\n\nAhora sé que “The Beatles” fueron más que música: fue una revolución, un suceso que afectó la cultura, la moda y la vida de millones de personas. Como diría Ozzy Osbourne la primera vez que los escuchó: “Era como pasar de un mundo en blanco y negro a uno en color”. Su música trascendió espacio y tiempo. En todo el mundo había una fijación por esos muchachos con flequillo. Alrededor de ellos hay mitos, leyendas, sincronización…  Como decía una sección del programa de radio ‘Eternamente Beatles’ de Argentina, dirigido por el melómano Alejandro Moreira: ‘Todos los caminos conducen a los Beatles’. Lo sorprendente es que, sin ser músicos académicos: compusieron, experimentaron y evolucionaron la música.\n\nDesde que los descubrí, ellos son parte de mi banda sonora. Siendo un hombre obstinado, cada tanto, escarbo biografías y veo documentales. Siempre tengo alguna canción en mi setlist, y fácilmente pudiera contar mi historia con su música. Una efeméride inolvidable fue cuando mis hermanos me regalaron un boleto para el concierto de Paul McCartney en Quito en 2014. Ahí se cerró el círculo. Poder ver a un ‘Beatle’ en vivo ha sido una de las experiencias más lindas en mi vida. Yo fui el fin de semana previo, porque el recital se realizó un lunes. Quería sentir de cerca las vísperas y la atmósfera de semejante espectáculo. Era la primera vez que llegaba un ‘Beatle’ al Ecuador, y todos los fanáticos confluían a la capital. Recuerdo que estuve muy cerca de ganar un concurso de preguntas online, que propuso el diario ‘El Comercio’, para obtener un pase a una cena con Paul McCartney. Los participantes se iban descartando por la complejidad de las interrogantes acerca del ‘Beatle’. Entre miles de personas, probablemente, yo estuve dentro de los cien que quedaron. Desafortunadamente, no gané el premio. ¡Se imaginan compartir una cena con McCartney! ¡Ahora mismo, esa postal estuviera en la pared de mi sala!\n\nPaul McCartney canta “And I Love Her” en el estadio de Liga, en Quito, el 28 de abril de 2014. Video: Edgar Luzuriaga.\n\nEn el concierto de Paul McCartney en Quito, el 28 de abril de 2014. Foto: Archivo Edgar Luzuriaga\n\nEn los alrededores del estadio de la Liga, donde se iba a realizar el concierto, había desembocado gran cantidad de gente; el taxista que me llevó quedó asombrado.\n\n—¿Qué canta este hombre? —dijo el chofer afroecuatoriano.\n\n—Rock n’ roll, caballero —dije.\n\n—¿Y están caras las entradas?\n\n—Dicen que hay hasta de 700 dólares.\n\n—¡¿Qué?!\n\n—Este espectáculo se disfruta una vez en la vida, mi señor.\n\n—Mire, joven, una vez sí pagué 100 dólares por un artista. ¡Pero era Cuco Valoy!\n\n—Jajajaja —yo solté una carcajada.\n\nMientras hacía la cola para entrar, el sortilegio de la beatlemanía se respiraba en el aire. Tras mí oscilaba un hombre que llevaba gabardina y una boina inglesa, y cada tanto le preguntaba a su pareja: ¿Me parezco a John Lennon? Un padre les comentaba a sus dos hijos la historia de Yoko Ono. Vendedores ambulantes ofrecían camisetas de la banda; gente de todas las generaciones y regiones del país esperaba con emoción por el recital. Hubiera querido compartir esa escena con algún familiar o amigo, pero venir desde Loja era una gran inversión. En algún momento, me tocó pasar la gorra para recolectar mis viáticos. Sin embargo, cada centavo valió la pena. Esa noche, canté entre lágrimas canciones como “And I Love Her” y “Something”. Tuve un encuentro con la historia misma. Después de ese recital, muchos espectáculos musicales se me han hecho frívolos, porque Sir Paul McCartney dejó la vara bien alta.\n\nAhora, ya no vivo más en Loja: tuve que ir a las montañas remotas del sur, de donde son mis ancestros, la aldea de “Trigopamba”. Lamentablemente, hace una década tuve una sobredosis con un alucinógeno. Este infortunio me dejó un daño cerebral, que afectó mi equilibrio, oído y vista. Y, en un momento, la situación se puso tan dramática, que decidí vivir en el campo, para ver si mi condición mejoraba. Más allá de las secuelas físicas, lo que más me ha perturbado es el cansancio, la falta de concentración y motivación. Hay días que leer es todo un desafío y la música me es insípida. Sin embargo, con los años, mi cerebro se ha ido regenerando —no completamente—, pero tengo días pletóricos, donde por lo menos disfruto la música como antes. La naturaleza y el arte han sido fundamentales para mi restauración. En estos últimos años, a veces también se me da por pintar: una destreza que no estimulé mucho tiempo, porque uno transa con la vida y aplaca la vehemencia del espíritu.\n\nPaisaje de Trigopamba, cuadro en acrílico con la técnica de Van Gogh. Obra: Edgar Manuel Luzuriaga Briceño\n\nMi estilo de vida cambió radicalmente: no volví a consumir más licor o drogas, tengo una dieta vegetariana y todas las mañanas corro mientras escucho música de los Beatles. Además, hace un par de años conseguí una melódica y empecé a practicar algunas canciones. Todas estas actividades, con el propósito de conectar mis neuronas, y volver a mi plenitud. En el pequeño teclado, he tocado melodías como: “A Day in the Life”, “Yesterday”, “Because”… Y hace unos meses, hice un pequeño homenaje a un amigo de toda la vida en Loja, quien falleció en un accidente de tránsito. Una de las cosas que compartíamos con mi amigo, era el amor por los “Beatles”. En algún momento, yo lo incité a escucharlos, y también fue víctima de la histeria. Así que, un día visité un mirador que él frecuentaba e interpreté con la melódica la canción “Here, There and Everywhere”.\n\nTocando en el homenaje a mi amigo. Foto: Edgar Manuel Luzuriaga Briceño (imagen optimizada)",
       "fuente": "Fundación Sensorial — Voces",
       "fecha": "2026-11-11"
+    },
+    {
+      "id": "oei-ecuador-noticias-32799aa4e2",
+      "titulo": "La OEI acompaña una nueva edición del Mercado de Industrias Culturales de Pichincha Cultura",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Quito",
+      "resumen": "La OEI acompaña una nueva edición del Mercado de Industrias Culturales de Pichincha Cultura — Publicado por OEI Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/noticias/la-oei-acompana-una-nueva-edicion-del-mercado-de-industrias-culturales-de-pichincha/",
+      "fecha": "2026-11-09"
+    },
+    {
+      "id": "oei-ecuador-noticias-e8c58a5633",
+      "titulo": "Manabí acogerá el IV Encuentro de Cocinas Iberoamericanas con apoyo de la OEI Cultura",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Quito",
+      "resumen": "Manabí acogerá el IV Encuentro de Cocinas Iberoamericanas con apoyo de la OEI Cultura — Publicado por OEI Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/noticias/manabi-acogera-el-iv-encuentro-de-cocinas-iberoamericanas-con-apoyo-de-la-oei/",
+      "fecha": "2026-10-19"
+    },
+    {
+      "id": "oei-ecuador-noticias-f19f6ec68d",
+      "titulo": "Ciencia en museos, aulas y bosques: así se vivió la Noche Iberoamericana de l@s Investigador@s en Ecuador Educación superior y ciencia",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Quito",
+      "resumen": "Ciencia en museos, aulas y bosques: así se vivió la Noche Iberoamericana de l@s Investigador@s en Ecuador Educación superior y ciencia — Publicado por OEI Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/noticias/ciencia-en-museos-aulas-y-bosques-asi-se-vivio-la-noche-iberoamericana-de-ls-investigadors-en-ecuador/",
+      "fecha": "2026-09-28"
+    },
+    {
+      "id": "oei-ecuador-noticias-b7e8c7ef73",
+      "titulo": "Del arte contemporáneo a la memoria: la OEI acompañó dos proyectos clave de la Fundación Museos de la Ciudad Cultura",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Quito",
+      "resumen": "Del arte contemporáneo a la memoria: la OEI acompañó dos proyectos clave de la Fundación Museos de la Ciudad Cultura — Publicado por OEI Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/noticias/del-arte-contemporaneo-a-la-memoria-la-oei-acompano-dos-proyectos-clave-de-la-fundacion-museos-de-la-ciudad/",
+      "fecha": "2026-09-16"
     }
   ],
   "servicios": [
@@ -2666,6 +3693,161 @@
       "contacto": "Sede: Teatro Centro de Arte · Dirección: Jorge Saade Scaff y Manuel Campos",
       "resumen": "Orquesta filarmónica municipal de Guayaquil con temporadas sinfónicas, ciclos gratuitos en centros culturales, Plaza Guayarte y Ruta de las Iglesias.",
       "url_oficial": "https://www.guayaquil.gob.ec/"
+    },
+    {
+      "id": "srv-oei-ecuador",
+      "titulo": "OEI — Organización de Estados Iberoamericanos (Oficina Ecuador)",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. Amazonas N39-61 y Pereira · Quito, Ecuador",
+      "resumen": "Organismo internacional de cooperación en educación, ciencia y cultura en Ecuador. Impulsa concursos, becas, mercados culturales, patrimonio y publicaciones.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/"
+    },
+    {
+      "id": "srv-jade-casa-del-arbol-napo",
+      "titulo": "La Casa del Árbol — Napo (@jade_la_casa_del_arbol)",
+      "institucion": "La Casa del Árbol Napo",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Tena / Napo",
+      "contacto": "Instagram: @jade_la_casa_del_arbol · Tena, Napo",
+      "resumen": "Espacio cultural, encuentro artístico y comunidad creativa en Tena, provincia de Napo. Difunde actividades, eventos y programación local en Instagram.",
+      "url_oficial": "https://www.instagram.com/jade_la_casa_del_arbol"
+    },
+    {
+      "id": "srv-teatro-centro-arte-guayaquil",
+      "titulo": "Teatro Centro de Arte León Febres-Cordero — Guayaquil",
+      "institucion": "Fundación Inge Brückmann · Teatro Centro de Arte",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Km 4.5 Vía a la Costa · Guayaquil",
+      "resumen": "Complejo cultural emblemático de Guayaquil con salas de teatro, música, danza, galerías de artes visuales y escuelas de formación artística.",
+      "url_oficial": "https://www.teatrocentrodearte.org/"
+    },
+    {
+      "id": "srv-teatro-centro-civico-guayaquil",
+      "titulo": "Teatro Centro Cívico Eloy Alfaro — Sede de la Orquesta Sinfónica de Guayaquil",
+      "institucion": "Teatro Centro Cívico / Orquesta Sinfónica de Guayaquil",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Parque Forestal · Av. Quito y El Oro, Guayaquil",
+      "resumen": "Escenario público principal del sur-centro de Guayaquil y casa oficial de la Orquesta Sinfónica de Guayaquil (OSG), con conciertos de temporada, ópera y encuentros culturales.",
+      "url_oficial": "https://osg.gob.ec/#teatro-centro-civico"
+    },
+    {
+      "id": "srv-af-quito",
+      "titulo": "Alianza Francesa de Quito — Centro Cultural",
+      "institucion": "Alianza Francesa de Quito",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. Eloy Alfaro N32-468 y Bélgica · Quito",
+      "resumen": "Agenda cultural mensual en Quito con ciclos de cine, exposiciones en galería, conciertos, talleres de artes digitales, literatura y mediateca.",
+      "url_oficial": "https://www.afquito.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "srv-af-cuenca",
+      "titulo": "Alianza Francesa de Cuenca — Centro Cultural",
+      "institucion": "Alianza Francesa de Cuenca",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Cuenca",
+      "contacto": "Calle Tadeo Torres 1-92 y Av. Solano · Cuenca",
+      "resumen": "Actividades culturales semanales y mensuales en Cuenca: proyecciones de cine, muestras artísticas, conciertos, concursos de escritura y mediateca.",
+      "url_oficial": "https://afcuenca.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "srv-af-guayaquil",
+      "titulo": "Alianza Francesa de Guayaquil — Centro Cultural",
+      "institucion": "Alianza Francesa de Guayaquil",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Hurtado 436 y José Mascote (Centro) · Urdesa · Samborondón",
+      "resumen": "Agenda cultural francófona en Guayaquil y Samborondón: ciclos de cine, exposiciones, galas literario-musicales, conciertos y encuentros culturales.",
+      "url_oficial": "https://afguayaquil.org.ec/"
+    },
+    {
+      "id": "srv-ccea-guayaquil",
+      "titulo": "Centro Cultural Ecuatoriano Alemán (CCEA) — Guayaquil",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (CCEA)",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Av. Francisco Boloña 719 y Carlos Luis Plaza Dañín · Guayaquil",
+      "resumen": "Institución binacional aliada del Goethe-Institut en Guayaquil. Ofrece cartelera semanal de Viernes de Cine, exposiciones, concursos de fotografía y conciertos.",
+      "url_oficial": "https://centroaleman.org/"
+    },
+    {
+      "id": "srv-asociacion-humboldt-quito",
+      "titulo": "Asociación Humboldt / Centro Goethe — Quito",
+      "institucion": "Asociación Humboldt / Centro Goethe",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Vancouver E5-54 y Polonia (Edif. Casa Humboldt) · Quito",
+      "resumen": "Centro cultural germano-ecuatoriano en Quito. Mantiene programación de cine alemán, teatro, conciertos, exposiciones, ferias culturales y actividades académicas.",
+      "url_oficial": "https://asociacion-humboldt.org.ec/"
+    },
+    {
+      "id": "srv-ifaic-instagram",
+      "titulo": "IFAIC — Canal Oficial de Eventos en Instagram (@creatividad_ec)",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Instagram: @creatividad_ec · Nacional",
+      "resumen": "Canal principal donde el IFAIC publica su agenda diaria de eventos, clases magistrales, charlas, convocatorias y actividades en territorio.",
+      "url_oficial": "https://www.instagram.com/creatividad_ec/"
     }
   ]
 }

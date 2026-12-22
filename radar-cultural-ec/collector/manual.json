@@ -5,7 +5,14 @@
       "tipo": "convocatoria",
       "titulo": "Actualización 2027 del Mapeo Cultural — Fundación Sensorial",
       "institucion": "Fundación Sensorial Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "alcance": "Nacional",
       "ciudad": "Todo el Ecuador",
       "fecha_cierre": "2027-03-31",
@@ -18,7 +25,14 @@
       "tipo": "convocatoria",
       "titulo": "Base de Talleristas Culturales 2027 — Fundación Sensorial",
       "institucion": "Fundación Sensorial Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "alcance": "Nacional",
       "ciudad": "Todo el Ecuador",
       "fecha_cierre": "2027-03-31",
@@ -31,7 +45,14 @@
       "tipo": "maestria",
       "titulo": "Becas de Posgrado UArtes — 10 Maestrías en Artes, Música, Cine y Cultura",
       "institucion": "Universidad de las Artes (UArtes) — Escuela de Posgrados",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "alcance": "Nacional",
       "ciudad": "Guayaquil / En línea",
       "fecha_cierre": "2027-01-11",
@@ -44,7 +65,9 @@
       "tipo": "maestria",
       "titulo": "Maestría en Artes Musicales (mención Interpretación Musical) — UEES",
       "institucion": "Universidad Espíritu Santo (UEES)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "alcance": "Nacional",
       "ciudad": "Guayaquil / Samborondón",
       "fecha_cierre": "2027-02-28",
@@ -57,7 +80,9 @@
       "tipo": "fondo_concursable",
       "titulo": "Línea de Fomento a la Producción Musical y Sonora",
       "institucion": "IFCI — Instituto de Fomento a la Creatividad y la Innovación",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "alcance": "Nacional",
       "ciudad": "Todo el Ecuador",
       "fecha_cierre": "2026-12-24",
@@ -71,7 +96,14 @@
       "tipo": "doctorado",
       "titulo": "Becas de Doctorado en Artes, Música y Estudios Culturales (DAAD)",
       "institucion": "DAAD Alemania — Convocatoria Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "alcance": "Internacional",
       "ciudad": "Alemania (Postulación desde Ecuador)",
       "fecha_cierre": "2027-02-10",
@@ -85,7 +117,10 @@
       "tipo": "fondo_concursable",
       "titulo": "Convocatoria de Coproducción de Espectáculos de Artes Escénicas",
       "institucion": "Iberescena / Ecuador",
-      "disciplinas": ["teatro", "danza"],
+      "disciplinas": [
+        "teatro",
+        "danza"
+      ],
       "alcance": "Internacional",
       "ciudad": "Quito / Guayaquil / Cuenca",
       "fecha_cierre": "2027-01-30",
@@ -93,6 +128,45 @@
       "resumen": "Fondo para proyectos de coproducción escénica iberoamericana en teatro, danza contemporánea y circo.",
       "url_oficial": "https://www.iberescena.org/",
       "destacado": false
+    },
+    {
+      "id": "opp-oei-ecuador-convocatorias",
+      "tipo": "fondo_concursable",
+      "titulo": "OEI Ecuador — Concursos, Convocatorias y Licitaciones Culturales",
+      "institucion": "OEI — Organización de Estados Iberoamericanos (Ecuador)",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2027-12-31",
+      "monto_o_beneficio": "Convocatorias, consultorías y premios culturales",
+      "resumen": "Portal oficial de convocatorias, concursos, licitaciones y asistencias técnicas de la OEI en Ecuador e Iberoamérica para proyectos de cultura, patrimonio e industrias creativas.",
+      "url_oficial": "https://oei.int/licitaciones-y-convocatorias/"
+    },
+    {
+      "id": "opp-oei-rutas-culturales",
+      "tipo": "fondo_concursable",
+      "titulo": "OEI — Programa de Rutas, Premios y Cooperación Cultural Iberoamericana",
+      "institucion": "OEI — Organización de Estados Iberoamericanos",
+      "disciplinas": [
+        "general",
+        "visuales",
+        "musica",
+        "literatura",
+        "teatro"
+      ],
+      "alcance": "Internacional",
+      "ciudad": "Todo el Ecuador",
+      "fecha_cierre": "2027-12-31",
+      "monto_o_beneficio": "Certificaciones, redes y fondos regionales",
+      "resumen": "Iniciativas iberoamericanas de la OEI para salvaguarda del patrimonio inmaterial, industrias creativas, educación artística y circulación cultural desde Ecuador.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/"
     }
   ],
   "agenda": [
@@ -100,7 +174,10 @@
       "id": "ev-ofmg-navidad-pelicula-2026",
       "titulo": "Navidad de Película con la Filarmónica Municipal de Guayaquil",
       "institucion": "Orquesta Filarmónica Municipal de Guayaquil (OFMG)",
-      "disciplinas": ["musica", "cine"],
+      "disciplinas": [
+        "musica",
+        "cine"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-03",
       "fecha_cierre": "2026-12-03",
@@ -114,7 +191,9 @@
       "id": "ev-ofmg-christmas-jazz-2026",
       "titulo": "Concierto Christmas Jazz — Orquesta Filarmónica Municipal de Guayaquil",
       "institucion": "Orquesta Filarmónica Municipal de Guayaquil (OFMG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-18",
       "fecha_cierre": "2026-12-18",
@@ -128,7 +207,9 @@
       "id": "ev-ambato-fff-serenatas-2027",
       "titulo": "Previa 76ª FFF Ambato: Inscripciones y Serenatas Barriales",
       "institucion": "Comité Permanente FFF / GAD Municipal de Ambato",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-04",
       "fecha_cierre": "2027-01-07",
@@ -142,7 +223,9 @@
       "id": "ev-ambato-mariachis-2027",
       "titulo": "Festival de Mariachis — Previa FFF 76 Ambato",
       "institucion": "Comité Permanente FFF / GAD Municipal de Ambato",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-08",
       "fecha_cierre": "2027-01-08",
@@ -156,7 +239,11 @@
       "id": "ev-ambato-apertura-fff-2027",
       "titulo": "Apertura Popular 76ª Fiesta de la Fruta y de las Flores",
       "institucion": "Comité Permanente FFF / GAD Municipal de Ambato",
-      "disciplinas": ["musica", "danza", "teatro"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "teatro"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-10",
       "fecha_cierre": "2027-01-10",
@@ -170,7 +257,9 @@
       "id": "ev-ambato-teatro-escuelas-2027",
       "titulo": "Programa «Teatro en las Escuelas» — Cantón Ambato",
       "institucion": "GAD Municipal de Ambato / Comité Permanente FFF",
-      "disciplinas": ["teatro"],
+      "disciplinas": [
+        "teatro"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-11",
       "fecha_cierre": "2027-01-20",
@@ -184,7 +273,10 @@
       "id": "ev-ambato-presentacion-fff-2027",
       "titulo": "Presentación Oficial 76ª FFF «Ambato, Cuna del Sol»",
       "institucion": "Comité Permanente FFF / GAD Municipal de Ambato",
-      "disciplinas": ["musica", "danza"],
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-15",
       "fecha_cierre": "2027-01-15",
@@ -198,7 +290,9 @@
       "id": "ev-ambato-rock-sinfonico-2027",
       "titulo": "Concierto de Rock Sinfónico — Parque de los Pinos",
       "institucion": "GAD Municipal de Ambato / Comité Permanente FFF",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Ambato",
       "fecha_inicio": "2027-01-16",
       "fecha_cierre": "2027-01-16",
@@ -212,7 +306,10 @@
       "id": "ev-portoviejo-museo-dic-2026",
       "titulo": "Muestras «Sombrero de paja toquilla» y «Huellas del pasado»",
       "institucion": "Museo Portoviejo y Archivo Histórico",
-      "disciplinas": ["visuales", "literatura"],
+      "disciplinas": [
+        "visuales",
+        "literatura"
+      ],
       "ciudad": "Portoviejo",
       "fecha_inicio": "2026-12-01",
       "fecha_cierre": "2026-12-31",
@@ -226,7 +323,10 @@
       "id": "ev-portoviejo-anos-viejos-2026",
       "titulo": "36.º Concurso Tradicional de Años Viejos — Portoviejo",
       "institucion": "Club 12 de Marzo / GAD Portoviejo",
-      "disciplinas": ["visuales", "teatro"],
+      "disciplinas": [
+        "visuales",
+        "teatro"
+      ],
       "ciudad": "Portoviejo",
       "fecha_inicio": "2026-12-30",
       "fecha_cierre": "2026-12-30",
@@ -240,7 +340,9 @@
       "id": "ev-esmeraldas-conservatorio-dic-2026",
       "titulo": "Inscripciones Cursos Gratuitos de Instrumentos de Viento",
       "institucion": "Conservatorio Municipal de Esmeraldas",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Esmeraldas",
       "fecha_inicio": "2026-12-15",
       "fecha_cierre": "2027-01-30",
@@ -254,7 +356,10 @@
       "id": "ev-salinas-cantonizacion-2026",
       "titulo": "Cantonización de Salinas: Desfiles Cívicos y Culturales",
       "institucion": "GAD Municipal de Salinas",
-      "disciplinas": ["musica", "danza"],
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
       "ciudad": "Santa Elena",
       "fecha_inicio": "2026-12-22",
       "fecha_cierre": "2026-12-22",
@@ -268,7 +373,9 @@
       "id": "ev-salinas-fin-de-ano-2026",
       "titulo": "Festivales Musicales de Fin de Año y Año Nuevo en Salinas",
       "institucion": "GAD Municipal de Salinas",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Santa Elena",
       "fecha_inicio": "2026-12-31",
       "fecha_cierre": "2027-01-03",
@@ -282,7 +389,9 @@
       "id": "ev-upse-matriculas-ene-2027",
       "titulo": "Matrículas e Inicio de Clases UPSE (Santa Elena)",
       "institucion": "Universidad Estatal Península de Santa Elena (UPSE)",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Santa Elena",
       "fecha_inicio": "2027-01-05",
       "fecha_cierre": "2027-01-09",
@@ -296,7 +405,9 @@
       "id": "ev-riobamba-espoch-navidad-2026",
       "titulo": "Concierto Navideño «Voces Juveniles» — ESPOCH",
       "institucion": "ESPOCH — Centro de Arte, Cultura e Interculturalidad",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Riobamba",
       "fecha_inicio": "2026-12-18",
       "fecha_cierre": "2026-12-18",
@@ -310,7 +421,11 @@
       "id": "ev-riobamba-rey-de-reyes-2027",
       "titulo": "Festividades y Desfile Central del Niño Rey de Reyes (150 Comparsas)",
       "institucion": "Riobamba / Patrimonio Cultural",
-      "disciplinas": ["musica", "danza", "teatro"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "teatro"
+      ],
       "ciudad": "Riobamba",
       "fecha_inicio": "2026-12-27",
       "fecha_cierre": "2027-01-06",
@@ -324,7 +439,9 @@
       "id": "ev-sensorial-el-junco-2026",
       "titulo": "El Junco: Comunidad de Lectura («Mientras dos o más estén presentes, ya hay lectura»)",
       "institucion": "Fundación Sensorial Ecuador",
-      "disciplinas": ["literatura"],
+      "disciplinas": [
+        "literatura"
+      ],
       "ciudad": "Nacional",
       "fecha_inicio": "2026-12-21",
       "fecha_cierre": "2026-12-21",
@@ -338,7 +455,14 @@
       "id": "ev-sensorial-voces-2027",
       "titulo": "Súmate a la Agenda de Entrevistas Voces 2027",
       "institucion": "Fundación Sensorial Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Todo el Ecuador",
       "fecha_inicio": "2027-01-15",
       "fecha_cierre": "2027-02-28",
@@ -352,7 +476,9 @@
       "id": "ev-patio-comedias-dic-2026",
       "titulo": "Temporada Navideña: Las Marujas Navideñas, Las Mariscalas y El Miche Forever",
       "institucion": "Teatro Patio de Comedias",
-      "disciplinas": ["teatro"],
+      "disciplinas": [
+        "teatro"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-04",
       "fecha_cierre": "2026-12-20",
@@ -366,7 +492,9 @@
       "id": "ev-chusa-producciones-2026",
       "titulo": "Cartelera Chusa Producciones: Dino & la luna / Mujer Machine",
       "institucion": "Chusa Producciones",
-      "disciplinas": ["teatro"],
+      "disciplinas": [
+        "teatro"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-11-15",
       "fecha_cierre": "2026-12-19",
@@ -380,7 +508,13 @@
       "id": "ev-uartes-posgrado-clases-feb-2027",
       "titulo": "Inicio de actividades académicas Posgrados UArtes (Cohorte 2027)",
       "institucion": "Universidad de las Artes — Escuela de Posgrados",
-      "disciplinas": ["musica", "teatro", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "fecha_inicio": "2027-02-22",
       "fecha_cierre": "2027-02-22",
@@ -394,7 +528,13 @@
       "id": "ev-uartes-posgrado-becas-ene-2027",
       "titulo": "Postulación a Becas de Posgrado UArtes (Maestrías 2027)",
       "institucion": "Universidad de las Artes — Escuela de Posgrados",
-      "disciplinas": ["musica", "teatro", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "fecha_inicio": "2027-01-04",
       "fecha_cierre": "2027-01-11",
@@ -408,7 +548,13 @@
       "id": "ev-uartes-posgrado-matriculas-2027",
       "titulo": "Matrículas Ordinarias Posgrados UArtes (y extraordinarias hasta 10 ene)",
       "institucion": "Universidad de las Artes — Escuela de Posgrados",
-      "disciplinas": ["musica", "teatro", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "fecha_inicio": "2026-12-30",
       "fecha_cierre": "2027-01-04",
@@ -422,7 +568,14 @@
       "id": "ev-uartes-evaluacion-feb-2027",
       "titulo": "Evaluación de Competencias y Admisiones — Universidad de las Artes (UArtes)",
       "institucion": "Universidad de las Artes (UArtes)",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2027-02-10",
       "fecha_cierre": "2027-02-12",
@@ -436,7 +589,14 @@
       "id": "ev-uartes-inscripcion-2027",
       "titulo": "Inscripción y Postulación Pregrado 2027-1 — Universidad de las Artes",
       "institucion": "Universidad de las Artes (UArtes)",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / Nacional",
       "fecha_inicio": "2026-12-07",
       "fecha_cierre": "2027-01-24",
@@ -450,7 +610,11 @@
       "id": "ev-conservatorios-inscripcion-dic-2026",
       "titulo": "Inscripción Virtual — Conservatorios e Institutos Superiores Públicos",
       "institucion": "Senescyt / Ministerio de Educación",
-      "disciplinas": ["musica", "danza", "general"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "fecha_inicio": "2026-12-14",
       "fecha_cierre": "2026-12-18",
@@ -464,7 +628,9 @@
       "id": "ev-senescyt-registro-dic-2026",
       "titulo": "Registro Nacional Único (2.ª etapa / cierre) — Admisión Educación Superior 2027",
       "institucion": "Senescyt / Ministerio de Educación",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "fecha_inicio": "2026-12-01",
       "fecha_cierre": "2026-12-05",
@@ -478,7 +644,9 @@
       "id": "ev-senescyt-registro-nov-2026",
       "titulo": "Registro Nacional Único (1.ª etapa) — Admisión Educación Superior 2027",
       "institucion": "Senescyt / Ministerio de Educación",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "fecha_inicio": "2026-11-24",
       "fecha_cierre": "2026-11-28",
@@ -492,7 +660,9 @@
       "id": "ev-osg-viena-ene-2027",
       "titulo": "Gala de Año Nuevo: “Viena en Guayaquil 2027” — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2027-01-08",
       "fecha_cierre": "2027-01-08",
@@ -506,7 +676,10 @@
       "id": "ev-osne-cascanueces-dic-2026",
       "titulo": "Ballet “El Cascanueces” con música en vivo — Orquesta Sinfónica Nacional",
       "institucion": "Orquesta Sinfónica Nacional del Ecuador (OSNE)",
-      "disciplinas": ["musica", "danza"],
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-16",
       "fecha_cierre": "2026-12-19",
@@ -520,7 +693,9 @@
       "id": "ev-osl-navidad-dic-2026",
       "titulo": "Concierto “Navidad que abraza” — Orquesta Sinfónica de Loja y Coro Polifonar",
       "institucion": "Orquesta Sinfónica de Loja (OSL)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Loja",
       "fecha_inicio": "2026-12-18",
       "fecha_cierre": "2026-12-18",
@@ -534,7 +709,9 @@
       "id": "ev-osc-navidad-dic-2026",
       "titulo": "Conciertos Navideños Oficiales — Orquesta Sinfónica de Cuenca",
       "institucion": "Orquesta Sinfónica de Cuenca (OSC)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-12-17",
       "fecha_cierre": "2026-12-18",
@@ -548,7 +725,9 @@
       "id": "ev-pumapungo-kapak-raymi-dic-2026",
       "titulo": "Kapak Raymi Infantil y Ceremonia Ancestral — Museo Pumapungo",
       "institucion": "Museo y Parque Arqueológico Pumapungo",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-12-17",
       "fecha_cierre": "2026-12-17",
@@ -562,7 +741,9 @@
       "id": "ev-maac-dossier-dic-2026",
       "titulo": "Charla magistral: “Cómo realizar un dossier artístico para artistas visuales”",
       "institucion": "Museo Antropológico y de Arte Contemporáneo (MAAC)",
-      "disciplinas": ["visuales"],
+      "disciplinas": [
+        "visuales"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-17",
       "fecha_cierre": "2026-12-17",
@@ -576,7 +757,10 @@
       "id": "ev-osg-gira-navidena-dic-2026",
       "titulo": "Cierre de Gira Navideña — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica", "danza"],
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-17",
       "fecha_cierre": "2026-12-17",
@@ -590,7 +774,9 @@
       "id": "ev-osg-mesias-dic-2026",
       "titulo": "El Mesías — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-11",
       "fecha_cierre": "2026-12-11",
@@ -604,7 +790,9 @@
       "id": "ev-fosje-navidad-dic-2026",
       "titulo": "Concierto “Navidad para todos” — Fundación Orquesta Sinfónica Juvenil (FOSJE)",
       "institucion": "Fundación Orquesta Sinfónica Juvenil del Ecuador (FOSJE)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-13",
       "fecha_cierre": "2026-12-13",
@@ -618,7 +806,9 @@
       "id": "ev-osg-navidad-tsa-dic-2026",
       "titulo": "Concierto “Navidad Sinfónica” — OSG",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-05",
       "fecha_cierre": "2026-12-05",
@@ -632,7 +822,9 @@
       "id": "ev-osc-novena-dic-2026",
       "titulo": "Novena Sinfonía de Beethoven — Orquesta Sinfónica de Cuenca",
       "institucion": "Orquesta Sinfónica de Cuenca (OSC)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-12-04",
       "fecha_cierre": "2026-12-04",
@@ -646,7 +838,9 @@
       "id": "ev-osg-novena-nov-2026",
       "titulo": "Novena Sinfonía de Beethoven — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-11-27",
       "fecha_cierre": "2026-11-27",
@@ -660,7 +854,9 @@
       "id": "ev-osne-cumbia-salsa-nov-2026",
       "titulo": "“Una noche de cumbia y salsa sinfónica” — OSNE",
       "institucion": "Orquesta Sinfónica Nacional del Ecuador (OSNE)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-11-27",
       "fecha_cierre": "2026-11-27",
@@ -674,7 +870,9 @@
       "id": "ev-osne-juvenil-nov-2026",
       "titulo": "Orquesta Sinfónica Juvenil OSNE y Orquesta Juvenil de Instrumentos Andinos",
       "institucion": "Orquesta Sinfónica Nacional del Ecuador (OSNE)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-11-26",
       "fecha_cierre": "2026-11-26",
@@ -688,7 +886,9 @@
       "id": "ev-osc-gala-nov-2026",
       "titulo": "Gala Sinfónica “Lo tomé prestado” — 30 años de Verónica Tola",
       "institucion": "Orquesta Sinfónica de Cuenca (OSC)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-11-19",
       "fecha_cierre": "2026-11-19",
@@ -702,7 +902,9 @@
       "id": "ev-maac-taller-coleccion-nov-2026",
       "titulo": "Taller “Ecos de la colección: pintar otras historias” — MAAC",
       "institucion": "Museo Antropológico y de Arte Contemporáneo (MAAC)",
-      "disciplinas": ["visuales"],
+      "disciplinas": [
+        "visuales"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-11-18",
       "fecha_cierre": "2026-11-25",
@@ -716,7 +918,9 @@
       "id": "ev-osc-54-aniversario-nov-2026",
       "titulo": "Concierto Festivo por el 54.° Aniversario — Orquesta Sinfónica de Cuenca",
       "institucion": "Orquesta Sinfónica de Cuenca (OSC)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-11-13",
       "fecha_cierre": "2026-11-13",
@@ -730,7 +934,9 @@
       "id": "ev-osl-fiav-nov-2026",
       "titulo": "Concierto Sinfónico FIAVLoja 2026 — Orquesta Sinfónica de Loja & Juan Castro Ortiz",
       "institucion": "Orquesta Sinfónica de Loja (OSL)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Loja",
       "fecha_inicio": "2026-11-13",
       "fecha_cierre": "2026-11-13",
@@ -744,7 +950,9 @@
       "id": "ev-osg-pasion-espanola-nov-2026",
       "titulo": "Concierto “La Pasión Española” — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-11-13",
       "fecha_cierre": "2026-11-13",
@@ -758,7 +966,10 @@
       "id": "ev-osg-serva-padrona-nov-2026",
       "titulo": "Ópera “La Serva Padrona” — Orquesta Sinfónica de Guayaquil",
       "institucion": "Orquesta Sinfónica de Guayaquil (OSG)",
-      "disciplinas": ["musica", "teatro"],
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-11-07",
       "fecha_cierre": "2026-11-07",
@@ -772,7 +983,9 @@
       "id": "ev-cnd-50-anios-muna",
       "titulo": "Compañía Nacional de Danza: “50 años de movimiento. Medio siglo de cuerpos y memoria”",
       "institucion": "Compañía Nacional de Danza / Ministerio de Cultura y Patrimonio",
-      "disciplinas": ["danza"],
+      "disciplinas": [
+        "danza"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-21",
       "fecha_cierre": "2027-04-30",
@@ -787,7 +1000,10 @@
       "id": "ev-muna-quito-semana",
       "titulo": "Museo Nacional del Ecuador (MuNa): Salas permanentes y muestras temporales",
       "institucion": "Museo Nacional del Ecuador — Ministerio de Cultura",
-      "disciplinas": ["visuales", "general"],
+      "disciplinas": [
+        "visuales",
+        "general"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-20",
       "fecha_cierre": "2026-12-27",
@@ -802,7 +1018,10 @@
       "id": "ev-maac-guayaquil-semana",
       "titulo": "MAAC Guayaquil: Exposiciones de Arqueología, Arte Contemporáneo y Cine",
       "institucion": "Museo Antropológico y de Arte Contemporáneo (MAAC)",
-      "disciplinas": ["visuales", "cine"],
+      "disciplinas": [
+        "visuales",
+        "cine"
+      ],
       "ciudad": "Guayaquil",
       "fecha_inicio": "2026-12-20",
       "fecha_cierre": "2026-12-27",
@@ -817,7 +1036,10 @@
       "id": "ev-pumapungo-cuenca-semana",
       "titulo": "Museo y Parque Arqueológico Pumapungo: Salas etnográficas y parque",
       "institucion": "Museo Pumapungo — Ministerio de Cultura",
-      "disciplinas": ["visuales", "general"],
+      "disciplinas": [
+        "visuales",
+        "general"
+      ],
       "ciudad": "Cuenca",
       "fecha_inicio": "2026-12-20",
       "fecha_cierre": "2026-12-27",
@@ -832,7 +1054,9 @@
       "id": "ev-sucre-sinfonica-dic",
       "titulo": "Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto",
       "institucion": "Teatro Nacional Sucre",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "fecha_inicio": "2026-12-20",
       "fecha_cierre": "2026-12-20",
@@ -841,6 +1065,168 @@
       "precio": "Entrada libre hasta llenar aforo",
       "resumen": "Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre.",
       "url_oficial": "https://teatrosucre.com/"
+    },
+    {
+      "id": "ag-oei-ecuador-eventos",
+      "titulo": "OEI Ecuador — Agenda de Eventos, Simposios y Encuentros Culturales",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "general",
+        "visuales",
+        "musica",
+        "literatura",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "fecha_inicio": "2026-12-21",
+      "fecha_cierre": "2027-12-31",
+      "hora": "Consultar programación",
+      "lugar": "Quito / Virtual · OEI Ecuador",
+      "precio": "Acceso libre / según evento",
+      "resumen": "Calendario oficial de encuentros iberoamericanos, simposios de patrimonio, mercados de industrias culturales, festivales y foros organizados o apoyados por la OEI en Ecuador.",
+      "url_oficial": "https://oei.int/eventos/"
+    },
+    {
+      "id": "ag-tsa-encendido-navidad-2026",
+      "titulo": "Encendido de la Navidad — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-11-24",
+      "fecha_cierre": "2026-11-24",
+      "hora": "18:00",
+      "lugar": "Exteriores del Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Acceso libre",
+      "resumen": "Evento familiar al aire libre en los exteriores del Teatro Sánchez Aguilar con feria infantil, coros, conciertos en vivo e inicio de la temporada navideña.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#encendido-navidad-2026"
+    },
+    {
+      "id": "ag-tsa-navidad-sinfonica-2026",
+      "titulo": "Navidad Sinfónica — Teatro Sánchez Aguilar & Orquesta Sinfónica de Guayaquil",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-12-05",
+      "fecha_cierre": "2026-12-07",
+      "hora": "19:30",
+      "lugar": "Sala Principal · Teatro Sánchez Aguilar (Samborondón)",
+      "precio": "Consultar boletería",
+      "resumen": "Concierto especial de Navidad a cargo de la Orquesta Sinfónica de Guayaquil junto al Coro Comunitario y artistas invitados en la Sala Principal del TSA.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#navidad-sinfonica-2026"
+    },
+    {
+      "id": "ag-tsa-cierre-temporada-dic-2026",
+      "titulo": "Funciones Especiales de Temporada y Clausura — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2026-12-15",
+      "fecha_cierre": "2026-12-23",
+      "hora": "Consultar programación",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Según función",
+      "resumen": "Cierre de temporada «Conexiones, historias que nos unen» con funciones familiares de diciembre y clausura de talleres formativos del teatro.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#cierre-temporada-2026"
+    },
+    {
+      "id": "ag-tsa-luz-pinos-2027",
+      "titulo": "Luz Pinos en Concierto — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2027-01-09",
+      "fecha_cierre": "2027-01-09",
+      "hora": "16:00",
+      "lugar": "Teatro Sánchez Aguilar · Samborondón",
+      "precio": "Desde $35",
+      "resumen": "La cantautora ecuatoriana Luz Pinos presenta un concierto íntimo y cercano en el Teatro Sánchez Aguilar de Samborondón.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#luz-pinos-2027"
+    },
+    {
+      "id": "ag-tsa-giselle-ballet-2027",
+      "titulo": "Giselle (Ballet Clásico) — Teatro Sánchez Aguilar",
+      "institucion": "Teatro Sánchez Aguilar",
+      "disciplinas": [
+        "danza",
+        "musica"
+      ],
+      "ciudad": "Guayaquil / Samborondón",
+      "fecha_inicio": "2027-01-30",
+      "fecha_cierre": "2027-01-30",
+      "hora": "15:00 y 18:00",
+      "lugar": "Sala Principal · Teatro Sánchez Aguilar (Samborondón)",
+      "precio": "Desde $21.74",
+      "resumen": "Obra maestra del ballet romántico en dos funciones (15:00 y 18:00) en la Sala Principal del Teatro Sánchez Aguilar.",
+      "url_oficial": "https://www.teatrosanchezaguilar.org/#giselle-2027"
+    },
+    {
+      "id": "ag-teatro-centro-civico-temporada",
+      "titulo": "Temporada de Conciertos — Teatro Centro Cívico Eloy Alfaro (Casa de la OSG)",
+      "institucion": "Teatro Centro Cívico / Orquesta Sinfónica de Guayaquil",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "fecha_inicio": "2026-12-21",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Consultar programación OSG",
+      "lugar": "Teatro Centro Cívico Eloy Alfaro · Parque Forestal, Guayaquil",
+      "precio": "Entrada libre / según función",
+      "resumen": "Programación sinfónica, galas y espectáculos culturales en el Teatro Centro Cívico Eloy Alfaro, sede permanente de la Orquesta Sinfónica de Guayaquil.",
+      "url_oficial": "https://osg.gob.ec/#agenda-centro-civico"
+    },
+    {
+      "id": "ev-af-cuenca-agenda-cultural",
+      "titulo": "Agenda Cultural Semanal y Mensual — Alianza Francesa de Cuenca",
+      "institucion": "Alianza Francesa de Cuenca",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Cuenca",
+      "fecha_inicio": "2026-12-22",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Consultar programación semanal",
+      "lugar": "Alianza Francesa de Cuenca · Tadeo Torres 1-92 y Av. Solano",
+      "precio": "Entrada libre / según actividad",
+      "resumen": "Programación cultural semanal y mensual en Cuenca: cine-foros, exposiciones, talleres, conciertos y encuentros en la mediateca.",
+      "url_oficial": "https://afcuenca.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "ev-ifaic-instagram-agenda",
+      "titulo": "Agenda de Eventos y Clases Magistrales — IFAIC (@creatividad_ec)",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "fecha_inicio": "2026-12-22",
+      "fecha_cierre": "2027-02-28",
+      "hora": "Publicaciones diarias en Instagram",
+      "lugar": "Instagram @creatividad_ec · Nacional",
+      "precio": "Acceso público / según evento",
+      "resumen": "El IFAIC difunde sus eventos presenciales, clases magistrales, convocatorias y activaciones culturales diariamente en su cuenta oficial de Instagram @creatividad_ec.",
+      "url_oficial": "https://www.instagram.com/creatividad_ec/"
     }
   ],
   "noticias": [],
@@ -849,7 +1235,9 @@
       "id": "srv-admision-nacional",
       "titulo": "Portal Único de Admisión — Universidades y Conservatorios Públicos",
       "institucion": "Senescyt / Ministerio de Educación",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "contacto": "admision.educacion.gob.ec",
       "resumen": "Registro Nacional obligatorio y calendario de inscripciones para universidades públicas y conservatorios superiores del país.",
@@ -859,7 +1247,14 @@
       "id": "srv-uartes-oferta",
       "titulo": "Universidad de las Artes (UArtes) — Oferta Académica y Admisiones",
       "institucion": "UArtes Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil",
       "contacto": "admisiones@uartes.edu.ec · +593-4-259-0700",
       "resumen": "Pregrado en Cine, Danza, Literatura, Artes Visuales, Creación Teatral, Producción Musical y Sonora, Educación Artística Intercultural y Posgrados.",
@@ -869,7 +1264,9 @@
       "id": "srv-patio-comedias",
       "titulo": "Teatro Patio de Comedias (Sala y Programación Teatral)",
       "institucion": "Teatro Patio de Comedias",
-      "disciplinas": ["teatro"],
+      "disciplinas": [
+        "teatro"
+      ],
       "ciudad": "Quito",
       "contacto": "18 de Septiembre entre Av. Amazonas y 9 de Octubre · Boletería BuenPlan",
       "resumen": "Emblemática sala de teatro independiente y comedia de Quito con cartelera permanente de montajes nacionales, unipersonales y temporadas familiares.",
@@ -879,7 +1276,9 @@
       "id": "srv-chusa-producciones",
       "titulo": "Chusa Producciones (Teatro Independiente y Familiar)",
       "institucion": "Chusa Producciones",
-      "disciplinas": ["teatro"],
+      "disciplinas": [
+        "teatro"
+      ],
       "ciudad": "Quito",
       "contacto": "Andrea «La Chusa» Ordóñez y Geomara Cordova · Entradas vía BuenPlan",
       "resumen": "Compañía ecuatoriana de artes escénicas y producción teatral responsable de montajes como Mujer Machine, Dino & la luna y Cómo el Grincho robó la Navidad.",
@@ -889,7 +1288,13 @@
       "id": "srv-uartes-posgrados",
       "titulo": "UArtes — Escuela de Posgrados (10 Maestrías Oficiales)",
       "institucion": "Universidad de las Artes (UArtes)",
-      "disciplinas": ["musica", "teatro", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "contacto": "informacion.posgrados@uartes.edu.ec · +593 98 432 0379",
       "resumen": "Maestrías en Gestión de la Cultura y de las Artes (en línea), Composición Musical y Artes Sonoras, Postproducción de Sonido, Cine Documental, Producción Creativa y Distribución Cinematográfica, Artes Escénicas, Artes Visuales y Nuevos Medios, Transfotografía, Escritura Creativa y Educación Artística (en línea).",
@@ -899,7 +1304,11 @@
       "id": "srv-uees-posgrados",
       "titulo": "UEES — Posgrados en Artes Musicales, Comunicación y Transmedia",
       "institucion": "Universidad Espíritu Santo (UEES)",
-      "disciplinas": ["musica", "cine", "visuales"],
+      "disciplinas": [
+        "musica",
+        "cine",
+        "visuales"
+      ],
       "ciudad": "Guayaquil / Samborondón / Online",
       "contacto": "admisiones@uees.edu.ec · Km 2.5 vía a Samborondón",
       "resumen": "Maestría en Artes Musicales (mención Interpretación Musical, presencial), Maestría en Branding y Transmedia (Online) y Maestría en Comunicación, Marketing y Negocios (Online).",
@@ -909,7 +1318,9 @@
       "id": "srv-csnm-quito",
       "titulo": "Conservatorio Superior Nacional de Música (CSNM)",
       "institucion": "Educación Superior Pública — Quito",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "contacto": "csnm.edu.ec",
       "resumen": "Carreras de tercer nivel tecnológico en música, instrumento, canto y composición (requiere Registro Nacional y prueba de suficiencia).",
@@ -919,7 +1330,10 @@
       "id": "srv-conservatorio-cuenca",
       "titulo": "Conservatorio Superior “José María Rodríguez”",
       "institucion": "Conservatorio Superior — Cuenca",
-      "disciplinas": ["musica", "danza"],
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
       "ciudad": "Cuenca",
       "contacto": "Muñoz Vernaza y Padre Aguirre · Convocatorias abril–mayo",
       "resumen": "Formación musical y de danza en niveles iniciales y superiores en el Azuay.",
@@ -929,7 +1343,9 @@
       "id": "srv-conservatorio-loja",
       "titulo": "Conservatorio Superior “Salvador Bustamante Celi”",
       "institucion": "Conservatorio Superior Público — Loja",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Loja",
       "contacto": "Admisión vía Registro Nacional",
       "resumen": "Formación musical superior técnica y tecnológica en la provincia de Loja.",
@@ -939,7 +1355,9 @@
       "id": "srv-conservatorio-neumane",
       "titulo": "Conservatorio “Antonio Neumane”",
       "institucion": "Formación Musical — Guayaquil",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "contacto": "Preinscripción presencial y pruebas de aptitud",
       "resumen": "Histórico conservatorio de Guayaquil con ciclos formativos musicales en régimen Costa.",
@@ -949,7 +1367,12 @@
       "id": "srv-uce-artes",
       "titulo": "Universidad Central del Ecuador (UCE) — Facultad de Artes",
       "institucion": "Universidad Central del Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales"
+      ],
       "ciudad": "Quito",
       "contacto": "uce.edu.ec",
       "resumen": "Oferta de grado en artes plásticas, artes musicales, artes escénicas y danza.",
@@ -959,7 +1382,11 @@
       "id": "srv-ucuenca-artes",
       "titulo": "Universidad de Cuenca — Facultad de Artes",
       "institucion": "Universidad de Cuenca",
-      "disciplinas": ["musica", "teatro", "visuales"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "visuales"
+      ],
       "ciudad": "Cuenca",
       "contacto": "ucuenca.edu.ec",
       "resumen": "Carreras de artes visuales, artes musicales, artes escénicas, diseño gráfico y diseño de interiores.",
@@ -969,7 +1396,10 @@
       "id": "srv-incine-quito",
       "titulo": "INCINE — Instituto Superior de Cine y Actuación",
       "institucion": "INCINE Ecuador",
-      "disciplinas": ["cine", "teatro"],
+      "disciplinas": [
+        "cine",
+        "teatro"
+      ],
       "ciudad": "Quito",
       "contacto": "incine.edu.ec · Admisión directa",
       "resumen": "Tecnologías superiores en Dirección de Cine, Actuación de Cine, Cámara y Sonido, Animación 3D y Videojuegos.",
@@ -979,7 +1409,9 @@
       "id": "srv-fosje-directorio",
       "titulo": "Fundación Orquesta Sinfónica Juvenil del Ecuador (FOSJE)",
       "institucion": "FOSJE — Formación Orquestal Infantil y Juvenil",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito",
       "contacto": "info@fosje.org · +593 2 2263767 · +593 987075754",
       "resumen": "Sede: Av. Atahualpa E2-80 (entre Iñaquito y Núñez de Vela). Orquestas infantiles, prejuveniles y juveniles, audiciones y conciertos didácticos.",
@@ -989,7 +1421,9 @@
       "id": "srv-semillero-guayas",
       "titulo": "Semillero Guayas — Red de Orquestas y Coros Infantojuveniles",
       "institucion": "Programa Iberorquestas Juveniles / Ministerio de Cultura",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil / Guayas",
       "contacto": "Programa formativo e inclusión musical",
       "resumen": "Iniciativa de creación de orquestas y coros infantojuveniles para el desarrollo musical y cohesión comunitaria en el Guayas.",
@@ -999,7 +1433,9 @@
       "id": "srv-osne-juvenil-semilleros",
       "titulo": "Orquesta Sinfónica Juvenil OSNE y Orquesta Juvenil de Instrumentos Andinos",
       "institucion": "Orquesta Sinfónica Nacional del Ecuador / Ministerio de Cultura",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Quito / Nacional",
       "contacto": "Centro Cultural Álvaro Manzano",
       "resumen": "Elencos juveniles y semilleros formativos vinculados a la Orquesta Sinfónica Nacional del Ecuador.",
@@ -1009,7 +1445,9 @@
       "id": "srv-osg-coro-semillero",
       "titulo": "Orquesta Sinfónica de Guayaquil (OSG) y Coro Comunitario",
       "institucion": "Ministerio de Cultura y Patrimonio",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "contacto": "osg.gob.ec",
       "resumen": "Temporadas sinfónicas, ciclos digitales y vinculación con semilleros infantojuveniles en Guayaquil.",
@@ -1019,7 +1457,9 @@
       "id": "srv-osc-cuenca-directorio",
       "titulo": "Orquesta Sinfónica de Cuenca (OSC) y Ensambles",
       "institucion": "Ministerio de Cultura y Patrimonio",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Cuenca",
       "contacto": "sinfonicacuenca.gob.ec",
       "resumen": "Conciertos sinfónicos, festivales de cámara y trabajo conjunto con coros juveniles del Conservatorio José María Rodríguez.",
@@ -1029,7 +1469,9 @@
       "id": "srv-osl-loja-directorio",
       "titulo": "Orquesta Sinfónica de Loja (OSL)",
       "institucion": "Ministerio de Cultura y Patrimonio",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Loja",
       "contacto": "sinfonicadeloja.gob.ec",
       "resumen": "Temporadas sinfónicas, conciertos patrimoniales y proyectos musicales en el sur del Ecuador.",
@@ -1039,7 +1481,9 @@
       "id": "srv-ruac-tramite",
       "titulo": "Registro Único de Artistas y Gestores Culturales (RUAC)",
       "institucion": "Ministerio de Cultura y Patrimonio",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "contacto": "Trámite en línea gratuito",
       "resumen": "Inscripción oficial para acceder a fondos concursables, beneficios tributarios y contrataciones públicas culturales.",
@@ -1049,7 +1493,14 @@
       "id": "srv-biblioteca-uartes",
       "titulo": "Biblioteca de las Artes & Repositorio Digital",
       "institucion": "Universidad de las Artes",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "contacto": "biblioteca@uartes.edu.ec",
       "resumen": "Acceso a partituras, tesis de artes, hemeroteca cultural y salas de consulta especializadas.",
@@ -1059,7 +1510,9 @@
       "id": "srv-senescyt-becas",
       "titulo": "Portal Globo Común — Becas Internacionales",
       "institucion": "Senescyt Ecuador",
-      "disciplinas": ["general"],
+      "disciplinas": [
+        "general"
+      ],
       "ciudad": "Todo el Ecuador",
       "contacto": "Atención ciudadana en línea",
       "resumen": "Agregador estatal de becas de posgrado, doctorado y cursos cortos ofertados por países cooperantes.",
@@ -1069,7 +1522,14 @@
       "id": "srv-sensorial-ecuador",
       "titulo": "Fundación Sensorial — Comunidades, Voces y Mapeo Cultural",
       "institucion": "Fundación Sensorial Ecuador",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Todo el Ecuador",
       "contacto": "Portal sensorial.org.ec · Comunidades por disciplina",
       "resumen": "Plataforma ecuatoriana de mapeo cultural, comunidades artísticas (música, teatro, danza, cine, literatura, artes visuales), boletines y entrevistas Voces.",
@@ -1079,7 +1539,10 @@
       "id": "srv-musicantes-ecuador",
       "titulo": "Musicantes Ecuador — Formación Musical, Recursos y Tecnología Cultural",
       "institucion": "Musicantes Ecuador",
-      "disciplinas": ["musica", "literatura"],
+      "disciplinas": [
+        "musica",
+        "literatura"
+      ],
       "ciudad": "Guayaquil / En línea",
       "contacto": "musicantesec.com · @pavelasco en Instagram",
       "resumen": "Iniciativa ecuatoriana de educación musical, patrimonio sonoro y tecnología abierta: pódcast Puentes Sonoros, Ñuka rinri y Radar Cultural EC.",
@@ -1089,7 +1552,9 @@
       "id": "srv-academia-armonia",
       "titulo": "Armonía Escuela de Música",
       "institucion": "Armonía Escuela de Música",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil / Cuenca / Samborondón / Daule",
       "contacto": "Sedes en Los Ceibos, Vía a la Costa, Entre Ríos, La Aurora y Cuenca",
       "resumen": "Academia ecuatoriana con programas de formación instrumental y vocal (piano, guitarra, canto, violín y batería) para niños, jóvenes y adultos.",
@@ -1099,7 +1564,11 @@
       "id": "srv-academia-luciernaga",
       "titulo": "Academia de Arte Luciérnaga",
       "institucion": "Academia Luciérnaga",
-      "disciplinas": ["musica", "teatro", "danza"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
       "ciudad": "Guayaquil",
       "contacto": "Sector norte / Vía a la Costa · Dirección: David Harutyunyan y Pamela Cortés",
       "resumen": "Institución guayaquileña de formación musical, desarrollo artístico integral e instrucción vocal e instrumental para niños, jóvenes y adultos.",
@@ -1109,7 +1578,13 @@
       "id": "srv-usfq-musica-artes",
       "titulo": "USFQ — Colegio de Música (CoM) y Artes Contemporáneas",
       "institucion": "Universidad San Francisco de Quito (USFQ)",
-      "disciplinas": ["musica", "cine", "visuales", "teatro", "danza"],
+      "disciplinas": [
+        "musica",
+        "cine",
+        "visuales",
+        "teatro",
+        "danza"
+      ],
       "ciudad": "Quito",
       "contacto": "Campus Cumbayá · Admisiones USFQ",
       "resumen": "Pregrado y programas en Música Contemporánea, Producción Musical, Cine, Animación Digital, Artes Visuales y Teatro.",
@@ -1119,7 +1594,10 @@
       "id": "srv-udla-musica",
       "titulo": "UDLA — Escuela de Música y Producción",
       "institucion": "Universidad de Las Américas (UDLA)",
-      "disciplinas": ["musica", "cine"],
+      "disciplinas": [
+        "musica",
+        "cine"
+      ],
       "ciudad": "Quito",
       "contacto": "Admisiones UDLA · Quito",
       "resumen": "Carrera de Música con menciones en interpretación, composición, producción musical y sonido en vivo.",
@@ -1129,7 +1607,11 @@
       "id": "srv-puce-artes",
       "titulo": "PUCE — Artes, Literatura y Gestión Cultural",
       "institucion": "Pontificia Universidad Católica del Ecuador (PUCE)",
-      "disciplinas": ["visuales", "literatura", "teatro"],
+      "disciplinas": [
+        "visuales",
+        "literatura",
+        "teatro"
+      ],
       "ciudad": "Quito",
       "contacto": "Av. 12 de Octubre 1076 y Roca · Quito",
       "resumen": "Formación universitaria en Artes Visuales, Literatura, Comunicación y proyectos culturales universitarios.",
@@ -1139,7 +1621,10 @@
       "id": "srv-unl-artes",
       "titulo": "UNL — Carrera de Artes Musicales y Artes Visuales",
       "institucion": "Universidad Nacional de Loja (UNL)",
-      "disciplinas": ["musica", "visuales"],
+      "disciplinas": [
+        "musica",
+        "visuales"
+      ],
       "ciudad": "Loja",
       "contacto": "Ciudadela Universitaria Guillermo Falconí · Loja",
       "resumen": "Oferta pública de educación superior en Artes Musicales y Artes Visuales en el sur del Ecuador.",
@@ -1149,7 +1634,14 @@
       "id": "srv-directorio-abierto-musicos",
       "titulo": "Únete al Directorio: Músicos, Ensambles y Academias del Ecuador",
       "institucion": "Convocatoria Abierta · Radar Cultural EC",
-      "disciplinas": ["musica", "teatro", "danza", "visuales", "cine", "literatura"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
       "ciudad": "Todo el Ecuador",
       "contacto": "Usa el botón «Enviar sugerencia» en el pie de página",
       "resumen": "Espacio gratuito para músicos independientes, agrupaciones, estudios, luthieres y academias artísticas del Ecuador que quieran aparecer en este directorio.",
@@ -1159,7 +1651,9 @@
       "id": "srv-conservatorio-bolivar-ambato",
       "titulo": "Conservatorio Bolívar y Casa de la Música de Ambato",
       "institucion": "Conservatorio Bolívar / Cultura Ambato",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Ambato",
       "contacto": "Ambato, Tungurahua",
       "resumen": "Institución de formación musical académica en Tungurahua con conciertos de temporada, ensambles estudiantiles y actividades en la Casa de la Música.",
@@ -1169,7 +1663,12 @@
       "id": "srv-uta-cultura-ambato",
       "titulo": "UTA — Dirección de Cultura y GAD Municipal de Ambato",
       "institucion": "Universidad Técnica de Ambato (UTA) / GADMA",
-      "disciplinas": ["musica", "danza", "teatro", "visuales"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "teatro",
+        "visuales"
+      ],
       "ciudad": "Ambato",
       "contacto": "Av. Los Chasquis · Ambato",
       "resumen": "Oferta cultural universitaria, elencos de danza y música de la UTA y programación municipal de la Fiesta de la Fruta y de las Flores.",
@@ -1179,7 +1678,9 @@
       "id": "srv-conservatorio-constantino-mendoza",
       "titulo": "Conservatorio Constantino Mendoza Moreira — Portoviejo",
       "institucion": "Conservatorio Constantino Mendoza",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Portoviejo",
       "contacto": "Portoviejo, Manabí",
       "resumen": "Centro histórico de formación musical en Manabí para la enseñanza instrumental, coral y teoría musical.",
@@ -1189,7 +1690,11 @@
       "id": "srv-utm-museo-portoviejo",
       "titulo": "UTM y Museo Portoviejo & Archivo Histórico",
       "institucion": "Universidad Técnica de Manabí (UTM) / Museo Portoviejo",
-      "disciplinas": ["visuales", "literatura", "musica"],
+      "disciplinas": [
+        "visuales",
+        "literatura",
+        "musica"
+      ],
       "ciudad": "Portoviejo",
       "contacto": "Av. Urbina y Che Guevara · Portoviejo",
       "resumen": "Vinculación cultural universitaria, museo institucional de la UTM y agenda permanente de exposiciones y archivo histórico en Portoviejo.",
@@ -1199,7 +1704,9 @@
       "id": "srv-conservatorio-esmeraldas",
       "titulo": "Conservatorio Municipal de Esmeraldas",
       "institucion": "Alcaldía de Esmeraldas",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Esmeraldas",
       "contacto": "Av. Eloy Alfaro y calle Juan Montalvo · Esmeraldas",
       "resumen": "Formación musical gratuita para niños y jóvenes en instrumentos de viento, ensambles y música tradicional esmeraldeña.",
@@ -1209,7 +1716,12 @@
       "id": "srv-utlvte-cce-esmeraldas",
       "titulo": "UTLVTE y Casa de la Cultura — Núcleo de Esmeraldas",
       "institucion": "UTLVTE / CCE Núcleo de Esmeraldas",
-      "disciplinas": ["musica", "danza", "literatura", "visuales"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "literatura",
+        "visuales"
+      ],
       "ciudad": "Esmeraldas",
       "contacto": "Ciudadela Nuevos Horizontes · Esmeraldas",
       "resumen": "Educación superior, muestras de literatura, arte y difusión de la identidad afroesmeraldeña y el patrimonio oral.",
@@ -1219,7 +1731,11 @@
       "id": "srv-upse-salinas-santa-elena",
       "titulo": "UPSE y Dirección de Cultura de Salinas / Santa Elena",
       "institucion": "Universidad Estatal Península de Santa Elena (UPSE)",
-      "disciplinas": ["musica", "danza", "visuales"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "visuales"
+      ],
       "ciudad": "Santa Elena",
       "contacto": "La Libertad / Salinas, Santa Elena",
       "resumen": "Agenda cultural universitaria, festivales de muralismo en Ballenita y programación festiva y artística del cantón Salinas.",
@@ -1229,7 +1745,11 @@
       "id": "srv-orquesta-municipal-riobamba",
       "titulo": "Orquesta Sinfónica Municipal de Riobamba y Teatro León",
       "institucion": "GAD Municipal de Riobamba",
-      "disciplinas": ["musica", "teatro", "danza"],
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
       "ciudad": "Riobamba",
       "contacto": "Centro Histórico de Riobamba",
       "resumen": "Temporadas de conciertos sinfónicos, galas navideñas y espectáculos escénicos en el Teatro León y auditorios de Riobamba.",
@@ -1239,7 +1759,12 @@
       "id": "srv-espoch-unach-riobamba",
       "titulo": "ESPOCH (Centro de Arte, Cultura e Interculturalidad) y UNACH",
       "institucion": "ESPOCH / Universidad Nacional de Chimborazo",
-      "disciplinas": ["musica", "danza", "teatro", "visuales"],
+      "disciplinas": [
+        "musica",
+        "danza",
+        "teatro",
+        "visuales"
+      ],
       "ciudad": "Riobamba",
       "contacto": "Panamericana Sur Km 1 ½ · Riobamba",
       "resumen": "Elencos corales y musicales universitarios, festivales interculturales y pases culturales estudiantiles en Chimborazo.",
@@ -1249,11 +1774,168 @@
       "id": "srv-ofmg-guayaquil",
       "titulo": "Orquesta Filarmónica Municipal de Guayaquil (OFMG)",
       "institucion": "Alcaldía de Guayaquil — Dirección General Filarmónica",
-      "disciplinas": ["musica"],
+      "disciplinas": [
+        "musica"
+      ],
       "ciudad": "Guayaquil",
       "contacto": "Sede: Teatro Centro de Arte · Dirección: Jorge Saade Scaff y Manuel Campos",
       "resumen": "Orquesta filarmónica municipal de Guayaquil con temporadas sinfónicas, ciclos gratuitos en centros culturales, Plaza Guayarte y Ruta de las Iglesias.",
       "url_oficial": "https://www.guayaquil.gob.ec/"
+    },
+    {
+      "id": "srv-oei-ecuador",
+      "titulo": "OEI — Organización de Estados Iberoamericanos (Oficina Ecuador)",
+      "institucion": "OEI Ecuador",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. Amazonas N39-61 y Pereira · Quito, Ecuador",
+      "resumen": "Organismo internacional de cooperación en educación, ciencia y cultura en Ecuador. Impulsa concursos, becas, mercados culturales, patrimonio y publicaciones.",
+      "url_oficial": "https://oei.int/oficinas/ecuador/"
+    },
+    {
+      "id": "srv-jade-casa-del-arbol-napo",
+      "titulo": "La Casa del Árbol — Napo (@jade_la_casa_del_arbol)",
+      "institucion": "La Casa del Árbol Napo",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Tena / Napo",
+      "contacto": "Instagram: @jade_la_casa_del_arbol · Tena, Napo",
+      "resumen": "Espacio cultural, encuentro artístico y comunidad creativa en Tena, provincia de Napo. Difunde actividades, eventos y programación local en Instagram.",
+      "url_oficial": "https://www.instagram.com/jade_la_casa_del_arbol"
+    },
+    {
+      "id": "srv-teatro-centro-arte-guayaquil",
+      "titulo": "Teatro Centro de Arte León Febres-Cordero — Guayaquil",
+      "institucion": "Fundación Inge Brückmann · Teatro Centro de Arte",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Km 4.5 Vía a la Costa · Guayaquil",
+      "resumen": "Complejo cultural emblemático de Guayaquil con salas de teatro, música, danza, galerías de artes visuales y escuelas de formación artística.",
+      "url_oficial": "https://www.teatrocentrodearte.org/"
+    },
+    {
+      "id": "srv-teatro-centro-civico-guayaquil",
+      "titulo": "Teatro Centro Cívico Eloy Alfaro — Sede de la Orquesta Sinfónica de Guayaquil",
+      "institucion": "Teatro Centro Cívico / Orquesta Sinfónica de Guayaquil",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Parque Forestal · Av. Quito y El Oro, Guayaquil",
+      "resumen": "Escenario público principal del sur-centro de Guayaquil y casa oficial de la Orquesta Sinfónica de Guayaquil (OSG), con conciertos de temporada, ópera y encuentros culturales.",
+      "url_oficial": "https://osg.gob.ec/#teatro-centro-civico"
+    },
+    {
+      "id": "srv-af-quito",
+      "titulo": "Alianza Francesa de Quito — Centro Cultural",
+      "institucion": "Alianza Francesa de Quito",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. Eloy Alfaro N32-468 y Bélgica · Quito",
+      "resumen": "Agenda cultural mensual en Quito con ciclos de cine, exposiciones en galería, conciertos, talleres de artes digitales, literatura y mediateca.",
+      "url_oficial": "https://www.afquito.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "srv-af-cuenca",
+      "titulo": "Alianza Francesa de Cuenca — Centro Cultural",
+      "institucion": "Alianza Francesa de Cuenca",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Cuenca",
+      "contacto": "Calle Tadeo Torres 1-92 y Av. Solano · Cuenca",
+      "resumen": "Actividades culturales semanales y mensuales en Cuenca: proyecciones de cine, muestras artísticas, conciertos, concursos de escritura y mediateca.",
+      "url_oficial": "https://afcuenca.org.ec/agenda-cultural/"
+    },
+    {
+      "id": "srv-af-guayaquil",
+      "titulo": "Alianza Francesa de Guayaquil — Centro Cultural",
+      "institucion": "Alianza Francesa de Guayaquil",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "literatura"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Hurtado 436 y José Mascote (Centro) · Urdesa · Samborondón",
+      "resumen": "Agenda cultural francófona en Guayaquil y Samborondón: ciclos de cine, exposiciones, galas literario-musicales, conciertos y encuentros culturales.",
+      "url_oficial": "https://afguayaquil.org.ec/"
+    },
+    {
+      "id": "srv-ccea-guayaquil",
+      "titulo": "Centro Cultural Ecuatoriano Alemán (CCEA) — Guayaquil",
+      "institucion": "Centro Cultural Ecuatoriano Alemán (CCEA)",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Av. Francisco Boloña 719 y Carlos Luis Plaza Dañín · Guayaquil",
+      "resumen": "Institución binacional aliada del Goethe-Institut en Guayaquil. Ofrece cartelera semanal de Viernes de Cine, exposiciones, concursos de fotografía y conciertos.",
+      "url_oficial": "https://centroaleman.org/"
+    },
+    {
+      "id": "srv-asociacion-humboldt-quito",
+      "titulo": "Asociación Humboldt / Centro Goethe — Quito",
+      "institucion": "Asociación Humboldt / Centro Goethe",
+      "disciplinas": [
+        "cine",
+        "musica",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Vancouver E5-54 y Polonia (Edif. Casa Humboldt) · Quito",
+      "resumen": "Centro cultural germano-ecuatoriano en Quito. Mantiene programación de cine alemán, teatro, conciertos, exposiciones, ferias culturales y actividades académicas.",
+      "url_oficial": "https://asociacion-humboldt.org.ec/"
+    },
+    {
+      "id": "srv-ifaic-instagram",
+      "titulo": "IFAIC — Canal Oficial de Eventos en Instagram (@creatividad_ec)",
+      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Todo el Ecuador",
+      "contacto": "Instagram: @creatividad_ec · Nacional",
+      "resumen": "Canal principal donde el IFAIC publica su agenda diaria de eventos, clases magistrales, charlas, convocatorias y actividades en territorio.",
+      "url_oficial": "https://www.instagram.com/creatividad_ec/"
     }
   ]
 }

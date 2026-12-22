@@ -488,7 +488,7 @@ function bindTranslatedText(el, rawText, lang) {
 }
 
 function updateSyncStatusLabel() {
-  const lang = state.settings.language === 'en' ? 'en' : 'es';
+  const lang = normalizeLang(state.settings.language);
   const { lastSyncAt, lastSyncStatus } = state.settings;
   if (lastSyncStatus === 'ok' && lastSyncAt) {
     const dt = new Date(lastSyncAt);
@@ -1395,7 +1395,7 @@ function updateHomeBentoCounts() {
   if (els.bentoCountOpps) els.bentoCountOpps.textContent = `${oppCount} convocatorias abiertas`;
   if (els.bentoCountNoticias) els.bentoCountNoticias.textContent = `${newsCount} publicaciones culturales`;
   if (els.bentoCountServicios) {
-    els.bentoCountServicios.textContent = `${srvCount} universidades, conservatorios y FOSJE`;
+    els.bentoCountServicios.textContent = `${srvCount} universidades, conservatorios y ONGs`;
   }
 }
 
@@ -1641,12 +1641,15 @@ function openDetailModal(item, kind) {
 
 function closeModals() {
   stopTts();
-  els.detailModal.classList.remove('is-open');
-  els.detailModal.setAttribute('aria-hidden', 'true');
-  els.settingsModal.classList.remove('is-open');
-  els.settingsModal.setAttribute('aria-hidden', 'true');
-  els.creditsModal.classList.remove('is-open');
-  els.creditsModal.setAttribute('aria-hidden', 'true');
+  const activeEl = document.activeElement;
+  for (const modal of [els.detailModal, els.settingsModal, els.creditsModal]) {
+    if (!modal) continue;
+    if (activeEl && modal.contains(activeEl) && typeof activeEl.blur === 'function') {
+      activeEl.blur();
+    }
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
   state.activeDetailItem = null;
 }
 

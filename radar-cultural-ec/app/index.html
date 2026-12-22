@@ -78,6 +78,7 @@
             <option value="all" data-i18n="cityAll">Todo el Ecuador</option>
             <option value="Quito">Quito</option>
             <option value="Guayaquil">Guayaquil</option>
+            <option value="Samborondón">Samborondón</option>
             <option value="Cuenca">Cuenca</option>
             <option value="Loja">Loja</option>
             <option value="Ambato">Ambato</option>
@@ -85,6 +86,7 @@
             <option value="Esmeraldas">Esmeraldas</option>
             <option value="Santa Elena">Salinas / Santa Elena</option>
             <option value="Riobamba">Riobamba</option>
+            <option value="Napo">Tena / Napo</option>
             <option value="Nacional" data-i18n="cityNacional">Alcance Nacional</option>
             <option value="Internacional" data-i18n="cityInternacional">Internacional</option>
           </select>
@@ -143,7 +145,7 @@
 
           <button type="button" class="bento-card bento-rose" data-go-tab="servicios">
             <div class="bento-card-copy">
-              <span class="bento-kicker" id="bentoCountServicios">Universidades, conservatorios y FOSJE</span>
+              <span class="bento-kicker" id="bentoCountServicios">Universidades, conservatorios y ONGs</span>
               <span class="bento-pill" data-i18n="bentoServicesPill">Oferta y Servicios</span>
             </div>
             <img src="../icons/ilustraciones/pueblos-indigenas.png" alt="Ilustración Musicantes: Pueblos y nacionalidades indígenas del Ecuador" class="bento-card-img" />
@@ -275,55 +277,55 @@
       <div class="modal-top">
         <div class="settings-brand">
           <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="settings-brand-icon" width="24" height="24" />
-          <span class="badge badge-accent">Musicantes · Configuración</span>
+          <span class="badge badge-accent" data-i18n="settingsBadge">Musicantes · Configuración</span>
         </div>
         <button type="button" class="icon-btn" id="closeSettingsBtn" aria-label="Cerrar">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
-      <h2 class="modal-title" id="settingsTitle">Preferencias de la extensión</h2>
-      <p class="modal-meta">Elige cómo se abre la extensión al hacer clic en el icono de Chrome y la fuente de datos</p>
+      <h2 class="modal-title" id="settingsTitle" data-i18n="settingsTitle">Preferencias de la extensión</h2>
+      <p class="modal-meta" data-i18n="settingsSubtitle">Elige cómo se abre la extensión al hacer clic en el icono de Chrome y la fuente de datos</p>
 
-      <label class="field-label" for="openModeSelect">Modo de apertura predeterminado</label>
+      <label class="field-label" for="openModeSelect" data-i18n="settingsOpenMode">Modo de apertura predeterminado</label>
       <select id="openModeSelect" class="city-select">
-        <option value="fullscreen">Pantalla completa (predeterminado)</option>
-        <option value="sidepanel">Barra lateral de Chrome (Side Panel)</option>
+        <option value="fullscreen" data-i18n="optOpenFullscreen">Pantalla completa (predeterminado)</option>
+        <option value="sidepanel" data-i18n="optOpenSidepanel">Barra lateral de Chrome (Side Panel)</option>
       </select>
 
-      <label class="field-label" for="layoutModeSelect">Distribución de pantalla</label>
+      <label class="field-label" for="layoutModeSelect" data-i18n="settingsLayoutMode">Distribución de pantalla</label>
       <select id="layoutModeSelect" class="city-select">
-        <option value="bento">Inicio Bento + Secciones separadas (predeterminado)</option>
-        <option value="split">Panel doble (Becas fijas a la derecha)</option>
+        <option value="bento" data-i18n="optLayoutBento">Inicio Bento + Secciones separadas (predeterminado)</option>
+        <option value="split" data-i18n="optLayoutSplit">Panel doble (Becas fijas a la derecha)</option>
       </select>
 
-      <label class="field-label" for="fontScaleSelect">Tamaño de texto</label>
+      <label class="field-label" for="fontScaleSelect" data-i18n="settingsFontScale">Tamaño de texto</label>
       <select id="fontScaleSelect" class="city-select">
-        <option value="normal">Normal (predeterminado)</option>
-        <option value="large">Grande (mayor legibilidad)</option>
-        <option value="xlarge">Extra grande</option>
+        <option value="normal" data-i18n="optFontNormal">Normal (predeterminado)</option>
+        <option value="large" data-i18n="optFontLarge">Grande (mayor legibilidad)</option>
+        <option value="xlarge" data-i18n="optFontXlarge">Extra grande</option>
       </select>
 
-      <span class="field-label">Color de énfasis</span>
+      <span class="field-label" data-i18n="settingsAccentColor">Color de énfasis</span>
       <div class="accent-switch-group" id="accentSwitchGroup" role="radiogroup" aria-label="Color de énfasis">
         <button type="button" class="accent-switch-btn active" data-accent="indigo" role="radio" aria-checked="true">
           <span class="accent-swatch swatch-indigo" aria-hidden="true"></span>
-          <span>Morado</span>
+          <span data-i18n="accentIndigo">Morado</span>
         </button>
         <button type="button" class="accent-switch-btn" data-accent="orange" role="radio" aria-checked="false">
           <span class="accent-swatch swatch-orange" aria-hidden="true"></span>
-          <span>Naranja</span>
+          <span data-i18n="accentOrange">Naranja</span>
         </button>
         <button type="button" class="accent-switch-btn" data-accent="emerald" role="radio" aria-checked="false">
           <span class="accent-swatch swatch-emerald" aria-hidden="true"></span>
-          <span>Verde</span>
+          <span data-i18n="accentEmerald">Verde</span>
         </button>
         <button type="button" class="accent-switch-btn" data-accent="teal" role="radio" aria-checked="false">
           <span class="accent-swatch swatch-teal" aria-hidden="true"></span>
-          <span>Turquesa</span>
+          <span data-i18n="accentTeal">Turquesa</span>
         </button>
         <button type="button" class="accent-switch-btn" data-accent="rose" role="radio" aria-checked="false">
           <span class="accent-swatch swatch-rose" aria-hidden="true"></span>
-          <span>Magenta</span>
+          <span data-i18n="accentRose">Magenta</span>
         </button>
       </div>
 
@@ -347,10 +349,10 @@
           <img src="../icons/musicantes-isotipo.png" alt="Musicantes" class="settings-about-logo" width="32" height="32" />
           <div>
             <h3 class="settings-about-title">Musicantes Ecuador</h3>
-            <p class="settings-about-sub">Guayaquil, Ecuador · Cultura, formación musical y tecnología abierta</p>
+            <p class="settings-about-sub" data-i18n="settingsAboutSub">Guayaquil, Ecuador · Cultura, formación musical y tecnología abierta</p>
           </div>
         </div>
-        <p class="settings-about-desc">
+        <p class="settings-about-desc" data-i18n="settingsAboutDesc">
           Radar Cultural EC conecta a artistas, gestores y estudiantes con becas, fondos concursables, prensa cultural y escenarios del país.
         </p>
         <div class="settings-about-links">
@@ -361,10 +363,10 @@
       </section>
 
       <div class="modal-footer settings-footer">
-        <button type="button" class="btn-secondary settings-sug-btn" id="settingsSuggestionBtn">Enviar sugerencia</button>
+        <button type="button" class="btn-secondary settings-sug-btn" id="settingsSuggestionBtn" data-i18n="settingsSendSug">Enviar sugerencia</button>
         <div class="settings-footer-right">
-          <button type="button" class="btn-secondary" id="resetServerBtn">Restablecer</button>
-          <button type="button" class="btn-primary" id="saveServerBtn">Guardar y aplicar</button>
+          <button type="button" class="btn-secondary" id="resetServerBtn" data-i18n="settingsReset">Restablecer</button>
+          <button type="button" class="btn-primary" id="saveServerBtn" data-i18n="settingsSave">Guardar y aplicar</button>
         </div>
       </div>
     </div>

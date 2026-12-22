@@ -127,6 +127,138 @@ class CollectorTests(unittest.TestCase):
         ids = [x["id"] for x in feed["oportunidades"]]
         self.assertEqual(ids, ["manual-1", "scraped-new"])
 
+    def test_parse_tribe_events(self):
+        payload = {
+            "events": [
+                {
+                    "title": "Cinema en Guayaquil",
+                    "url": "https://afguayaquil.org.ec/af/event/cinema-en-guayaquil/",
+                    "start_date": "2027-01-15 19:00:00",
+                    "end_date": "2027-01-15 21:00:00",
+                    "description": "<p>Proyección de cine francés contemporáneo.</p>",
+                    "venue": {"venue": "Auditorio AF Guayaquil"},
+                }
+            ]
+        }
+        source = {
+            "id": "af-gye",
+            "name": "Alianza Francesa de Guayaquil",
+            "section": "agenda",
+            "default_disciplines": ["cine"],
+            "default_city": "Guayaquil",
+        }
+        items = collect.parse_tribe_events(payload, source)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["fecha_inicio"], "2027-01-15")
+        self.assertEqual(items[0]["lugar"], "Auditorio AF Guayaquil")
+        self.assertEqual(items[0]["disciplinas"], ["cine"])
+
+    def test_parse_mec_events_extracts_jsonld_and_filters_old(self):
+        posts = [
+            {
+                "link": "https://asociacion-humboldt.org.ec/events/erase-una-vez/",
+                "title": {"rendered": "Érase una vez en Quito"},
+                "excerpt": {"rendered": "<p>Concierto y narración.</p>"},
+                "date": "2026-11-30T15:36:46",
+            },
+            {
+                "link": "https://centroaleman.org/eventos/viejo/",
+                "title": {"rendered": "Evento histórico 2024"},
+                "excerpt": {"rendered": "<p>Archivo.</p>"},
+                "date": "2026-11-23T14:39:24",
+            },
+        ]
+        source = {
+            "id": "humboldt",
+            "name": "Asociación Humboldt",
+            "section": "agenda",
+            "default_disciplines": ["cine"],
+            "default_city": "Quito",
+            "max_age_days": 30,
+        }
+        fake_pages = {
+            "https://asociacion-humboldt.org.ec/events/erase-una-vez/": (
+                '<script type="application/ld+json">{"@type":"Event","startDate":"2026-12-16T16:30:00-05:00",'
+                '"endDate":"2026-12-16","location":{"name":"Sala Humboldt"}}</script>'
+            ),
+            "https://centroaleman.org/eventos/viejo/": (
+                '<script type="application/ld+json">{"@type":"Event","startDate":"2024-10-03","endDate":"2024-10-03"}</script>'
+            ),
+        }
+        orig_get = collect.http_get_bytes
+        collect.http_get_bytes = lambda url, timeout=15: fake_pages[url].encode("utf-8")
+        try:
+            items = collect.parse_mec_events(posts, source, today=date(2026, 12, 22))
+        finally:
+            collect.http_get_bytes = orig_get
+
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["fecha_inicio"], "2026-12-16")
+        self.assertEqual(items[0]["lugar"], "Sala Humboldt")
+
+    def test_parse_wp_page_agenda(self):
+        pages = [
+            {
+                "link": "https://www.afquito.org.ec/agenda-cultural/",
+                "modified": "2026-11-10T16:08:34",
+                "title": {"rendered": "Agenda Cultural"},
+                "content": {
+                    "rendered": (
+                        "<h2>NOVIEMBRE | PROGRAMA CULTURAL</h2>"
+                        "<p>Ciclos de cine y artes digitales.</p>"
+                        '<a href="https://www.afquito.org.ec/wp-content/uploads/2026/11/prog.pdf">Descargar</a>'
+                    )
+                },
+            }
+        ]
+        source = {
+            "id": "af-quito",
+            "name": "Alianza Francesa de Quito",
+            "section": "agenda",
+            "default_disciplines": ["cine"],
+            "default_city": "Quito",
+            "default_venue": "Alianza Francesa de Quito",
+        }
+        items = collect.parse_wp_page_agenda(pages, source)
+        self.assertEqual(len(items), 1)
+        self.assertIn("NOVIEMBRE | PROGRAMA CULTURAL", items[0]["titulo"])
+        self.assertEqual(items[0]["fecha_inicio"], "2026-11-10")
+        self.assertIn("prog.pdf", items[0]["contenido"])
+
+    def test_parse_fomento_ifaic_filters_closed_and_extracts_active(self):
+        html = """
+        <div class="citem 2026 Cerrado Todaslasartes">
+          <a href="concursoDetalle?hash=aaa111">
+            <div class="badge">Cerrado</div>
+            <h4>Concurso 2026</h4>
+            <p class="text-primary">CONVOCATORIA CERRADA</p>
+          </a>
+        </div>
+        <div class="citem 2026 Iniciado Todaslasartes">
+          <a href="concursoDetalle?hash=bbb222">
+            <div class="badge">Iniciado</div>
+            <h4>Concurso 2026</h4>
+            <p class="text-primary">FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO</p>
+          </a>
+        </div>
+        """
+        source = {
+            "id": "ifaic-fomento",
+            "name": "IFAIC — Sistema de Fomento Cultural",
+            "section": "oportunidades",
+            "default_type": "fondo_concursable",
+            "default_disciplines": ["general"],
+            "default_city": "Todo el Ecuador",
+            "default_alcance": "Nacional",
+        }
+        items = collect.parse_fomento_ifaic(["[]", html], source)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["titulo"], "FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO")
+        self.assertEqual(
+            items[0]["url_oficial"],
+            "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=bbb222",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
