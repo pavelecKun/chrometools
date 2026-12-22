@@ -1,648 +1,648 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Musicantes Ecuador//Radar Cultural EC//ES
-CALSCALE:GREGORIAN
-METHOD:PUBLISH
-X-WR-CALNAME:Radar Cultural Ecuador — Musicantes
-X-WR-TIMEZONE:America/Guayaquil
-BEGIN:VEVENT
-UID:367d44e8119bab2e@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Navidad de Película con la Filarmónica Municipal de Guayaquil
-LOCATION:Centro Cultural Olmedo (Av. Olmedo y Malecón Simón Bolívar) · Guayaquil
-DESCRIPTION:Orquesta Filarmónica Municipal de Guayaquil (OFMG) | 18:00 | Entrada libre | Concierto gratuito de bandas sonoras cinematográficas y repertorio navideño bajo la dirección de Manuel Campos Loor y el violinista invitado Wang Xuandong. | https://www.guayaquil.gob.ec/
-URL:https://www.guayaquil.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:a0aa674b7246db81@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270108
-SUMMARY:Previa 76ª FFF Ambato: Inscripciones y Serenatas Barriales
-LOCATION:Quinta La Liria y barrios de Ambato · Ambato
-DESCRIPTION:Comité Permanente FFF / GAD Municipal de Ambato | 10:00–15:00 / 19:00–20:45 | Gratuito | Inscripción de candidatas a Reina de Ambato en Quinta La Liria y tradicionales serenatas barriales rumbo a la 76ª Fiesta de la Fruta y de las Flores («Ambato\, Cuna del Sol»). | https://ambato.gob.ec/
-URL:https://ambato.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:96d5842c3b8db1da@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20270101
-SUMMARY:Muestras «Sombrero de paja toquilla» y «Huellas del pasado»
-LOCATION:Museo Portoviejo y Archivo Histórico\, Manabí · Portoviejo
-DESCRIPTION:Museo Portoviejo y Archivo Histórico | Horario de museo | Entrada libre | Exhibiciones patrimoniales y arqueológicas sobre la memoria de Portoviejo\, el sombrero de paja toquilla y feria artesanal «Manos creativas en Navidad». | https://www.culturamanabi.gob.ec/
-URL:https://www.culturamanabi.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:3755d6dc1e698205@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:36.º Concurso Tradicional de Años Viejos — Portoviejo
-LOCATION:Barrios de Portoviejo\, Manabí · Portoviejo
-DESCRIPTION:Club 12 de Marzo / GAD Portoviejo | Recorrido barrial | Acceso libre | Tradicional certamen de monigotes\, alegorías y sátira popular en los barrios portovejenses. | https://www.portoviejo.gob.ec/
-URL:https://www.portoviejo.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:0258784b9c2a495b@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20270131
-SUMMARY:Inscripciones Cursos Gratuitos de Instrumentos de Viento
-LOCATION:Av. Eloy Alfaro y Juan Montalvo\, Esmeraldas · Esmeraldas
-DESCRIPTION:Conservatorio Municipal de Esmeraldas | Horarios matutinos y vespertinos | Gratuito | Convocatoria abierta para niños y jóvenes de Esmeraldas interesados en formación gratuita en instrumentos de viento. | https://www.esmeraldas.gob.ec/
-URL:https://www.esmeraldas.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f8ece842c57a145@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Cantonización de Salinas: Desfiles Cívicos y Culturales
-LOCATION:Malecón y centro de Salinas\, Santa Elena · Santa Elena
-DESCRIPTION:GAD Municipal de Salinas | Desde las 09:00 | Acceso libre | Celebración del aniversario de cantonización de Salinas con comparsas\, bandas y agenda cultural frente al mar. | https://www.salinas.gob.ec/
-URL:https://www.salinas.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:4cd3f52ce8a5ebd4@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270110
-SUMMARY:Matrículas e Inicio de Clases UPSE (Santa Elena)
-LOCATION:Campus La Libertad / Santa Elena · Santa Elena
-DESCRIPTION:Universidad Estatal Península de Santa Elena (UPSE) | Calendario académico | Sistema académico UPSE | Matrículas ordinarias (5–6 ene)\, extraordinarias (7 ene)\, especiales (8 ene) e inicio de actividades académicas (9 ene 2027). | https://www.upse.edu.ec/
-URL:https://www.upse.edu.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:3ca510dac42dfc23@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Concierto Navideño «Voces Juveniles» — ESPOCH
-LOCATION:ESPOCH\, Riobamba · Riobamba
-DESCRIPTION:ESPOCH — Centro de Arte\, Cultura e Interculturalidad | Jornada cultural | Entrada libre | Concierto coral y muestra artística juvenil de cierre de año impulsada por el Centro de Arte\, Cultura e Interculturalidad de la ESPOCH. | https://www.espoch.edu.ec/
-URL:https://www.espoch.edu.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:5f071beffd1675df@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20270107
-SUMMARY:Festividades y Desfile Central del Niño Rey de Reyes (150 Comparsas)
-LOCATION:Iglesia Loma de Quito y calles céntricas de Riobamba · Riobamba
-DESCRIPTION:Riobamba / Patrimonio Cultural | Desfile central 6 ene · 11:00 | Acceso público | Tradición riobambeña con 230 años de historia: novenas (27 dic–4 ene)\, peregrinaciones (5 ene) y gran desfile con 150 comparsas el 6 de enero. | https://www.riobamba.gob.ec/
-URL:https://www.riobamba.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:ac3e567b02337e3e@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:El Junco: Comunidad de Lectura («Mientras dos o más estén presentes\, ya hay lectura»)
-LOCATION:Comunidades de lectura · Sensorial Ecuador · Nacional
-DESCRIPTION:Fundación Sensorial Ecuador | Publicación y encuentro literario | Acceso libre | Encuentro y crónica de Voces Sensorial sobre El Junco\, comunidad de lectura independiente en Ecuador. | https://sensorial.org.ec/voces/el-junco-comunidad-de-lectura/
-URL:https://sensorial.org.ec/voces/el-junco-comunidad-de-lectura/
-END:VEVENT
-BEGIN:VEVENT
-UID:8e1dac95192b60a2@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270301
-SUMMARY:Súmate a la Agenda de Entrevistas Voces 2027
-LOCATION:Fundación Sensorial (En línea / Nacional) · Todo el Ecuador
-DESCRIPTION:Fundación Sensorial Ecuador | Registro en línea | Gratuito | Agenda abierta para artistas y gestores culturales del Ecuador que deseen compartir su trayectoria en la serie Voces 2027. | https://sensorial.org.ec/voces-sumate/
-URL:https://sensorial.org.ec/voces-sumate/
-END:VEVENT
-BEGIN:VEVENT
-UID:1d4c37d825b60ada@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261221
-SUMMARY:Temporada Navideña: Las Marujas Navideñas\, Las Mariscalas y El Miche Forever
-LOCATION:Teatro Patio de Comedias (18 de Septiembre entre Av. Amazonas y 9 de Octubre\, Quito) · Quito
-DESCRIPTION:Teatro Patio de Comedias | Viernes y sábados 19h30 / Domingos 18h00 | Entradas vía BuenPlan | Cartelera de diciembre en el histórico Patio de Comedias con montajes de comedia y sátira ecuatoriana: Las Mariscalas (Juana Guarderas)\, El Miche Forever y adaptaciones navideñas de Las Marujas. | https://www.buenplan.com.ec/
-URL:https://www.buenplan.com.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:a3da9fd8bc8b1744@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270222
-DTEND;VALUE=DATE:20270223
-SUMMARY:Inicio de actividades académicas Posgrados UArtes (Cohorte 2027)
-LOCATION:UArtes / Modalidad en línea · Guayaquil / En línea
-DESCRIPTION:Universidad de las Artes — Escuela de Posgrados | Calendario Posgrados | informacion.posgrados@uartes.edu.ec | Arranque de clases para las 10 maestrías oficiales de la Escuela de Posgrados de la UArtes. | https://www.uartes.edu.ec/sitio/
-URL:https://www.uartes.edu.ec/sitio/
-END:VEVENT
-BEGIN:VEVENT
-UID:32a2b73d6d20d5a9@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270213
-SUMMARY:Evaluación de Competencias y Admisiones — Universidad de las Artes (UArtes)
-LOCATION:UArtes / Plataforma de Admisiones · Guayaquil
-DESCRIPTION:Universidad de las Artes (UArtes) | Según convocatoria | Proceso gratuito | Exámenes de suficiencia y evaluación de competencias para aspirantes habilitados al primer período académico 2027. | https://admisiones.uartes.edu.ec/
-URL:https://admisiones.uartes.edu.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:a59f37409a0d322c@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261219
-SUMMARY:Inscripción Virtual — Conservatorios e Institutos Superiores Públicos
-LOCATION:admision.educacion.gob.ec · Todo el Ecuador
-DESCRIPTION:Senescyt / Ministerio de Educación | En línea | Gratuito | Ventana de inscripción virtual para aspirantes a carreras técnicas\, tecnológicas y musicales en conservatorios superiores públicos. | https://admision.educacion.gob.ec/
-URL:https://admision.educacion.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:c13d71dc3bd254a0@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20270108
-DTEND;VALUE=DATE:20270109
-SUMMARY:Gala de Año Nuevo: “Viena en Guayaquil 2027” — Orquesta Sinfónica de Guayaquil
-LOCATION:Teatro Principal del Centro de Arte\, Vía a la Costa · Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | 19:00 | $10 – $15 | Concierto tradicional de Año Nuevo con valses\, polkas y arias de opereta de la familia Strauss\, bajo la dirección del maestro Íñigo Pirfano y la solista Viviana Rodríguez. | https://osg.gob.ec/
-URL:https://osg.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:10adf8bf98a0438b@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261220
-SUMMARY:Ballet “El Cascanueces” con música en vivo — Orquesta Sinfónica Nacional
-LOCATION:Sala de Conciertos de la Casa de la Música · Quito
-DESCRIPTION:Orquesta Sinfónica Nacional del Ecuador (OSNE) | 19:30 (Sáb 18:30) | $35 general | La OSNE acompaña en vivo al Quito Ballet & Dance Company bajo la dirección musical del maestro Davit Harutyunyan. | https://www.casadelamusica.ec/
-URL:https://www.casadelamusica.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:79a5f90722c6eb4c@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Concierto “Navidad que abraza” — Orquesta Sinfónica de Loja y Coro Polifonar
-LOCATION:Iglesia La Catedral de Loja · Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | 19:00 | Entrada libre | Concierto navideño bajo la batuta del maestro Víctor Hugo López junto al Coro Polifonar y solistas invitados. | https://sinfonicadeloja.gob.ec/
-URL:https://sinfonicadeloja.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:beb1e776c95cd968@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261219
-SUMMARY:Conciertos Navideños Oficiales — Orquesta Sinfónica de Cuenca
-LOCATION:Iglesia de La Merced / Teatro Universidad Politécnica Salesiana · Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | 20:00 | Entrada libre | Conciertos navideños junto a los coros infantil y juvenil del Conservatorio José María Rodríguez\, bajo la dirección de Andrea Vela. | https://sinfonicacuenca.gob.ec/
-URL:https://sinfonicacuenca.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:332da7bfe60f7e14@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Kapak Raymi Infantil y Ceremonia Ancestral — Museo Pumapungo
-LOCATION:Parque Arqueológico Pumapungo\, Calle Larga y Huayna Cápac · Cuenca
-DESCRIPTION:Museo y Parque Arqueológico Pumapungo | 09:30 / 11:30 | Entrada libre | Celebración del solsticio andino orientada a niñas\, niños y ciudadanía en el parque arqueológico. | https://www.culturaypatrimonio.gob.ec/
-URL:https://www.culturaypatrimonio.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:7107bdbd87b81316@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Concierto “Navidad para todos” — Fundación Orquesta Sinfónica Juvenil (FOSJE)
-LOCATION:Teatro Bolívar\, Centro Histórico · Quito
-DESCRIPTION:Fundación Orquesta Sinfónica Juvenil del Ecuador (FOSJE) | Por confirmar | Ticketshow | Concierto familiar de gran formato de la FOSJE con coros\, solistas y artistas invitados en el Teatro Bolívar. | https://fosje.org/
-URL:https://fosje.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:d3c48896e17fa510@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:“Una noche de cumbia y salsa sinfónica” — OSNE
-LOCATION:Centro Cultural Álvaro Manzano / Quito · Quito
-DESCRIPTION:Orquesta Sinfónica Nacional del Ecuador (OSNE) | 19:30 | Entrada libre | Concierto especial de aniversario de la Orquesta Sinfónica Nacional del Ecuador. | https://sinfonicanacional.gob.ec/
-URL:https://sinfonicanacional.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:b00d2d56d0e166d2@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261228
-SUMMARY:Museo Nacional del Ecuador (MuNa): Salas permanentes y muestras temporales
-LOCATION:Sede CCE\, Av. Patria y Av. 6 de Diciembre · Quito
-DESCRIPTION:Museo Nacional del Ecuador — Ministerio de Cultura | Mar–Sáb 10:00–17:00 · Dom 10:00–16:00 | Entrada libre | Recorridos abiertos esta semana por las salas de sociedades originarias\, arte colonial\, republicano\, moderno y contemporáneo. | https://museonacional.gob.ec/
-URL:https://museonacional.gob.ec/
-END:VEVENT
-BEGIN:VEVENT
-UID:b598b79817968c53@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto
-LOCATION:Plaza del Teatro\, Centro Histórico · Quito
-DESCRIPTION:Teatro Nacional Sucre | 19:30 | Entrada libre hasta llenar aforo | Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre. | https://teatrosucre.com/
-URL:https://teatrosucre.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:37f2685d5eb34ecb@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251216
-DTEND;VALUE=DATE:20251217
-SUMMARY:Por convenio UArtes – Fasinarm\, en MZ14 hubo danza y un “Nacimiento viviente”\; obras las dirigió la graduada Karol Viera
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | Por el convenio de cooperación interinstitucional existente entre la Fundación de Asistencia Psicopedagógica para Niños\, Adolescentes y Adultos con Discapacidad Intelectual (Fasinarm) y la Universidad de las Artes\, en la Plaza Pública del MZ14 Centro de Produc | http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-presentaron-obras-de-danza-y-un-nacimiento-viviente-las-dirigio-la-graduada-karol-viera/
-URL:http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-presentaron-obras-de-danza-y-un-nacimiento-viviente-las-dirigio-la-graduada-karol-viera/
-END:VEVENT
-BEGIN:VEVENT
-UID:00124e47050cb551@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251125
-DTEND;VALUE=DATE:20251126
-SUMMARY:UA Festival Cole se inspiró en Guayaquil y su Ruta Centro\; final y premiación desataron emociones en la calle Panamá
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | Las unidades educativas Liceo Cristiano de Guayaquil\, Ezra Taft Benson y San José de la Beneficencia de Señoras fueron los planteles que ocuparon el primer lugar de las categorías Artes Musicales\, Artes Visuales y Artes Literarias\, respectivamente\, del UA Fest | http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su-ruta-centro-final-y-premiacion-desataron-emociones-en-la-calle-panama/
-URL:http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su-ruta-centro-final-y-premiacion-desataron-emociones-en-la-calle-panama/
-END:VEVENT
-BEGIN:VEVENT
-UID:7507380ea6d6e6c2@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251030
-DTEND;VALUE=DATE:20251031
-SUMMARY:UArtes y CDH mantienen un convenio de cooperación y en ese marco se realizó en el MZ14 el cierre de “Aulas Abiertas”
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | En la Plaza Pública del MZ14 Centro de Producción e Innovación de la Universidad de las Artes\, el Comité Permanente por la Defensa de los Derechos Humanos (CDH) realizó el cierre de “Aulas Abiertas para la Educación Popular: Juventud y tambores”\, del proyecto  | http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-y-en-ese-marco-se-realizo-en-el-mz14-el-cierre-de-aulas-abiertas-para-la-educacion-popular/
-URL:http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-y-en-ese-marco-se-realizo-en-el-mz14-el-cierre-de-aulas-abiertas-para-la-educacion-popular/
-END:VEVENT
-BEGIN:VEVENT
-UID:9604d6c4eac7ee68@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251028
-DTEND;VALUE=DATE:20251029
-SUMMARY:Festival de Salsa que organizó la UArtes para Ruta Centro se tomó la calle Panamá
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | Desde la avenida 9 de Octubre\, varias cuadras de la calle Panamá fueron tomadas por los miles de ciudadanos que acudieron al Festival de Salsa organizado por la Universidad de las Artes en el marco de la Ruta Centro\, iniciativa que lleva adelante el Municipio  | http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-marco-de-la-ruta-centro-se-tomo-la-calle-panama/
-URL:http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-marco-de-la-ruta-centro-se-tomo-la-calle-panama/
-END:VEVENT
-BEGIN:VEVENT
-UID:7996a6cd9b00c571@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251001
-DTEND;VALUE=DATE:20251002
-SUMMARY:Muestra “Extramuros. Brincar barreras… Abrir caminos” recoge la memoria social y colectiva de comunidades quiteñas
-LOCATION:Quito
-DESCRIPTION:MZ14 Centro de Producción UArtes | Desarrollar procesos de memoria social y colectiva en diversas comunidades del Distrito Metropolitano de Quito\, a través de procesos de educación artística y mediación cultural\, es el objetivo del proyecto Extramuros del cual se inauguró una muestra en el marc | http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quitenas-documentada-en-la-muestra-extramuros-brincar-barreras-abrir-caminos/
-URL:http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quitenas-documentada-en-la-muestra-extramuros-brincar-barreras-abrir-caminos/
-END:VEVENT
-BEGIN:VEVENT
-UID:66fd1e05894cac2d@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20250911
-DTEND;VALUE=DATE:20250912
-SUMMARY:Segundo día de jornada interuniversitaria\, en la Plaza Pública\; hubo presentación de proyectos\, muestra y evento sonoro
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | La Plaza Pública del MZ14 Centro de Producción e Innovación UArtes fue sede\, en su segundo día\, de la I Jornada Interuniversitaria de Divulgación de Proyectos de Investigación y Vinculación con la Sociedad. Nuestra institución participó en la iniciativa con Ca | http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-plaza-publica-se-presentaron-proyectos-muestra-y-evento-sonoro/
-URL:http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-plaza-publica-se-presentaron-proyectos-muestra-y-evento-sonoro/
-END:VEVENT
-BEGIN:VEVENT
-UID:0118d914887c0034@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20250911
-DTEND;VALUE=DATE:20250912
-SUMMARY:BIENALSUR 2025 inauguró dos muestras en la UArtes\, una de las sedes en Ecuador del evento cultural que recorre el mundo
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | El diálogo que nuestra vicerrectora académica\, doctora Olga López\, mantuvo con la curadora\, investigadora y docente argentina\, Clarisa Appendino\, dio inicio a los actos de apertura de dos exposiciones que\, en el marco de BIENALSUR 2025\, tienen lugar en la Univ | http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/
-URL:http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/
-END:VEVENT
-BEGIN:VEVENT
-UID:25b242d92642cff4@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20250827
-DTEND;VALUE=DATE:20250828
-SUMMARY:“Fantasmas en la máquina”\, muestra de procesos de los estudiantes de la Maestría en Artes Visuales y Nuevos Medios
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | Muestra colectiva que emerge desde la intervención del espacio La Rotativa del histórico edificio El Telégrafo en Guayaquil\, sitio cargado de memoria industrial\, mediática y política. Lo señala el docente Gonzalo Vargas en el texto de sala de «Fantasmas en la  | http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-creativos-de-maestrandos-en-artes-visuales-y-nuevos-medios/
-URL:http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-creativos-de-maestrandos-en-artes-visuales-y-nuevos-medios/
-END:VEVENT
-BEGIN:VEVENT
-UID:2a2b3fbf9db5bd30@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20250603
-DTEND;VALUE=DATE:20250604
-SUMMARY:Convocatoria Institucional 2025 UArtes Ediciones – Plan de Publicaciones 2026
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | La Universidad de las Artes\, a través de UArtes Ediciones\, invita a su comunidad académica y artística a participar en la Convocatoria Institucional 2025 para la presentación de manuscritos que serán considerados para la proyección del Plan de Publicaciones 20 | http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-plan-de-publicaciones-2026/
-URL:http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-plan-de-publicaciones-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:8da220877c39d32b@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20250404
-DTEND;VALUE=DATE:20250405
-SUMMARY:En cooperación interuniversitaria con la UG\, el MZ14 UArtes desarrolló el taller “Prototipado de Mobiliario Serial”
-LOCATION:Guayaquil
-DESCRIPTION:MZ14 Centro de Producción UArtes | En el marco de la capacitación técnica que lleva adelante la Dirección de Producción del MZ14\, se realizó el taller “Prototipado de Mobiliario Serial”\, concebido para impulsar el desarrollo de habilidades prácticas\, fomentar la colaboración\, impactar positivam | http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz14-uartes-desarrollo-el-taller-prototipado-de-mobiliario-serial/
-URL:http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz14-uartes-desarrollo-el-taller-prototipado-de-mobiliario-serial/
-END:VEVENT
-BEGIN:VEVENT
-UID:da0fc83acfb873f2@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260703
-DTEND;VALUE=DATE:20260704
-SUMMARY:Episodio 10 de Chill & Bach: Igor Stravinsky
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil presenta un nuevo episodio de Chill & Bach\, el podcast que acerca la música clásica al público a través de conversaciones amenas y grandes historias. En esta décima entrega\, el maestro Íñigo Pirfano junto a Carla Lara nos inv | https://osg.gob.ec/2026/07/03/episodio-10-de-chill-bach-igor-stravinsky/
-URL:https://osg.gob.ec/2026/07/03/episodio-10-de-chill-bach-igor-stravinsky/
-END:VEVENT
-BEGIN:VEVENT
-UID:4ac5076eba832ed6@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260703
-DTEND;VALUE=DATE:20260704
-SUMMARY:Convocatoria Audiciones – Viola
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil abre convocatoria para músicos interesados en formar parte de nuestra planta orquestal\, para el cargo de Instrumentista Asistente de Principal – Violas\, bajo la modalidad de Contrato de Servicios Civil. Las postulaciones esta | https://osg.gob.ec/2026/07/03/convocatoria-audiciones-viola/
-URL:https://osg.gob.ec/2026/07/03/convocatoria-audiciones-viola/
-END:VEVENT
-BEGIN:VEVENT
-UID:66b0f4b6ddf5549d@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260324
-DTEND;VALUE=DATE:20260325
-SUMMARY:Rendición de Cuentas 2025
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | CONFORMACIÓN DEL EQUIPO CRONOGRAMA DE RENDICIÓN DE CUENTAS 2025 METODOLOGÍA PARA PROCESO DE RENDICIÓN DE CUENTAS Elaboración del Informe de Rendición de Cuentas La rendición de cuentas es un proceso mediante el cual quienes toman decisiones sobre la gestión de | https://osg.gob.ec/2026/03/24/rendicion-de-cuentas-2025/
-URL:https://osg.gob.ec/2026/03/24/rendicion-de-cuentas-2025/
-END:VEVENT
-BEGIN:VEVENT
-UID:b81f7b1397a999a6@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260312
-DTEND;VALUE=DATE:20260313
-SUMMARY:Inteligencia musical de Chill&Bach
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Ya está disponible el episodio 6 de Chill&Bach\, en esta nueva entrega del podcast de la Orquesta Sinfónica de Guayaquil\, el maestro Íñigo Pirfano nos invita a explorar la idea de la inteligencia musical y a plantearnos una pregunta fascinante: ¿nos hace la mús | https://osg.gob.ec/2026/03/12/inteligencia-musical-de-chillbach/
-URL:https://osg.gob.ec/2026/03/12/inteligencia-musical-de-chillbach/
-END:VEVENT
-BEGIN:VEVENT
-UID:d7814671db7158f0@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260310
-DTEND;VALUE=DATE:20260311
-SUMMARY:Ecuador busca a sus próximos representantes para la Orquesta Juvenil Iberoamericana 2026
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Jóvenes músicos ecuatorianos\, de entre 18 y 26 años\, podrán postular para integrar este prestigioso ensamble internacional que se reunirá en Colombia en julio de 2026. El Instituto de Fomento a las Artes\, Innovación y Creatividades (IFAIC)\, en su calidad de re | https://osg.gob.ec/2026/03/10/ecuador-busca-a-sus-proximos-representantes-para-la-orquesta-juvenil-iberoamericana-2026/
-URL:https://osg.gob.ec/2026/03/10/ecuador-busca-a-sus-proximos-representantes-para-la-orquesta-juvenil-iberoamericana-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:fa63a70c654c612d@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260204
-DTEND;VALUE=DATE:20260205
-SUMMARY:Episodio 5 de Chill&Bach | Música contra la barbarie
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Está disponible el episodio 5 de Chill&Bach\, el podcast de la Orquesta Sinfónica de Guayaquil\, un espacio para escuchar\, aprender y disfrutar de la música clásica desde una mirada cercana y actual. En esta entrega\, el maestro Íñigo Pirfano nos guía por la vida | https://osg.gob.ec/2026/02/04/episodio-5-de-chillbach-musica-contra-la-barbarie/
-URL:https://osg.gob.ec/2026/02/04/episodio-5-de-chillbach-musica-contra-la-barbarie/
-END:VEVENT
-BEGIN:VEVENT
-UID:3231c155e756fc02@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260203
-DTEND;VALUE=DATE:20260204
-SUMMARY:Gala de Año Nuevo 2026\, nuevo álbum de la Orquesta Sinfónica de Guayaquil
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil presenta su primer álbum del año\, ya disponible en las principales plataformas de distribución musical como Apple Music\, Spotify y YouTube Music. Este lanzamiento reúne una exquisita selección de valses\, polkas y marchas\, ins | https://osg.gob.ec/2026/02/03/gala-de-ano-nuevo-2026-nuevo-album-de-la-orquesta-sinfonica-de-guayaquil/
-URL:https://osg.gob.ec/2026/02/03/gala-de-ano-nuevo-2026-nuevo-album-de-la-orquesta-sinfonica-de-guayaquil/
-END:VEVENT
-BEGIN:VEVENT
-UID:1d06427fb07e022b@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260115
-DTEND;VALUE=DATE:20260116
-SUMMARY:PLAN ANUAL DE CONTRATACIÓN (PAC) 2026
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Con el fin de dar cumplimiento a las disposiciones del SERCOP y la Ley de Transparencia se hace público el PAC 2026 y la Resolución Administrativa de aprobación del PAC. Dar Clic a los enlaces para visualizar los documentos: PAC 2026 Resolución Administrativa  | https://osg.gob.ec/2026/01/15/plan-anual-de-contratacion-pac-2026/
-URL:https://osg.gob.ec/2026/01/15/plan-anual-de-contratacion-pac-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:59989e4b0f8aaa56@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260115
-DTEND;VALUE=DATE:20260116
-SUMMARY:PLAN OPERATIVO ANUAL (POA) 2026
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Con el fin de dar cumplimiento a las disposiciones la LEY ORGÁNICA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA el POA 2026 y la Resolución Administrativa de aprobación del POA. Dar Clic a los enlaces para visualizar los documentos: POA 2026 Resolución A | https://osg.gob.ec/2026/01/15/plan-operativo-anual-poa-2026/
-URL:https://osg.gob.ec/2026/01/15/plan-operativo-anual-poa-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:3e9df7d990c2dc1e@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260114
-DTEND;VALUE=DATE:20260115
-SUMMARY:📢CONVOCATORIA IBERORQUESTAS ABIERTA: Galardón Jóvenes Intérpretes
-LOCATION:Guayaquil
-DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | El IFAIC busca músicos jóvenes y adolescentes. Premios: Hasta 1.000€ por categoría Participan: Intérpretes (12-22 años) Límite: Lunes 26 de enero. Formulario Galardón Jóvenes Intérpretes: https://forms.gle/Ph5cJtenVUK5e5kj6 Consulta bases e información para po | https://osg.gob.ec/2026/01/14/%f0%9f%93%a2convocatoria-iberorquestas-abierta-galardon-jovenes-interpretes/
-URL:https://osg.gob.ec/2026/01/14/%f0%9f%93%a2convocatoria-iberorquestas-abierta-galardon-jovenes-interpretes/
-END:VEVENT
-BEGIN:VEVENT
-UID:819bb51d032eadf5@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260904
-SUMMARY:Concierto Clausura Seminario Dirección Orquestal
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Concierto Clausura Seminario Dirección Orquestal | https://www.sinfonicacuenca.gob.ec/osc/2026/09/03/concierto-clausura-seminario-direccion-orquestal/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/09/03/concierto-clausura-seminario-direccion-orquestal/
-END:VEVENT
-BEGIN:VEVENT
-UID:92420671c59eedf3@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:La novena sinfonía de Beethoven con coros y solistas
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-7/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:137d0793a42d238c@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:LO TOME PRESTADO Verónica Tola
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-6/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:ca9fecba6685b993@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Concierto aniversario 54
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5-copy/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5-copy/
-END:VEVENT
-BEGIN:VEVENT
-UID:48aa7ec769efb9a1@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (jueves)
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5/
-END:VEVENT
-BEGIN:VEVENT
-UID:2effb60d4f9e82e9@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (viernes)
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-4/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:03ed90e94431fa17@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:CONCIERTO DE CLAUSURA DE LA II EDICIÓN DEL SEMINARIO DE DIRECCIÓN ORQUESTAL
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3-copy/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3-copy/
-END:VEVENT
-BEGIN:VEVENT
-UID:a3181fdb1a9b0675@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:Elige Crear Cuenca
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:1f6cdba3cd48b08b@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:PASILLLO ECUATORIANO SINFÓNICO
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy-copy/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy-copy/
-END:VEVENT
-BEGIN:VEVENT
-UID:445b9158c67b9d09@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:2026 II Temporada Beethoven y Thaikovsky
-LOCATION:Cuenca
-DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy/
-URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy/
-END:VEVENT
-BEGIN:VEVENT
-UID:d1d07e81fc154ab4@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251202
-DTEND;VALUE=DATE:20251203
-SUMMARY:Agenda de actividades. Diciembre 2025
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja presenta… | https://sinfonicadeloja.gob.ec/agenda-de-actividades-diciembre-2025/
-URL:https://sinfonicadeloja.gob.ec/agenda-de-actividades-diciembre-2025/
-END:VEVENT
-BEGIN:VEVENT
-UID:7604ff19cfb8bf01@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251027
-DTEND;VALUE=DATE:20251028
-SUMMARY:Metodología y resolución para la preselección de Director/a titular de la Orquesta Sinfónica de Loja
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En cumplimiento del Reglamento para la… | https://sinfonicadeloja.gob.ec/metodologia-y-resolucion-para-la-preseleccion-de-director-a-titular-de-la-orquesta-sinfonica-de-loja/
-URL:https://sinfonicadeloja.gob.ec/metodologia-y-resolucion-para-la-preseleccion-de-director-a-titular-de-la-orquesta-sinfonica-de-loja/
-END:VEVENT
-BEGIN:VEVENT
-UID:4e67af4d594900bd@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20251017
-DTEND;VALUE=DATE:20251018
-SUMMARY:CONVOCATORIA A AUDICIONES
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En su compromiso continuo con la… | https://sinfonicadeloja.gob.ec/convocatoria-a-audiciones/
-URL:https://sinfonicadeloja.gob.ec/convocatoria-a-audiciones/
-END:VEVENT
-BEGIN:VEVENT
-UID:94792b0955d34140@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220412
-DTEND;VALUE=DATE:20220413
-SUMMARY:Concierto de Semana Santa
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En estos días de recogimiento\, la… | https://sinfonicadeloja.gob.ec/concierto-de-semana-santa/
-URL:https://sinfonicadeloja.gob.ec/concierto-de-semana-santa/
-END:VEVENT
-BEGIN:VEVENT
-UID:093365d389bc16d0@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220411
-DTEND;VALUE=DATE:20220412
-SUMMARY:OSL presentó a su Director Titular\, Maestro Iñigo Pirfano
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | El maestro español Iñigo Pirfano\, flamante… | https://sinfonicadeloja.gob.ec/osl-presento-a-su-director-titular-maestro-inigo-pirfano/
-URL:https://sinfonicadeloja.gob.ec/osl-presento-a-su-director-titular-maestro-inigo-pirfano/
-END:VEVENT
-BEGIN:VEVENT
-UID:03daa1711025158e@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220322
-DTEND;VALUE=DATE:20220323
-SUMMARY:Director coreano ofrece concierto con la Orquesta Sinfónica de Loja
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | Se trata del Maestro JongWhi Vakh\,… | https://sinfonicadeloja.gob.ec/director-coreano-ofrece-concierto-con-la-orquesta-sinfonica-de-loja/
-URL:https://sinfonicadeloja.gob.ec/director-coreano-ofrece-concierto-con-la-orquesta-sinfonica-de-loja/
-END:VEVENT
-BEGIN:VEVENT
-UID:939bf73c714c8607@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220316
-DTEND;VALUE=DATE:20220317
-SUMMARY:Maestro Augusto Carrión\, toma la batuta de la Sinfónica de Loja como director invitado
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | Por segunda ocasión\, el maestro lojano… | https://sinfonicadeloja.gob.ec/maestro-augusto-carrion-toma-la-batuta-de-la-sinfonica-de-loja-como-director-invitado/
-URL:https://sinfonicadeloja.gob.ec/maestro-augusto-carrion-toma-la-batuta-de-la-sinfonica-de-loja-como-director-invitado/
-END:VEVENT
-BEGIN:VEVENT
-UID:c559c0c16d58aa3f@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220223
-DTEND;VALUE=DATE:20220224
-SUMMARY:DÉBORA\, otra mirada a la novela de Pablo Palacio
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja se… | https://sinfonicadeloja.gob.ec/debora-otra-mirada-a-la-novela-de-pablo-palacio/
-URL:https://sinfonicadeloja.gob.ec/debora-otra-mirada-a-la-novela-de-pablo-palacio/
-END:VEVENT
-BEGIN:VEVENT
-UID:45505f27dde140bb@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220208
-DTEND;VALUE=DATE:20220209
-SUMMARY:SERENATA\, II CONCIERTO DE TEMPORADA DE LA ORQUESTA SINFÓNICA DE LOJA
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja en… | https://sinfonicadeloja.gob.ec/serenata-ii-concierto-de-temporada-de-la-orquesta-sinfonica-de-loja/
-URL:https://sinfonicadeloja.gob.ec/serenata-ii-concierto-de-temporada-de-la-orquesta-sinfonica-de-loja/
-END:VEVENT
-BEGIN:VEVENT
-UID:fd01f74a7eee154d@musicantesec.com
-DTSTAMP:20261221T214050Z
-DTSTART;VALUE=DATE:20220204
-DTEND;VALUE=DATE:20220205
-SUMMARY:CONCIERTO DE INICIO DE LA I TEMPORADA 2022
-LOCATION:Loja
-DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | El Teatro Universitario Bolívar será el… | https://sinfonicadeloja.gob.ec/218197/
-URL:https://sinfonicadeloja.gob.ec/218197/
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Musicantes Ecuador//Radar Cultural EC//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar Cultural Ecuador — Musicantes
+X-WR-TIMEZONE:America/Guayaquil
+BEGIN:VEVENT
+UID:367d44e8119bab2e@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Navidad de Película con la Filarmónica Municipal de Guayaquil
+LOCATION:Centro Cultural Olmedo (Av. Olmedo y Malecón Simón Bolívar) · Guayaquil
+DESCRIPTION:Orquesta Filarmónica Municipal de Guayaquil (OFMG) | 18:00 | Entrada libre | Concierto gratuito de bandas sonoras cinematográficas y repertorio navideño bajo la dirección de Manuel Campos Loor y el violinista invitado Wang Xuandong. | https://www.guayaquil.gob.ec/
+URL:https://www.guayaquil.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:a0aa674b7246db81@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+SUMMARY:Previa 76ª FFF Ambato: Inscripciones y Serenatas Barriales
+LOCATION:Quinta La Liria y barrios de Ambato · Ambato
+DESCRIPTION:Comité Permanente FFF / GAD Municipal de Ambato | 10:00–15:00 / 19:00–20:45 | Gratuito | Inscripción de candidatas a Reina de Ambato en Quinta La Liria y tradicionales serenatas barriales rumbo a la 76ª Fiesta de la Fruta y de las Flores («Ambato\, Cuna del Sol»). | https://ambato.gob.ec/
+URL:https://ambato.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:96d5842c3b8db1da@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:Muestras «Sombrero de paja toquilla» y «Huellas del pasado»
+LOCATION:Museo Portoviejo y Archivo Histórico\, Manabí · Portoviejo
+DESCRIPTION:Museo Portoviejo y Archivo Histórico | Horario de museo | Entrada libre | Exhibiciones patrimoniales y arqueológicas sobre la memoria de Portoviejo\, el sombrero de paja toquilla y feria artesanal «Manos creativas en Navidad». | https://www.culturamanabi.gob.ec/
+URL:https://www.culturamanabi.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:3755d6dc1e698205@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:36.º Concurso Tradicional de Años Viejos — Portoviejo
+LOCATION:Barrios de Portoviejo\, Manabí · Portoviejo
+DESCRIPTION:Club 12 de Marzo / GAD Portoviejo | Recorrido barrial | Acceso libre | Tradicional certamen de monigotes\, alegorías y sátira popular en los barrios portovejenses. | https://www.portoviejo.gob.ec/
+URL:https://www.portoviejo.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:0258784b9c2a495b@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270131
+SUMMARY:Inscripciones Cursos Gratuitos de Instrumentos de Viento
+LOCATION:Av. Eloy Alfaro y Juan Montalvo\, Esmeraldas · Esmeraldas
+DESCRIPTION:Conservatorio Municipal de Esmeraldas | Horarios matutinos y vespertinos | Gratuito | Convocatoria abierta para niños y jóvenes de Esmeraldas interesados en formación gratuita en instrumentos de viento. | https://www.esmeraldas.gob.ec/
+URL:https://www.esmeraldas.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f8ece842c57a145@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Cantonización de Salinas: Desfiles Cívicos y Culturales
+LOCATION:Malecón y centro de Salinas\, Santa Elena · Santa Elena
+DESCRIPTION:GAD Municipal de Salinas | Desde las 09:00 | Acceso libre | Celebración del aniversario de cantonización de Salinas con comparsas\, bandas y agenda cultural frente al mar. | https://www.salinas.gob.ec/
+URL:https://www.salinas.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:4cd3f52ce8a5ebd4@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270110
+SUMMARY:Matrículas e Inicio de Clases UPSE (Santa Elena)
+LOCATION:Campus La Libertad / Santa Elena · Santa Elena
+DESCRIPTION:Universidad Estatal Península de Santa Elena (UPSE) | Calendario académico | Sistema académico UPSE | Matrículas ordinarias (5–6 ene)\, extraordinarias (7 ene)\, especiales (8 ene) e inicio de actividades académicas (9 ene 2027). | https://www.upse.edu.ec/
+URL:https://www.upse.edu.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca510dac42dfc23@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Concierto Navideño «Voces Juveniles» — ESPOCH
+LOCATION:ESPOCH\, Riobamba · Riobamba
+DESCRIPTION:ESPOCH — Centro de Arte\, Cultura e Interculturalidad | Jornada cultural | Entrada libre | Concierto coral y muestra artística juvenil de cierre de año impulsada por el Centro de Arte\, Cultura e Interculturalidad de la ESPOCH. | https://www.espoch.edu.ec/
+URL:https://www.espoch.edu.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:5f071beffd1675df@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270107
+SUMMARY:Festividades y Desfile Central del Niño Rey de Reyes (150 Comparsas)
+LOCATION:Iglesia Loma de Quito y calles céntricas de Riobamba · Riobamba
+DESCRIPTION:Riobamba / Patrimonio Cultural | Desfile central 6 ene · 11:00 | Acceso público | Tradición riobambeña con 230 años de historia: novenas (27 dic–4 ene)\, peregrinaciones (5 ene) y gran desfile con 150 comparsas el 6 de enero. | https://www.riobamba.gob.ec/
+URL:https://www.riobamba.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3e567b02337e3e@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:El Junco: Comunidad de Lectura («Mientras dos o más estén presentes\, ya hay lectura»)
+LOCATION:Comunidades de lectura · Sensorial Ecuador · Nacional
+DESCRIPTION:Fundación Sensorial Ecuador | Publicación y encuentro literario | Acceso libre | Encuentro y crónica de Voces Sensorial sobre El Junco\, comunidad de lectura independiente en Ecuador. | https://sensorial.org.ec/voces/el-junco-comunidad-de-lectura/
+URL:https://sensorial.org.ec/voces/el-junco-comunidad-de-lectura/
+END:VEVENT
+BEGIN:VEVENT
+UID:8e1dac95192b60a2@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270301
+SUMMARY:Súmate a la Agenda de Entrevistas Voces 2027
+LOCATION:Fundación Sensorial (En línea / Nacional) · Todo el Ecuador
+DESCRIPTION:Fundación Sensorial Ecuador | Registro en línea | Gratuito | Agenda abierta para artistas y gestores culturales del Ecuador que deseen compartir su trayectoria en la serie Voces 2027. | https://sensorial.org.ec/voces-sumate/
+URL:https://sensorial.org.ec/voces-sumate/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4c37d825b60ada@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261221
+SUMMARY:Temporada Navideña: Las Marujas Navideñas\, Las Mariscalas y El Miche Forever
+LOCATION:Teatro Patio de Comedias (18 de Septiembre entre Av. Amazonas y 9 de Octubre\, Quito) · Quito
+DESCRIPTION:Teatro Patio de Comedias | Viernes y sábados 19h30 / Domingos 18h00 | Entradas vía BuenPlan | Cartelera de diciembre en el histórico Patio de Comedias con montajes de comedia y sátira ecuatoriana: Las Mariscalas (Juana Guarderas)\, El Miche Forever y adaptaciones navideñas de Las Marujas. | https://www.buenplan.com.ec/
+URL:https://www.buenplan.com.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3da9fd8bc8b1744@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Inicio de actividades académicas Posgrados UArtes (Cohorte 2027)
+LOCATION:UArtes / Modalidad en línea · Guayaquil / En línea
+DESCRIPTION:Universidad de las Artes — Escuela de Posgrados | Calendario Posgrados | informacion.posgrados@uartes.edu.ec | Arranque de clases para las 10 maestrías oficiales de la Escuela de Posgrados de la UArtes. | https://www.uartes.edu.ec/sitio/
+URL:https://www.uartes.edu.ec/sitio/
+END:VEVENT
+BEGIN:VEVENT
+UID:32a2b73d6d20d5a9@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270213
+SUMMARY:Evaluación de Competencias y Admisiones — Universidad de las Artes (UArtes)
+LOCATION:UArtes / Plataforma de Admisiones · Guayaquil
+DESCRIPTION:Universidad de las Artes (UArtes) | Según convocatoria | Proceso gratuito | Exámenes de suficiencia y evaluación de competencias para aspirantes habilitados al primer período académico 2027. | https://admisiones.uartes.edu.ec/
+URL:https://admisiones.uartes.edu.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:a59f37409a0d322c@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261219
+SUMMARY:Inscripción Virtual — Conservatorios e Institutos Superiores Públicos
+LOCATION:admision.educacion.gob.ec · Todo el Ecuador
+DESCRIPTION:Senescyt / Ministerio de Educación | En línea | Gratuito | Ventana de inscripción virtual para aspirantes a carreras técnicas\, tecnológicas y musicales en conservatorios superiores públicos. | https://admision.educacion.gob.ec/
+URL:https://admision.educacion.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:c13d71dc3bd254a0@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Gala de Año Nuevo: “Viena en Guayaquil 2027” — Orquesta Sinfónica de Guayaquil
+LOCATION:Teatro Principal del Centro de Arte\, Vía a la Costa · Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | 19:00 | $10 – $15 | Concierto tradicional de Año Nuevo con valses\, polkas y arias de opereta de la familia Strauss\, bajo la dirección del maestro Íñigo Pirfano y la solista Viviana Rodríguez. | https://osg.gob.ec/
+URL:https://osg.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:10adf8bf98a0438b@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ballet “El Cascanueces” con música en vivo — Orquesta Sinfónica Nacional
+LOCATION:Sala de Conciertos de la Casa de la Música · Quito
+DESCRIPTION:Orquesta Sinfónica Nacional del Ecuador (OSNE) | 19:30 (Sáb 18:30) | $35 general | La OSNE acompaña en vivo al Quito Ballet & Dance Company bajo la dirección musical del maestro Davit Harutyunyan. | https://www.casadelamusica.ec/
+URL:https://www.casadelamusica.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:79a5f90722c6eb4c@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Concierto “Navidad que abraza” — Orquesta Sinfónica de Loja y Coro Polifonar
+LOCATION:Iglesia La Catedral de Loja · Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | 19:00 | Entrada libre | Concierto navideño bajo la batuta del maestro Víctor Hugo López junto al Coro Polifonar y solistas invitados. | https://sinfonicadeloja.gob.ec/
+URL:https://sinfonicadeloja.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:beb1e776c95cd968@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261219
+SUMMARY:Conciertos Navideños Oficiales — Orquesta Sinfónica de Cuenca
+LOCATION:Iglesia de La Merced / Teatro Universidad Politécnica Salesiana · Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | 20:00 | Entrada libre | Conciertos navideños junto a los coros infantil y juvenil del Conservatorio José María Rodríguez\, bajo la dirección de Andrea Vela. | https://sinfonicacuenca.gob.ec/
+URL:https://sinfonicacuenca.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:332da7bfe60f7e14@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Kapak Raymi Infantil y Ceremonia Ancestral — Museo Pumapungo
+LOCATION:Parque Arqueológico Pumapungo\, Calle Larga y Huayna Cápac · Cuenca
+DESCRIPTION:Museo y Parque Arqueológico Pumapungo | 09:30 / 11:30 | Entrada libre | Celebración del solsticio andino orientada a niñas\, niños y ciudadanía en el parque arqueológico. | https://www.culturaypatrimonio.gob.ec/
+URL:https://www.culturaypatrimonio.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:7107bdbd87b81316@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Concierto “Navidad para todos” — Fundación Orquesta Sinfónica Juvenil (FOSJE)
+LOCATION:Teatro Bolívar\, Centro Histórico · Quito
+DESCRIPTION:Fundación Orquesta Sinfónica Juvenil del Ecuador (FOSJE) | Por confirmar | Ticketshow | Concierto familiar de gran formato de la FOSJE con coros\, solistas y artistas invitados en el Teatro Bolívar. | https://fosje.org/
+URL:https://fosje.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:d3c48896e17fa510@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:“Una noche de cumbia y salsa sinfónica” — OSNE
+LOCATION:Centro Cultural Álvaro Manzano / Quito · Quito
+DESCRIPTION:Orquesta Sinfónica Nacional del Ecuador (OSNE) | 19:30 | Entrada libre | Concierto especial de aniversario de la Orquesta Sinfónica Nacional del Ecuador. | https://sinfonicanacional.gob.ec/
+URL:https://sinfonicanacional.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:b00d2d56d0e166d2@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261228
+SUMMARY:Museo Nacional del Ecuador (MuNa): Salas permanentes y muestras temporales
+LOCATION:Sede CCE\, Av. Patria y Av. 6 de Diciembre · Quito
+DESCRIPTION:Museo Nacional del Ecuador — Ministerio de Cultura | Mar–Sáb 10:00–17:00 · Dom 10:00–16:00 | Entrada libre | Recorridos abiertos esta semana por las salas de sociedades originarias\, arte colonial\, republicano\, moderno y contemporáneo. | https://museonacional.gob.ec/
+URL:https://museonacional.gob.ec/
+END:VEVENT
+BEGIN:VEVENT
+UID:b598b79817968c53@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto
+LOCATION:Plaza del Teatro\, Centro Histórico · Quito
+DESCRIPTION:Teatro Nacional Sucre | 19:30 | Entrada libre hasta llenar aforo | Repertorio sinfónico ecuatoriano y latinoamericano de fin de año en la sala principal del Teatro Sucre. | https://teatrosucre.com/
+URL:https://teatrosucre.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:37f2685d5eb34ecb@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251216
+DTEND;VALUE=DATE:20251217
+SUMMARY:Por convenio UArtes – Fasinarm\, en MZ14 hubo danza y un “Nacimiento viviente”\; obras las dirigió la graduada Karol Viera
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | Por el convenio de cooperación interinstitucional existente entre la Fundación de Asistencia Psicopedagógica para Niños\, Adolescentes y Adultos con Discapacidad Intelectual (Fasinarm) y la Universidad de las Artes\, en la Plaza Pública del MZ14 Centro de Produc | http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-presentaron-obras-de-danza-y-un-nacimiento-viviente-las-dirigio-la-graduada-karol-viera/
+URL:http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-presentaron-obras-de-danza-y-un-nacimiento-viviente-las-dirigio-la-graduada-karol-viera/
+END:VEVENT
+BEGIN:VEVENT
+UID:00124e47050cb551@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251125
+DTEND;VALUE=DATE:20251126
+SUMMARY:UA Festival Cole se inspiró en Guayaquil y su Ruta Centro\; final y premiación desataron emociones en la calle Panamá
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | Las unidades educativas Liceo Cristiano de Guayaquil\, Ezra Taft Benson y San José de la Beneficencia de Señoras fueron los planteles que ocuparon el primer lugar de las categorías Artes Musicales\, Artes Visuales y Artes Literarias\, respectivamente\, del UA Fest | http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su-ruta-centro-final-y-premiacion-desataron-emociones-en-la-calle-panama/
+URL:http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su-ruta-centro-final-y-premiacion-desataron-emociones-en-la-calle-panama/
+END:VEVENT
+BEGIN:VEVENT
+UID:7507380ea6d6e6c2@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:UArtes y CDH mantienen un convenio de cooperación y en ese marco se realizó en el MZ14 el cierre de “Aulas Abiertas”
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | En la Plaza Pública del MZ14 Centro de Producción e Innovación de la Universidad de las Artes\, el Comité Permanente por la Defensa de los Derechos Humanos (CDH) realizó el cierre de “Aulas Abiertas para la Educación Popular: Juventud y tambores”\, del proyecto  | http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-y-en-ese-marco-se-realizo-en-el-mz14-el-cierre-de-aulas-abiertas-para-la-educacion-popular/
+URL:http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-y-en-ese-marco-se-realizo-en-el-mz14-el-cierre-de-aulas-abiertas-para-la-educacion-popular/
+END:VEVENT
+BEGIN:VEVENT
+UID:9604d6c4eac7ee68@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:Festival de Salsa que organizó la UArtes para Ruta Centro se tomó la calle Panamá
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | Desde la avenida 9 de Octubre\, varias cuadras de la calle Panamá fueron tomadas por los miles de ciudadanos que acudieron al Festival de Salsa organizado por la Universidad de las Artes en el marco de la Ruta Centro\, iniciativa que lleva adelante el Municipio  | http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-marco-de-la-ruta-centro-se-tomo-la-calle-panama/
+URL:http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-marco-de-la-ruta-centro-se-tomo-la-calle-panama/
+END:VEVENT
+BEGIN:VEVENT
+UID:7996a6cd9b00c571@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:Muestra “Extramuros. Brincar barreras… Abrir caminos” recoge la memoria social y colectiva de comunidades quiteñas
+LOCATION:Quito
+DESCRIPTION:MZ14 Centro de Producción UArtes | Desarrollar procesos de memoria social y colectiva en diversas comunidades del Distrito Metropolitano de Quito\, a través de procesos de educación artística y mediación cultural\, es el objetivo del proyecto Extramuros del cual se inauguró una muestra en el marc | http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quitenas-documentada-en-la-muestra-extramuros-brincar-barreras-abrir-caminos/
+URL:http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quitenas-documentada-en-la-muestra-extramuros-brincar-barreras-abrir-caminos/
+END:VEVENT
+BEGIN:VEVENT
+UID:66fd1e05894cac2d@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20250911
+DTEND;VALUE=DATE:20250912
+SUMMARY:Segundo día de jornada interuniversitaria\, en la Plaza Pública\; hubo presentación de proyectos\, muestra y evento sonoro
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | La Plaza Pública del MZ14 Centro de Producción e Innovación UArtes fue sede\, en su segundo día\, de la I Jornada Interuniversitaria de Divulgación de Proyectos de Investigación y Vinculación con la Sociedad. Nuestra institución participó en la iniciativa con Ca | http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-plaza-publica-se-presentaron-proyectos-muestra-y-evento-sonoro/
+URL:http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-plaza-publica-se-presentaron-proyectos-muestra-y-evento-sonoro/
+END:VEVENT
+BEGIN:VEVENT
+UID:0118d914887c0034@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20250911
+DTEND;VALUE=DATE:20250912
+SUMMARY:BIENALSUR 2025 inauguró dos muestras en la UArtes\, una de las sedes en Ecuador del evento cultural que recorre el mundo
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | El diálogo que nuestra vicerrectora académica\, doctora Olga López\, mantuvo con la curadora\, investigadora y docente argentina\, Clarisa Appendino\, dio inicio a los actos de apertura de dos exposiciones que\, en el marco de BIENALSUR 2025\, tienen lugar en la Univ | http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/
+URL:http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/
+END:VEVENT
+BEGIN:VEVENT
+UID:25b242d92642cff4@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:“Fantasmas en la máquina”\, muestra de procesos de los estudiantes de la Maestría en Artes Visuales y Nuevos Medios
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | Muestra colectiva que emerge desde la intervención del espacio La Rotativa del histórico edificio El Telégrafo en Guayaquil\, sitio cargado de memoria industrial\, mediática y política. Lo señala el docente Gonzalo Vargas en el texto de sala de «Fantasmas en la  | http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-creativos-de-maestrandos-en-artes-visuales-y-nuevos-medios/
+URL:http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-creativos-de-maestrandos-en-artes-visuales-y-nuevos-medios/
+END:VEVENT
+BEGIN:VEVENT
+UID:2a2b3fbf9db5bd30@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20250603
+DTEND;VALUE=DATE:20250604
+SUMMARY:Convocatoria Institucional 2025 UArtes Ediciones – Plan de Publicaciones 2026
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | La Universidad de las Artes\, a través de UArtes Ediciones\, invita a su comunidad académica y artística a participar en la Convocatoria Institucional 2025 para la presentación de manuscritos que serán considerados para la proyección del Plan de Publicaciones 20 | http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-plan-de-publicaciones-2026/
+URL:http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-plan-de-publicaciones-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:8da220877c39d32b@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20250404
+DTEND;VALUE=DATE:20250405
+SUMMARY:En cooperación interuniversitaria con la UG\, el MZ14 UArtes desarrolló el taller “Prototipado de Mobiliario Serial”
+LOCATION:Guayaquil
+DESCRIPTION:MZ14 Centro de Producción UArtes | En el marco de la capacitación técnica que lleva adelante la Dirección de Producción del MZ14\, se realizó el taller “Prototipado de Mobiliario Serial”\, concebido para impulsar el desarrollo de habilidades prácticas\, fomentar la colaboración\, impactar positivam | http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz14-uartes-desarrollo-el-taller-prototipado-de-mobiliario-serial/
+URL:http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz14-uartes-desarrollo-el-taller-prototipado-de-mobiliario-serial/
+END:VEVENT
+BEGIN:VEVENT
+UID:da0fc83acfb873f2@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Episodio 10 de Chill & Bach: Igor Stravinsky
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil presenta un nuevo episodio de Chill & Bach\, el podcast que acerca la música clásica al público a través de conversaciones amenas y grandes historias. En esta décima entrega\, el maestro Íñigo Pirfano junto a Carla Lara nos inv | https://osg.gob.ec/2026/07/03/episodio-10-de-chill-bach-igor-stravinsky/
+URL:https://osg.gob.ec/2026/07/03/episodio-10-de-chill-bach-igor-stravinsky/
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac5076eba832ed6@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Convocatoria Audiciones – Viola
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil abre convocatoria para músicos interesados en formar parte de nuestra planta orquestal\, para el cargo de Instrumentista Asistente de Principal – Violas\, bajo la modalidad de Contrato de Servicios Civil. Las postulaciones esta | https://osg.gob.ec/2026/07/03/convocatoria-audiciones-viola/
+URL:https://osg.gob.ec/2026/07/03/convocatoria-audiciones-viola/
+END:VEVENT
+BEGIN:VEVENT
+UID:66b0f4b6ddf5549d@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:Rendición de Cuentas 2025
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | CONFORMACIÓN DEL EQUIPO CRONOGRAMA DE RENDICIÓN DE CUENTAS 2025 METODOLOGÍA PARA PROCESO DE RENDICIÓN DE CUENTAS Elaboración del Informe de Rendición de Cuentas La rendición de cuentas es un proceso mediante el cual quienes toman decisiones sobre la gestión de | https://osg.gob.ec/2026/03/24/rendicion-de-cuentas-2025/
+URL:https://osg.gob.ec/2026/03/24/rendicion-de-cuentas-2025/
+END:VEVENT
+BEGIN:VEVENT
+UID:b81f7b1397a999a6@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:Inteligencia musical de Chill&Bach
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Ya está disponible el episodio 6 de Chill&Bach\, en esta nueva entrega del podcast de la Orquesta Sinfónica de Guayaquil\, el maestro Íñigo Pirfano nos invita a explorar la idea de la inteligencia musical y a plantearnos una pregunta fascinante: ¿nos hace la mús | https://osg.gob.ec/2026/03/12/inteligencia-musical-de-chillbach/
+URL:https://osg.gob.ec/2026/03/12/inteligencia-musical-de-chillbach/
+END:VEVENT
+BEGIN:VEVENT
+UID:d7814671db7158f0@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:Ecuador busca a sus próximos representantes para la Orquesta Juvenil Iberoamericana 2026
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Jóvenes músicos ecuatorianos\, de entre 18 y 26 años\, podrán postular para integrar este prestigioso ensamble internacional que se reunirá en Colombia en julio de 2026. El Instituto de Fomento a las Artes\, Innovación y Creatividades (IFAIC)\, en su calidad de re | https://osg.gob.ec/2026/03/10/ecuador-busca-a-sus-proximos-representantes-para-la-orquesta-juvenil-iberoamericana-2026/
+URL:https://osg.gob.ec/2026/03/10/ecuador-busca-a-sus-proximos-representantes-para-la-orquesta-juvenil-iberoamericana-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:fa63a70c654c612d@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:Episodio 5 de Chill&Bach | Música contra la barbarie
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Está disponible el episodio 5 de Chill&Bach\, el podcast de la Orquesta Sinfónica de Guayaquil\, un espacio para escuchar\, aprender y disfrutar de la música clásica desde una mirada cercana y actual. En esta entrega\, el maestro Íñigo Pirfano nos guía por la vida | https://osg.gob.ec/2026/02/04/episodio-5-de-chillbach-musica-contra-la-barbarie/
+URL:https://osg.gob.ec/2026/02/04/episodio-5-de-chillbach-musica-contra-la-barbarie/
+END:VEVENT
+BEGIN:VEVENT
+UID:3231c155e756fc02@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260203
+DTEND;VALUE=DATE:20260204
+SUMMARY:Gala de Año Nuevo 2026\, nuevo álbum de la Orquesta Sinfónica de Guayaquil
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | La Orquesta Sinfónica de Guayaquil presenta su primer álbum del año\, ya disponible en las principales plataformas de distribución musical como Apple Music\, Spotify y YouTube Music. Este lanzamiento reúne una exquisita selección de valses\, polkas y marchas\, ins | https://osg.gob.ec/2026/02/03/gala-de-ano-nuevo-2026-nuevo-album-de-la-orquesta-sinfonica-de-guayaquil/
+URL:https://osg.gob.ec/2026/02/03/gala-de-ano-nuevo-2026-nuevo-album-de-la-orquesta-sinfonica-de-guayaquil/
+END:VEVENT
+BEGIN:VEVENT
+UID:1d06427fb07e022b@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:PLAN ANUAL DE CONTRATACIÓN (PAC) 2026
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Con el fin de dar cumplimiento a las disposiciones del SERCOP y la Ley de Transparencia se hace público el PAC 2026 y la Resolución Administrativa de aprobación del PAC. Dar Clic a los enlaces para visualizar los documentos: PAC 2026 Resolución Administrativa  | https://osg.gob.ec/2026/01/15/plan-anual-de-contratacion-pac-2026/
+URL:https://osg.gob.ec/2026/01/15/plan-anual-de-contratacion-pac-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:59989e4b0f8aaa56@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:PLAN OPERATIVO ANUAL (POA) 2026
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | Con el fin de dar cumplimiento a las disposiciones la LEY ORGÁNICA DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA el POA 2026 y la Resolución Administrativa de aprobación del POA. Dar Clic a los enlaces para visualizar los documentos: POA 2026 Resolución A | https://osg.gob.ec/2026/01/15/plan-operativo-anual-poa-2026/
+URL:https://osg.gob.ec/2026/01/15/plan-operativo-anual-poa-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e9df7d990c2dc1e@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:📢CONVOCATORIA IBERORQUESTAS ABIERTA: Galardón Jóvenes Intérpretes
+LOCATION:Guayaquil
+DESCRIPTION:Orquesta Sinfónica de Guayaquil (OSG) | El IFAIC busca músicos jóvenes y adolescentes. Premios: Hasta 1.000€ por categoría Participan: Intérpretes (12-22 años) Límite: Lunes 26 de enero. Formulario Galardón Jóvenes Intérpretes: https://forms.gle/Ph5cJtenVUK5e5kj6 Consulta bases e información para po | https://osg.gob.ec/2026/01/14/%f0%9f%93%a2convocatoria-iberorquestas-abierta-galardon-jovenes-interpretes/
+URL:https://osg.gob.ec/2026/01/14/%f0%9f%93%a2convocatoria-iberorquestas-abierta-galardon-jovenes-interpretes/
+END:VEVENT
+BEGIN:VEVENT
+UID:819bb51d032eadf5@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:Concierto Clausura Seminario Dirección Orquestal
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Concierto Clausura Seminario Dirección Orquestal | https://www.sinfonicacuenca.gob.ec/osc/2026/09/03/concierto-clausura-seminario-direccion-orquestal/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/09/03/concierto-clausura-seminario-direccion-orquestal/
+END:VEVENT
+BEGIN:VEVENT
+UID:92420671c59eedf3@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:La novena sinfonía de Beethoven con coros y solistas
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-7/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-7/
+END:VEVENT
+BEGIN:VEVENT
+UID:137d0793a42d238c@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:LO TOME PRESTADO Verónica Tola
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-6/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca9fecba6685b993@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Concierto aniversario 54
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5-copy/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:48aa7ec769efb9a1@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (jueves)
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2effb60d4f9e82e9@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (viernes)
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-4/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:03ed90e94431fa17@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:CONCIERTO DE CLAUSURA DE LA II EDICIÓN DEL SEMINARIO DE DIRECCIÓN ORQUESTAL
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3-copy/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3181fdb1a9b0675@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:Elige Crear Cuenca
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f6cdba3cd48b08b@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:PASILLLO ECUATORIANO SINFÓNICO
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy-copy/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:445b9158c67b9d09@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:2026 II Temporada Beethoven y Thaikovsky
+LOCATION:Cuenca
+DESCRIPTION:Orquesta Sinfónica de Cuenca (OSC) | Programa de mano DOWNLOAD | https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy/
+URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-3-copy-copy-2-copy/
+END:VEVENT
+BEGIN:VEVENT
+UID:d1d07e81fc154ab4@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251202
+DTEND;VALUE=DATE:20251203
+SUMMARY:Agenda de actividades. Diciembre 2025
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja presenta… | https://sinfonicadeloja.gob.ec/agenda-de-actividades-diciembre-2025/
+URL:https://sinfonicadeloja.gob.ec/agenda-de-actividades-diciembre-2025/
+END:VEVENT
+BEGIN:VEVENT
+UID:7604ff19cfb8bf01@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251027
+DTEND;VALUE=DATE:20251028
+SUMMARY:Metodología y resolución para la preselección de Director/a titular de la Orquesta Sinfónica de Loja
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En cumplimiento del Reglamento para la… | https://sinfonicadeloja.gob.ec/metodologia-y-resolucion-para-la-preseleccion-de-director-a-titular-de-la-orquesta-sinfonica-de-loja/
+URL:https://sinfonicadeloja.gob.ec/metodologia-y-resolucion-para-la-preseleccion-de-director-a-titular-de-la-orquesta-sinfonica-de-loja/
+END:VEVENT
+BEGIN:VEVENT
+UID:4e67af4d594900bd@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20251017
+DTEND;VALUE=DATE:20251018
+SUMMARY:CONVOCATORIA A AUDICIONES
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En su compromiso continuo con la… | https://sinfonicadeloja.gob.ec/convocatoria-a-audiciones/
+URL:https://sinfonicadeloja.gob.ec/convocatoria-a-audiciones/
+END:VEVENT
+BEGIN:VEVENT
+UID:94792b0955d34140@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:Concierto de Semana Santa
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | En estos días de recogimiento\, la… | https://sinfonicadeloja.gob.ec/concierto-de-semana-santa/
+URL:https://sinfonicadeloja.gob.ec/concierto-de-semana-santa/
+END:VEVENT
+BEGIN:VEVENT
+UID:093365d389bc16d0@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220411
+DTEND;VALUE=DATE:20220412
+SUMMARY:OSL presentó a su Director Titular\, Maestro Iñigo Pirfano
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | El maestro español Iñigo Pirfano\, flamante… | https://sinfonicadeloja.gob.ec/osl-presento-a-su-director-titular-maestro-inigo-pirfano/
+URL:https://sinfonicadeloja.gob.ec/osl-presento-a-su-director-titular-maestro-inigo-pirfano/
+END:VEVENT
+BEGIN:VEVENT
+UID:03daa1711025158e@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220322
+DTEND;VALUE=DATE:20220323
+SUMMARY:Director coreano ofrece concierto con la Orquesta Sinfónica de Loja
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | Se trata del Maestro JongWhi Vakh\,… | https://sinfonicadeloja.gob.ec/director-coreano-ofrece-concierto-con-la-orquesta-sinfonica-de-loja/
+URL:https://sinfonicadeloja.gob.ec/director-coreano-ofrece-concierto-con-la-orquesta-sinfonica-de-loja/
+END:VEVENT
+BEGIN:VEVENT
+UID:939bf73c714c8607@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220316
+DTEND;VALUE=DATE:20220317
+SUMMARY:Maestro Augusto Carrión\, toma la batuta de la Sinfónica de Loja como director invitado
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | Por segunda ocasión\, el maestro lojano… | https://sinfonicadeloja.gob.ec/maestro-augusto-carrion-toma-la-batuta-de-la-sinfonica-de-loja-como-director-invitado/
+URL:https://sinfonicadeloja.gob.ec/maestro-augusto-carrion-toma-la-batuta-de-la-sinfonica-de-loja-como-director-invitado/
+END:VEVENT
+BEGIN:VEVENT
+UID:c559c0c16d58aa3f@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220223
+DTEND;VALUE=DATE:20220224
+SUMMARY:DÉBORA\, otra mirada a la novela de Pablo Palacio
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja se… | https://sinfonicadeloja.gob.ec/debora-otra-mirada-a-la-novela-de-pablo-palacio/
+URL:https://sinfonicadeloja.gob.ec/debora-otra-mirada-a-la-novela-de-pablo-palacio/
+END:VEVENT
+BEGIN:VEVENT
+UID:45505f27dde140bb@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220208
+DTEND;VALUE=DATE:20220209
+SUMMARY:SERENATA\, II CONCIERTO DE TEMPORADA DE LA ORQUESTA SINFÓNICA DE LOJA
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | La Orquesta Sinfónica de Loja en… | https://sinfonicadeloja.gob.ec/serenata-ii-concierto-de-temporada-de-la-orquesta-sinfonica-de-loja/
+URL:https://sinfonicadeloja.gob.ec/serenata-ii-concierto-de-temporada-de-la-orquesta-sinfonica-de-loja/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd01f74a7eee154d@musicantesec.com
+DTSTAMP:20261222T043250Z
+DTSTART;VALUE=DATE:20220204
+DTEND;VALUE=DATE:20220205
+SUMMARY:CONCIERTO DE INICIO DE LA I TEMPORADA 2022
+LOCATION:Loja
+DESCRIPTION:Orquesta Sinfónica de Loja (OSL) | El Teatro Universitario Bolívar será el… | https://sinfonicadeloja.gob.ec/218197/
+URL:https://sinfonicadeloja.gob.ec/218197/
+END:VEVENT
+END:VCALENDAR
