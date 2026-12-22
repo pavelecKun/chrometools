@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Modo Enfocado (Musicantes)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #047857;
+      --border: rgba(24, 24, 27, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 24px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(4, 120, 87, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(4, 120, 87, 0.1);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Musicantes Ecuador · Chrome Web Store</span>
+    <h1>Política de Privacidad — Modo Enfocado</h1>
+    <p><strong>Última actualización:</strong> 22 de diciembre de 2026</p>
+
+    <p>
+      <strong>Modo Enfocado</strong> es una extensión gratuita desarrollada por
+      <strong>Musicantes Ecuador</strong> para ofrecer lectura limpia y sin distracciones, enfoque de líneas,
+      lectura en voz alta con voces neuronales, fuente para dislexia (<em>OpenDyslexic</em>), traducción integrada,
+      notas y apoyo para estudio de Escrituras.
+    </p>
+
+    <h2>1. Datos personales que NO recopilamos</h2>
+    <p>
+      La extensión <strong>no solicita cuentas de usuario</strong> y <strong>no recopila, rastrea, vende ni comparte</strong> datos
+      personales, historial de navegación, ubicación, cookies de seguimiento ni identificadores publicitarios.
+      Todo el procesamiento de lectura ocurre directamente en tu navegador.
+    </p>
+
+    <h2>2. Almacenamiento local en tu navegador</h2>
+    <p>
+      Todas tus preferencias y apuntes se guardan exclusivamente de forma local en tu dispositivo mediante
+      <code>chrome.storage</code>:
+    </p>
+    <ul>
+      <li>Preferencias visuales y de accesibilidad (tema Claro, Sepia, Oscuro o Noche, tipografía <em>OpenDyslexic</em>, tamaño de texto, interlineado y regla de enfoque).</li>
+      <li>Subrayados, notas personales, biblioteca guardada y reglas de activación automática por dominio configuradas por ti.</li>
+      <li>Configuración de voz y velocidad de lectura en voz alta.</li>
+    </ul>
+
+    <h2>3. Permisos y conexiones de red bajo demanda</h2>
+    <ul>
+      <li><strong>Lectura en la pestaña activa (<code>activeTab</code>, <code>scripting</code>, <code>contextMenus</code>):</strong> solo accede al contenido de la página cuando activas Modo Enfocado (con clic, <code>Alt+R</code> o menú contextual) o en dominios que hayas autorizado mediante <code>optional_host_permissions</code>.</li>
+      <li><strong>Exportación local (<code>downloads</code>):</strong> solo se utiliza cuando decides descargar tus artículos, subrayados o notas en Markdown o JSON.</li>
+      <li><strong>Lectura en voz alta (<code>*.tts.speech.microsoft.com</code>, <code>texttospeech.googleapis.com</code>):</strong> únicamente envía el fragmento de texto que solicitas escuchar para generar el audio de voz neuronal.</li>
+      <li><strong>Traducción integrada (<code>translate.googleapis.com</code>, <code>api.mymemory.translated.net</code>):</strong> solo se consulta cuando activas la traducción de un texto o párrafo.</li>
+      <li><strong>Estudio de capítulos contiguos (<code>*.churchofjesuschrist.org</code>):</strong> solo se consulta cuando navegas en ese dominio para cargar el capítulo siguiente o referencias de estudio dentro del lector.</li>
+    </ul>
+
+    <h2>4. Contacto</h2>
+    <p>
+      Para consultas sobre privacidad o soporte de <strong>Modo Enfocado</strong>, escríbenos a
+      <a href="mailto:info@musicantesec.com">info@musicantesec.com</a> o visita
+      <a href="https://www.musicantesec.com" target="_blank" rel="noopener noreferrer">musicantesec.com</a>.
+    </p>
+
+    <footer>
+      Musicantes Ecuador · Guayaquil, Ecuador
+    </footer>
+  </main>
+</body>
+</html>
