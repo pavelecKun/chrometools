@@ -563,7 +563,13 @@ chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
   if (msg?.action === 'fetch-url' && typeof msg.url === 'string') {
     (async () => {
       try {
-        const res = await fetch(msg.url);
+        const parsed = new URL(msg.url);
+        const isAllowedHost = /(?:^|\.)churchofjesuschrist\.org$/i.test(parsed.hostname);
+        if (parsed.protocol !== 'https:' || !isAllowedHost) {
+          sendResponse({ ok: false, error: 'Origen no permitido' });
+          return;
+        }
+        const res = await fetch(parsed.toString());
         if (!res.ok) {
           sendResponse({ ok: false, status: res.status });
           return;

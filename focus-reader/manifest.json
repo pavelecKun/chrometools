@@ -2,13 +2,17 @@
   "manifest_version": 3,
   "name": "Modo Enfocado",
   "version": "1.0.0",
-  "description": "Modo Enfocado sin distracciones para leer páginas web limpias, con enfoque de líneas estilo Lector Inmersivo y motores de lectura de Microsoft.",
+  "description": "Lector sin distracciones con enfoque de líneas, lectura en voz alta con voces neuronales, traducción integrada y notas.",
   "permissions": [
     "activeTab",
     "scripting",
     "storage",
     "contextMenus",
     "downloads"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
   ],
   "host_permissions": [
     "https://*.tts.speech.microsoft.com/*",

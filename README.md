@@ -27,7 +27,7 @@
     </td>
     <td>
       <strong>Modo Enfocado</strong> (<code>focus-reader/</code>) — <code>v1.0.0</code> · Atajo: <code>Alt+R</code><br />
-      Lector limpio y sin distracciones con enfoque de líneas, lectura en voz alta (Microsoft TTS / Google TTS) y traducción integrada.
+      Lector limpio y sin distracciones con enfoque de líneas, lector automático, fuente para dislexia (<em>OpenDyslexic</em>), lectura en voz alta con voces neuronales, traducción integrada, notas y soporte optimizado para estudio LDS (<code>churchofjesuschrist.org</code>).
     </td>
   </tr>
   <tr>

@@ -467,7 +467,7 @@
               <input type="color" id="customAccent" value="#1d4ed8" />
             </div>
           </div>
-          <div id="customContrastInfo" class="hint"></div>
+          <div id="customContrastInfo" class="hint" role="status" aria-live="polite"></div>
         </div>
 
         <div class="field">
@@ -489,9 +489,17 @@
           </select>
         </div>
 
+        <div class="field">
+          <label for="playerStyle">Estilo de reproductor</label>
+          <select id="playerStyle">
+            <option value="classic">Clásico (Dock compacto)</option>
+            <option value="waveform-card">Waveform Card (con portada)</option>
+          </select>
+        </div>
+
         <div class="field field-full">
           <label for="libreTranslateUrl">URL de LibreTranslate (opcional, si usas servidor propio)</label>
-          <input type="text" id="libreTranslateUrl" placeholder="https://libretranslate.com/translate" />
+          <input type="text" id="libreTranslateUrl" name="libreTranslateUrl" autocomplete="off" placeholder="https://libretranslate.com/translate" />
         </div>
 
         <div class="field field-full checkbox-group">
@@ -567,12 +575,12 @@
       <div class="fields-grid">
         <div class="field">
           <label for="azureKey">Subscription Key</label>
-          <input type="password" id="azureKey" placeholder="Clave de Azure Speech" />
+          <input type="password" id="azureKey" name="azureKey" autocomplete="off" placeholder="Clave de Azure Speech" />
         </div>
 
         <div class="field">
           <label for="azureRegion">Región</label>
-          <input type="text" id="azureRegion" placeholder="eastus" />
+          <input type="text" id="azureRegion" name="azureRegion" autocomplete="off" placeholder="eastus" />
           <div class="hint">Ejemplos: <code>eastus</code>, <code>westus2</code>, <code>westeurope</code>, <code>brazilsouth</code></div>
         </div>
 
@@ -605,7 +613,7 @@
       <div class="fields-grid">
         <div class="field">
           <label for="googleKey">Google Cloud API Key</label>
-          <input type="password" id="googleKey" placeholder="AIza..." />
+          <input type="password" id="googleKey" name="googleKey" autocomplete="off" placeholder="AIza..." />
         </div>
 
         <div class="field">
@@ -635,12 +643,12 @@
       <div class="fields-grid">
         <div class="field field-full">
           <div class="inline-row">
-            <select id="ruleType" class="rule-type-select">
+            <select id="ruleType" class="rule-type-select" aria-label="Tipo de regla de auto-ejecución">
               <option value="domain">Dominio exacto</option>
               <option value="contains">URL contiene</option>
               <option value="startsWith">URL empieza con</option>
             </select>
-            <input type="text" id="rulePattern" placeholder="medium.com" />
+            <input type="text" id="rulePattern" name="rulePattern" autocomplete="off" aria-label="Patrón de URL o dominio" placeholder="medium.com" />
             <button id="addRule" class="btn">Agregar</button>
           </div>
           <div id="rulesList" class="list-stack"></div>
@@ -651,13 +659,13 @@
       <p class="section-desc">Estilos CSS aplicados dentro del lector</p>
       <div class="fields-grid">
         <div class="field field-full">
-          <textarea id="customCss" rows="5" class="code-area" placeholder=".fr-article p { text-align: justify; }"></textarea>
+          <textarea id="customCss" rows="5" class="code-area" aria-label="CSS personalizado del lector" placeholder=".fr-article p { text-align: justify; }"></textarea>
         </div>
       </div>
     </section>
 
     <div class="card save-bar">
-      <span id="status" class="status"></span>
+      <span id="status" class="status" role="status" aria-live="polite"></span>
       <button id="save" class="btn btn-primary">Guardar cambios</button>
     </div>
 

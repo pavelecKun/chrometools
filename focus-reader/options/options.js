@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const fields = ['theme', 'font', 'textAlign', 'customBg', 'customText', 'customAccent', 'translateProvider', 'libreTranslateUrl', 'azureKey', 'azureRegion', 'azureVoice', 'googleKey', 'googleVoice', 'customCss', 'searchHighlightStyle'];
+  const fields = ['theme', 'font', 'textAlign', 'playerStyle', 'customBg', 'customText', 'customAccent', 'translateProvider', 'libreTranslateUrl', 'azureKey', 'azureRegion', 'azureVoice', 'googleKey', 'googleVoice', 'customCss', 'searchHighlightStyle'];
   const statusEl = document.getElementById('status');
   const rulesListEl = document.getElementById('rulesList');
   const savedListEl = document.getElementById('savedArticlesList');
@@ -46,6 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
       theme: 'light',
       font: 'sans',
       textAlign: 'left',
+      playerStyle: 'classic',
       customBg: '#fcfcfa',
       customText: '#18181b',
       customAccent: '#1d4ed8',
@@ -132,7 +133,14 @@ document.addEventListener('DOMContentLoaded', () => {
     autoRunRules.forEach((r, idx) => {
       const row = document.createElement('div');
       row.className = 'list-row';
-      row.innerHTML = `<span><strong>${labels[r.type] || r.type}:</strong> <code>${r.pattern}</code></span>`;
+      const labelSpan = document.createElement('span');
+      const strong = document.createElement('strong');
+      strong.textContent = `${labels[r.type] || r.type}: `;
+      const code = document.createElement('code');
+      code.textContent = r.pattern || '';
+      labelSpan.appendChild(strong);
+      labelSpan.appendChild(code);
+      row.appendChild(labelSpan);
       const delBtn = document.createElement('button');
       delBtn.className = 'btn btn-sm';
       delBtn.textContent = 'Eliminar';
@@ -250,11 +258,42 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  document.getElementById('addRule').addEventListener('click', () => {
+  function getOriginsForRule(type, pattern) {
+    const clean = String(pattern || '').trim();
+    if (!clean) return [];
+    if (type === 'domain') {
+      const host = clean.replace(/^https?:\/\//i, '').replace(/\/.*$/, '').replace(/^\*\./, '');
+      if (!host) return [];
+      return [`https://${host}/*`, `https://*.${host}/*`, `http://${host}/*`, `http://*.${host}/*`];
+    }
+    if (type === 'startsWith') {
+      try {
+        const u = new URL(clean);
+        return [`${u.origin}/*`];
+      } catch (_) {
+        return ['https://*/*', 'http://*/*'];
+      }
+    }
+    return ['https://*/*', 'http://*/*'];
+  }
+
+  document.getElementById('addRule').addEventListener('click', async () => {
     const type = document.getElementById('ruleType').value;
     const patternInput = document.getElementById('rulePattern');
     const pattern = patternInput.value.trim();
     if (!pattern) return;
+    if (chrome.permissions?.request) {
+      const origins = getOriginsForRule(type, pattern);
+      if (origins.length > 0) {
+        try {
+          const granted = await chrome.permissions.request({ origins });
+          if (!granted) {
+            showStatus('Permiso de sitio denegado: la regla no podrá ejecutarse automáticamente', true);
+            return;
+          }
+        } catch (_) {}
+      }
+    }
     autoRunRules.push({ id: Date.now(), type, pattern });
     chrome.storage.sync.set({ autoRunRules }, () => {
       patternInput.value = '';

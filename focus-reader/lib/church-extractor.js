@@ -802,18 +802,19 @@
 
   function extractReferences(doc) {
     const sourceDoc = doc || document;
-    const items = sourceDoc.querySelectorAll('footer.notes ol > li, footer.notes ul > li, .notes ol > li, .notes ul > li, [data-type="notes"] li');
+    const items = sourceDoc.querySelectorAll(
+      'footer.notes ol > li, footer.notes ul > li, footer.inlineFootnotes ol > li, footer.inlineFootnotes ul > li, .notes ol > li, .notes ul > li, ul[class*="footnotes"] > li, ol[class*="footnotes"] > li, [data-type="notes"] li'
+    );
     const references = [];
     const seenIds = new Set();
 
     for (let idx = 0; idx < items.length; idx++) {
       const li = items[idx];
-      const id = li.id || ('note' + (idx + 1));
-      if (seenIds.has(id)) continue;
-      seenIds.add(id);
-
       const rawMarker = li.getAttribute('data-marker') || li.getAttribute('data-full-marker') || String(idx + 1);
       const marker = rawMarker.replace(/\.$/, '').trim();
+      const id = li.id || ('note' + (/^\d+$/.test(marker) ? marker : (idx + 1)));
+      if (seenIds.has(id)) continue;
+      seenIds.add(id);
 
       const container = sourceDoc.createElement('div');
       const paragraphs = li.querySelectorAll('p');

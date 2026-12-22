@@ -12,6 +12,7 @@
   const STICKY_STORAGE_KEY = 'fr_sticky_notes';
   const FAVORITE_REFS_STORAGE_KEY = 'fr_favorite_refs';
   const BIBLIOGRAPHY_STORAGE_KEY = 'fr_bibliography';
+  const TAGGED_HIGHLIGHTS_KEY = 'fr_tagged_highlights';
   const STICKY_COLORS = ['yellow', 'green', 'blue', 'pink', 'purple', 'neutral'];
   const STICKY_COLOR_DOTS = {
     yellow: '#facc15',
@@ -62,6 +63,7 @@
     ttsEngine: 'webspeech', // 'webspeech' | 'azure' | 'google'
     ttsRate: 1.0,
     ttsVoice: '',
+    playerStyle: 'classic', // 'classic' | 'waveform-card'
     azureKey: '',
     azureRegion: 'eastus',
     azureVoice: 'es-CO-SalomeNeural',
@@ -125,6 +127,8 @@
   let stickyArticleEl = null;
   let notesDrawerTab = 'page';
   let notesSearchQuery = '';
+  let activeHighlightTagFilter = null;
+  let lastTaggedHighlights = {};
 
   function isContextValid() {
     try {
@@ -385,6 +389,299 @@
         resolve(false);
       }
     });
+  }
+
+  function parseHighlightTags(raw) {
+    const seen = new Set();
+    const out = [];
+    String(raw || '')
+      .split(/[,;]+/)
+      .forEach((part) => {
+        const clean = part.trim().replace(/^#+/, '').toLowerCase();
+        if (clean && !seen.has(clean)) {
+          seen.add(clean);
+          out.push(clean);
+        }
+      });
+    return out;
+  }
+
+  function loadTaggedHighlights() {
+    return new Promise((resolve) => {
+      if (!isContextValid() || !chrome?.storage?.local) {
+        resolve({});
+        return;
+      }
+      try {
+        chrome.storage.local.get({ [TAGGED_HIGHLIGHTS_KEY]: {} }, (res) => {
+          try {
+            if (!isContextValid() || chrome.runtime?.lastError || !res) {
+              resolve({});
+              return;
+            }
+            const map = res[TAGGED_HIGHLIGHTS_KEY];
+            const clean = map && typeof map === 'object' && !Array.isArray(map) ? map : {};
+            lastTaggedHighlights = clean;
+            resolve(clean);
+          } catch (_) {
+            resolve({});
+          }
+        });
+      } catch (_) {
+        resolve({});
+      }
+    });
+  }
+
+  function saveTaggedHighlights(map) {
+    return new Promise((resolve) => {
+      if (!isContextValid() || !chrome?.storage?.local) {
+        resolve(false);
+        return;
+      }
+      try {
+        const clean = map && typeof map === 'object' && !Array.isArray(map) ? map : {};
+        lastTaggedHighlights = clean;
+        chrome.storage.local.set({ [TAGGED_HIGHLIGHTS_KEY]: clean }, () => {
+          try {
+            resolve(isContextValid() && !chrome.runtime?.lastError);
+          } catch (_) {
+            resolve(false);
+          }
+        });
+      } catch (_) {
+        resolve(false);
+      }
+    });
+  }
+
+  async function upsertTaggedHighlight(noteId, { quote = '', note = '', tags = [], color = '#fef08a' } = {}) {
+    if (!noteId) return;
+    const cleanTags = Array.isArray(tags) ? parseHighlightTags(tags.join(',')) : parseHighlightTags(tags);
+    const map = await loadTaggedHighlights();
+    if (cleanTags.length === 0) {
+      if (map[noteId]) {
+        delete map[noteId];
+        await saveTaggedHighlights(map);
+      }
+      return;
+    }
+    const pageUrl = String(currentArticle?.url || window.location.href || '').split('#')[0];
+    const urlYearMatch = pageUrl.match(/\/((?:19|20)\d{2})\//);
+    const year = urlYearMatch ? urlYearMatch[1] : String(new Date().getFullYear());
+    const existing = map[noteId] || {};
+    map[noteId] = {
+      id: noteId,
+      quote: String(quote || existing.quote || '').replace(/\s+/g, ' ').trim(),
+      note: String(note ?? existing.note ?? '').trim(),
+      tags: cleanTags,
+      color: color || existing.color || '#fef08a',
+      title: String(currentArticle?.title || document.title || existing.title || 'Artículo web').trim(),
+      author: String(currentArticle?.byline || existing.author || '').trim(),
+      siteName: String(currentArticle?.siteName || existing.siteName || formatStickyDomain(pageUrl)).trim(),
+      url: pageUrl,
+      year,
+      accessedAt: existing.accessedAt || new Date().toISOString().slice(0, 10),
+      savedAt: existing.savedAt || Date.now(),
+      updatedAt: Date.now()
+    };
+    await saveTaggedHighlights(map);
+  }
+
+  async function removeTaggedHighlight(noteId) {
+    if (!noteId) return;
+    const map = await loadTaggedHighlights();
+    if (map[noteId]) {
+      delete map[noteId];
+      await saveTaggedHighlights(map);
+    }
+  }
+
+  function cleanCitationAuthor(raw) {
+    return String(raw || '')
+      .replace(/^(Por|By|De)\s+/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function formatAuthorLastFirst(rawAuthor, initialsOnly = false) {
+    const clean = cleanCitationAuthor(rawAuthor);
+    if (!clean) return '';
+    // Keep institutional names intact
+    if (/\b(Iglesia|Church|Universidad|University|Ministerio|Organización|Gobierno|Editorial|Instituto)\b/i.test(clean) || clean.split(/\s+/).length > 5) {
+      return clean;
+    }
+    const parts = clean.split(/\s+/);
+    if (parts.length === 1) return parts[0];
+    const last = parts[parts.length - 1];
+    const given = parts.slice(0, -1);
+    if (initialsOnly) {
+      const initials = given.map((p) => `${p.charAt(0).toUpperCase()}.`).join(' ');
+      return `${last}, ${initials}`;
+    }
+    return `${last}, ${given.join(' ')}`;
+  }
+
+  function formatAccessedDateLong(isoDate) {
+    const d = isoDate ? new Date(`${isoDate}T12:00:00`) : new Date();
+    if (Number.isNaN(d.getTime())) return isoDate || '';
+    const months = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+    return `${d.getDate()} de ${months[d.getMonth()]} de ${d.getFullYear()}`;
+  }
+
+  function formatAcademicCitation(entry, format = 'apa') {
+    const authorRaw = cleanCitationAuthor(entry?.author) || entry?.siteName || 'Autor desconocido';
+    const title = String(entry?.title || 'Sin título').trim();
+    const site = String(entry?.siteName || '').trim();
+    const year = String(entry?.year || new Date().getFullYear()).trim();
+    const url = String(entry?.url || '').trim();
+    const accessed = String(entry?.accessedAt || new Date().toISOString().slice(0, 10)).trim();
+
+    if (format === 'chicago') {
+      const authorChicago = formatAuthorLastFirst(authorRaw, false) || authorRaw;
+      const sitePart = site ? `${site}, ` : '';
+      const accessPart = accessed ? ` Consultado el ${formatAccessedDateLong(accessed)}.` : '';
+      return `${authorChicago}. «${title}». ${sitePart}${year}.${accessPart} ${url}`.replace(/\s+/g, ' ').trim();
+    }
+
+    if (format === 'mla') {
+      const authorMla = formatAuthorLastFirst(authorRaw, false) || authorRaw;
+      const sitePart = site ? `${site}, ` : '';
+      return `${authorMla}. "${title}." ${sitePart}${year}, ${url}.`.replace(/\s+/g, ' ').trim();
+    }
+
+    if (format === 'bibtex') {
+      const noteParts = [];
+      if (entry?.quote) noteParts.push(`Cita: "${entry.quote}"`);
+      if (entry?.note) noteParts.push(`Nota: ${entry.note}`);
+      if (Array.isArray(entry?.tags) && entry.tags.length > 0) {
+        noteParts.push(`Etiquetas: ${entry.tags.map((t) => `#${t}`).join(', ')}`);
+      }
+      const keyBase = `${toAsciiBibKey(authorRaw).slice(0, 12) || 'ref'}${year}_${toAsciiBibKey(title).slice(0, 14) || 'nota'}`;
+      const fields = [
+        `  author = {${escapeBibtexText(authorRaw)}}`,
+        `  title = {{${escapeBibtexText(title)}}}`,
+        `  year = {${escapeBibtexText(year)}}`
+      ];
+      if (site) fields.push(`  howpublished = {${escapeBibtexText(site)}}`);
+      if (url) fields.push(`  url = {${url}}`);
+      if (accessed) fields.push(`  urldate = {${escapeBibtexText(accessed)}}`);
+      if (noteParts.length > 0) fields.push(`  note = {${escapeBibtexText(noteParts.join(' | '))}}`);
+      return `@misc{${keyBase},\n${fields.join(',\n')}\n}`;
+    }
+
+    if (format === 'ris') {
+      const lines = [
+        'TY  - ELEC',
+        `AU  - ${authorRaw}`,
+        `TI  - ${title}`,
+        `PY  - ${year}`
+      ];
+      if (site) lines.push(`PB  - ${site}`);
+      if (url) lines.push(`UR  - ${url}`);
+      if (accessed) lines.push(`Y2  - ${accessed}`);
+      if (entry?.quote) lines.push(`N1  - Cita: "${entry.quote}"`);
+      if (entry?.note) lines.push(`N1  - Nota: ${entry.note}`);
+      if (Array.isArray(entry?.tags)) {
+        entry.tags.forEach((t) => lines.push(`KW  - ${t}`));
+      }
+      lines.push('ER  - ');
+      return lines.join('\n');
+    }
+
+    // Default: APA 7th edition
+    const authorApa = formatAuthorLastFirst(authorRaw, true) || authorRaw;
+    const sitePart = site && site !== authorRaw ? `${site}. ` : '';
+    return `${authorApa} (${year}). ${title}. ${sitePart}${url}`.replace(/\s+/g, ' ').trim();
+  }
+
+  function buildCurrentArticleCitationMeta() {
+    const pageUrl = String(currentArticle?.url || window.location.href || '').split('#')[0];
+    const urlYearMatch = pageUrl.match(/\/((?:19|20)\d{2})\//);
+    const year = urlYearMatch ? urlYearMatch[1] : String(new Date().getFullYear());
+    return {
+      title: String(currentArticle?.title || document.title || 'Artículo web').trim(),
+      author: String(currentArticle?.byline || '').trim(),
+      siteName: String(currentArticle?.siteName || formatStickyDomain(pageUrl)).trim(),
+      url: pageUrl,
+      year,
+      accessedAt: new Date().toISOString().slice(0, 10)
+    };
+  }
+
+  function formatTaggedHighlightsMarkdown(entries, includeQuoteAndNote = true) {
+    if (!Array.isArray(entries) || entries.length === 0) return '';
+    const today = new Date().toISOString().slice(0, 10);
+    const bySource = new Map();
+    entries.forEach((entry) => {
+      const key = String(entry?.url || entry?.title || 'sin-fuente').trim();
+      if (!bySource.has(key)) {
+        bySource.set(key, { meta: entry, items: [] });
+      }
+      bySource.get(key).items.push(entry);
+    });
+
+    const lines = [
+      '# Notas y Citas de Investigación',
+      '',
+      `- **Exportado:** ${today}`,
+      `- **Fuentes:** ${bySource.size} | **Citas:** ${entries.length}`,
+      ''
+    ];
+
+    if (!includeQuoteAndNote) {
+      lines.push('## Bibliografía', '');
+      let idx = 1;
+      bySource.forEach(({ meta }) => {
+        lines.push(`${idx}. ${formatAcademicCitation(meta, 'apa')}`);
+        idx += 1;
+      });
+      return lines.join('\n').trim() + '\n';
+    }
+
+    let sourceIdx = 1;
+    bySource.forEach(({ meta, items }) => {
+      const title = String(meta?.title || formatStickyDomain(meta?.url) || 'Fuente').trim();
+      lines.push(`## ${sourceIdx}. ${title}`, '');
+      lines.push(`- **Cita (APA):** ${formatAcademicCitation(meta, 'apa')}`);
+      if (meta?.author) lines.push(`- **Autor:** ${meta.author}`);
+      if (meta?.url) lines.push(`- **Fuente:** ${meta.url}`);
+      lines.push('');
+
+      items.forEach((entry) => {
+        const quote = String(entry?.quote || '').replace(/\s+/g, ' ').trim();
+        if (quote) lines.push(`> "${quote}"`);
+        if (entry?.note) lines.push('', `- **Nota:** ${String(entry.note).trim()}`);
+        if (Array.isArray(entry?.tags) && entry.tags.length > 0) {
+          lines.push(`- **Etiquetas:** ${entry.tags.map((t) => `#${t}`).join(', ')}`);
+        }
+        lines.push('');
+      });
+      sourceIdx += 1;
+    });
+
+    return lines.join('\n').trim() + '\n';
+  }
+
+  function formatTaggedHighlightsExport(entries, format = 'apa', includeQuoteAndNote = true) {
+    if (!Array.isArray(entries) || entries.length === 0) return '';
+    if (format === 'markdown') {
+      return formatTaggedHighlightsMarkdown(entries, includeQuoteAndNote);
+    }
+    if (format === 'bibtex' || format === 'ris') {
+      return entries.map((e) => formatAcademicCitation(e, format)).join('\n\n');
+    }
+    return entries.map((entry, idx) => {
+      const citation = formatAcademicCitation(entry, format);
+      if (!includeQuoteAndNote) return `${idx + 1}. ${citation}`;
+      const blocks = [`${idx + 1}. ${citation}`];
+      if (entry.quote) blocks.push(`   «${entry.quote}»`);
+      if (entry.note) blocks.push(`   Nota: ${entry.note}`);
+      if (Array.isArray(entry.tags) && entry.tags.length > 0) {
+        blocks.push(`   Etiquetas: ${entry.tags.map((t) => `#${t}`).join(', ')}`);
+      }
+      return blocks.join('\n');
+    }).join('\n\n');
   }
 
   function buildBibRefId({ title = '', text = '', href = '', marker = '' } = {}) {
@@ -1090,6 +1387,26 @@
         <div class="fr-notes-tabs">
           <button class="fr-notes-tab active" id="fr-notes-tab-page" type="button">Esta página</button>
           <button class="fr-notes-tab" id="fr-notes-tab-all" type="button">Todas las notas</button>
+          <button class="fr-notes-tab" id="fr-notes-tab-tags" type="button">Etiquetas</button>
+        </div>
+        <div class="fr-tags-export-bar" id="fr-tags-export-bar" style="display:none;">
+          <div class="fr-tags-filter-chips" id="fr-tags-filter-chips"></div>
+          <div class="fr-tags-cite-controls">
+            <select class="fr-select fr-select-sm" id="fr-tags-cite-format" title="Formato de cita académica">
+              <option value="apa">APA (7.ª ed.)</option>
+              <option value="chicago">Chicago (17.ª ed.)</option>
+              <option value="mla">MLA (9.ª ed.)</option>
+              <option value="bibtex">BibTeX (.bib)</option>
+              <option value="ris">RIS (Zotero / Mendeley)</option>
+              <option value="markdown">Markdown (IA / Investigación)</option>
+            </select>
+            <button class="fr-btn fr-btn-xs" id="fr-tags-copy-cite" title="Copiar citas al portapapeles">Copiar</button>
+            <button class="fr-btn fr-btn-xs fr-btn-primary" id="fr-tags-export-cite" title="Exportar citas académicas">Exportar</button>
+          </div>
+          <label class="fr-tags-include-opt">
+            <input type="checkbox" id="fr-tags-include-quote" checked />
+            <span>Incluir texto resaltado y nota</span>
+          </label>
         </div>
         <div class="fr-notes-search-wrap">
           <input type="text" id="fr-notes-search" class="fr-notes-search" placeholder="Buscar notas" autocomplete="off" />
@@ -1180,7 +1497,7 @@
 
       <!-- Settings Popover -->
       <div class="fr-modal-backdrop" id="fr-settings-backdrop"></div>
-      <div class="fr-popover" id="fr-settings-popover">
+      <div class="fr-popover" id="fr-settings-popover" role="dialog" aria-modal="true" aria-label="Ajustes avanzados">
         <div class="fr-settings-header">
           <span class="fr-settings-title">${BRAND_ISOTIPO_SVG}<span>Ajustes avanzados</span></span>
           <div class="fr-settings-header-actions">
@@ -1259,6 +1576,13 @@
                 <label for="fr-tts-voice">Voz</label>
                 <select class="fr-select" id="fr-tts-voice" title="Voz de lectura"></select>
               </div>
+              <div class="fr-popover-row fr-popover-col">
+                <label for="fr-player-style">Estilo de reproductor</label>
+                <select class="fr-select" id="fr-player-style" title="Estilo de reproductor">
+                  <option value="classic">Clásico (Dock compacto)</option>
+                  <option value="waveform-card">Waveform Card (con portada)</option>
+                </select>
+              </div>
             </div>
           </div>
           <div class="fr-settings-col">
@@ -1316,16 +1640,24 @@
               <div class="fr-settings-group-title">Créditos · Equipo Musicantes</div>
               <div class="fr-credits-grid">
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-adriano-joaquin.png'))}" alt="Adriano y Joaquín" loading="lazy" />
-                  <figcaption><strong>Adriano &amp; Joaquín</strong><span>Diseño y exploración sonora</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-paul.webp'))}" alt="Paul Velasco" loading="lazy" />
+                  <figcaption><strong>Paul Velasco</strong><span>diseño y dirección</span></figcaption>
                 </figure>
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-diana-ian-ethan.png'))}" alt="Diana, Ian y Ethan" loading="lazy" />
-                  <figcaption><strong>Diana, Ian &amp; Ethan</strong><span>Contabilidad y marketing</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-diana.webp'))}" alt="Diana Guzmán" loading="lazy" />
+                  <figcaption><strong>Diana Guzmán</strong><span>contabilidad</span></figcaption>
                 </figure>
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-molly-chiqui.png'))}" alt="Molly y Chiqui" loading="lazy" />
-                  <figcaption><strong>Molly &amp; Chiqui</strong><span>Compañía del estudio</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-chiqui.webp'))}" alt="Chiqui y Moly" loading="lazy" />
+                  <figcaption><strong>Chiqui y Moly</strong><span>apoyo emocional</span></figcaption>
+                </figure>
+                <figure class="fr-credit-card">
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-ian-ethan.webp'))}" alt="Ian e Ethan" loading="lazy" />
+                  <figcaption><strong>Ian e Ethan</strong><span>desarrollo y marketing</span></figcaption>
+                </figure>
+                <figure class="fr-credit-card">
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-agentes.webp'))}" alt="Agentes de inteligencia" loading="lazy" />
+                  <figcaption><strong>Agentes de inteligencia</strong><span>apoyo técnico</span></figcaption>
                 </figure>
               </div>
             </div>
@@ -1353,7 +1685,7 @@
 
       <!-- Help Manual Modal -->
       <div class="fr-modal-backdrop" id="fr-help-backdrop"></div>
-      <div class="fr-popover fr-help-modal" id="fr-help-modal">
+      <div class="fr-popover fr-help-modal" id="fr-help-modal" role="dialog" aria-modal="true" aria-label="Manual de uso">
         <div class="fr-settings-header">
           <span class="fr-settings-title">${BRAND_ISOTIPO_SVG}<span>Manual de uso</span></span>
           <div class="fr-settings-header-actions">
@@ -1448,16 +1780,24 @@
               <div class="fr-settings-group-title">Créditos · Equipo Musicantes</div>
               <div class="fr-credits-grid">
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-adriano-joaquin.png'))}" alt="Adriano y Joaquín" loading="lazy" />
-                  <figcaption><strong>Adriano &amp; Joaquín</strong><span>Diseño y exploración sonora</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-paul.webp'))}" alt="Paul Velasco" loading="lazy" />
+                  <figcaption><strong>Paul Velasco</strong><span>diseño y dirección</span></figcaption>
                 </figure>
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-diana-ian-ethan.png'))}" alt="Diana, Ian y Ethan" loading="lazy" />
-                  <figcaption><strong>Diana, Ian &amp; Ethan</strong><span>Contabilidad y marketing</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-diana.webp'))}" alt="Diana Guzmán" loading="lazy" />
+                  <figcaption><strong>Diana Guzmán</strong><span>contabilidad</span></figcaption>
                 </figure>
                 <figure class="fr-credit-card">
-                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-molly-chiqui.png'))}" alt="Molly y Chiqui" loading="lazy" />
-                  <figcaption><strong>Molly &amp; Chiqui</strong><span>Compañía del estudio</span></figcaption>
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-chiqui.webp'))}" alt="Chiqui y Moly" loading="lazy" />
+                  <figcaption><strong>Chiqui y Moly</strong><span>apoyo emocional</span></figcaption>
+                </figure>
+                <figure class="fr-credit-card">
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-ian-ethan.webp'))}" alt="Ian e Ethan" loading="lazy" />
+                  <figcaption><strong>Ian e Ethan</strong><span>desarrollo y marketing</span></figcaption>
+                </figure>
+                <figure class="fr-credit-card">
+                  <img src="${escapeHtml(chrome.runtime.getURL('icons/team/equipo-agentes.webp'))}" alt="Agentes de inteligencia" loading="lazy" />
+                  <figcaption><strong>Agentes de inteligencia</strong><span>apoyo técnico</span></figcaption>
                 </figure>
               </div>
             </div>
@@ -1485,7 +1825,7 @@
 
       <!-- Single Scripture / Reference Modal -->
       <div class="fr-modal-backdrop" id="fr-ref-backdrop"></div>
-      <div class="fr-popover fr-ref-modal" id="fr-ref-modal" aria-label="Referencia">
+      <div class="fr-popover fr-ref-modal" id="fr-ref-modal" role="dialog" aria-modal="true" aria-label="Referencia">
         <div class="fr-settings-header">
           <span class="fr-settings-title" id="fr-ref-modal-title">Referencia</span>
           <div class="fr-settings-header-actions">
@@ -1501,12 +1841,12 @@
       <div class="fr-sel-toolbar" id="fr-sel-toolbar">
         <div class="fr-sel-actions">
           <div class="fr-color-swatches" id="fr-sel-swatches" title="Elegir color de resaltado">
-            <button class="fr-swatch" data-color="#fef08a" style="background:#fef08a;" title="Amarillo"></button>
-            <button class="fr-swatch" data-color="#bbf7d0" style="background:#bbf7d0;" title="Verde"></button>
-            <button class="fr-swatch" data-color="#bae6fd" style="background:#bae6fd;" title="Azul"></button>
-            <button class="fr-swatch" data-color="#fbcfe8" style="background:#fbcfe8;" title="Rosa"></button>
-            <button class="fr-swatch" data-color="#fed7aa" style="background:#fed7aa;" title="Naranja"></button>
-            <button class="fr-swatch" data-color="#e9d5ff" style="background:#e9d5ff;" title="Morado"></button>
+            <button class="fr-swatch" data-color="#fef08a" style="background:#fef08a;" title="Amarillo" aria-label="Amarillo"></button>
+            <button class="fr-swatch" data-color="#bbf7d0" style="background:#bbf7d0;" title="Verde" aria-label="Verde"></button>
+            <button class="fr-swatch" data-color="#bae6fd" style="background:#bae6fd;" title="Azul" aria-label="Azul"></button>
+            <button class="fr-swatch" data-color="#fbcfe8" style="background:#fbcfe8;" title="Rosa" aria-label="Rosa"></button>
+            <button class="fr-swatch" data-color="#fed7aa" style="background:#fed7aa;" title="Naranja" aria-label="Naranja"></button>
+            <button class="fr-swatch" data-color="#e9d5ff" style="background:#e9d5ff;" title="Morado" aria-label="Morado"></button>
           </div>
           <button class="fr-btn fr-btn-xs" id="fr-sel-highlight" title="Resaltar selección">Resaltar</button>
           <button class="fr-btn fr-btn-xs" id="fr-sel-note-btn" title="Resaltar con nota">Nota</button>
@@ -1515,6 +1855,8 @@
         </div>
         <div class="fr-sel-note-box" id="fr-sel-note-box">
           <textarea id="fr-sel-note-input" placeholder="Agregar nota"></textarea>
+          <input type="text" id="fr-sel-tag-input" class="fr-sel-tag-input" list="fr-sel-tag-suggestions" placeholder="Etiquetas (ej: fe, estudio)" autocomplete="off" />
+          <datalist id="fr-sel-tag-suggestions"></datalist>
           <button class="fr-btn fr-btn-xs fr-btn-primary" id="fr-sel-note-save">Guardar nota</button>
         </div>
       </div>
@@ -1522,6 +1864,7 @@
       <!-- Existing Mark Note Popover -->
       <div class="fr-note-popover" id="fr-note-popover">
         <textarea id="fr-note-edit-input" placeholder="Editar nota"></textarea>
+        <input type="text" id="fr-note-edit-tags" class="fr-sel-tag-input" list="fr-sel-tag-suggestions" placeholder="Etiquetas (ej: fe, estudio)" autocomplete="off" />
         <div style="display:flex; gap:6px; justify-content:flex-end;">
           <button class="fr-btn fr-btn-xs" id="fr-note-remove-mark">Quitar resaltado</button>
           <button class="fr-btn fr-btn-xs fr-btn-primary" id="fr-note-save-edit">Guardar</button>
@@ -1552,11 +1895,14 @@
         <article class="fr-article" id="fr-article"></article>
       </main>
 
-      <div class="fr-audio-dock" id="fr-audio-dock" aria-label="Reproductor de lectura">
+      <div class="fr-audio-dock" id="fr-audio-dock" data-player-style="${escapeHtml(prefs.playerStyle || 'classic')}" aria-label="Reproductor de lectura">
         <button class="fr-btn fr-btn-icon fr-dock-minimize-top" id="fr-dock-minimize" title="Contraer reproductor" aria-label="Contraer reproductor">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
         </button>
         <div class="fr-dock-top">
+          <div class="fr-dock-cover-wrap">
+            <img class="fr-dock-cover" id="fr-dock-cover" alt="" />
+          </div>
           <div class="fr-dock-info">
             <span class="fr-dock-title" id="fr-dock-title"></span>
             <span class="fr-dock-voice" id="fr-dock-voice-label">Voz del sistema</span>
@@ -1589,6 +1935,9 @@
           <button class="fr-btn" id="fr-dock-mode-toggle" title="Alternar entre Audio oficial y TTS" style="display:none;padding:2px 8px;font-size:11px;height:24px;border-radius:6px;background:rgba(255,255,255,0.1);color:#f4f4f5;border:1px solid rgba(255,255,255,0.16);cursor:pointer;">Audio</button>
           <button class="fr-btn fr-btn-icon" id="fr-dock-sync-btn" title="Calibrar sincronización en el párrafo actual" aria-label="Calibrar sincronización en el párrafo actual" style="display:none;width:24px;height:24px;padding:0;">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></svg>
+          </button>
+          <button class="fr-btn fr-btn-icon" id="fr-dock-style-btn" title="Cambiar estilo de reproductor" aria-label="Cambiar estilo de reproductor">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
           </button>
           <button class="fr-btn fr-btn-icon" id="fr-dock-voice-btn" title="Voz y motor" aria-label="Voz y motor">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
@@ -1637,11 +1986,11 @@
         </aside>
         <button type="button" class="fr-promo-pulsar" id="fr-promo-pulsar" aria-label="Proyectos Musicantes">
           <span class="fr-promo-pulsar-ring" aria-hidden="true"></span>
-          ${BRAND_ISOTIPO_SVG}
+          <img src="${escapeHtml(chrome.runtime.getURL('icons/musicantes-isotipo.png'))}" alt="Musicantes" />
         </button>
       </div>
 
-      <div class="fr-toast" id="fr-toast">
+      <div class="fr-toast" id="fr-toast" role="status" aria-live="polite">
         <span id="fr-toast-msg"></span>
         <button class="fr-btn" id="fr-toast-close">Cerrar</button>
       </div>
@@ -2770,11 +3119,13 @@
       while (m.firstChild) parent.insertBefore(m.firstChild, m);
       m.remove();
     });
+    removeTaggedHighlight(noteId);
   }
 
-  function wrapRangeWithMark(range, noteText, articleEl, customColor = null) {
+  function wrapRangeWithMark(range, noteText, articleEl, customColor = null, tags = []) {
     const noteId = `fr-note-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
     const color = customColor || prefs.highlighterColor || '#fef08a';
+    const parsedTags = Array.isArray(tags) ? parseHighlightTags(tags.join(',')) : parseHighlightTags(tags);
 
     const createMark = () => {
       const m = document.createElement('mark');
@@ -2786,6 +3137,9 @@
         m.dataset.note = noteText;
         m.dataset.hasNote = 'true';
         m.title = noteText;
+      }
+      if (parsedTags.length > 0) {
+        m.dataset.tags = parsedTags.join(',');
       }
       return m;
     };
@@ -2835,6 +3189,19 @@
     if (lastMark) {
       syncPostitForMark(lastMark, articleEl);
     }
+    if (parsedTags.length > 0) {
+      const quoteText = Array.from(articleEl.querySelectorAll(`mark.fr-mark[data-note-id="${noteId}"]`))
+        .map((m) => m.textContent.trim())
+        .join(' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      upsertTaggedHighlight(noteId, {
+        quote: quoteText,
+        note: noteText,
+        tags: parsedTags,
+        color
+      }).then(() => renderNotesList(articleEl));
+    }
     renderNotesList(articleEl);
     if (isSavedArticle) autoSaveIfPersisted(articleEl);
     return noteId;
@@ -2844,8 +3211,26 @@
     const selToolbar = shadow.getElementById('fr-sel-toolbar');
     const noteBox = shadow.getElementById('fr-sel-note-box');
     const noteInput = shadow.getElementById('fr-sel-note-input');
+    const tagInput = shadow.getElementById('fr-sel-tag-input');
+    const tagSuggestionsEl = shadow.getElementById('fr-sel-tag-suggestions');
     const notePopover = shadow.getElementById('fr-note-popover');
     const noteEditInput = shadow.getElementById('fr-note-edit-input');
+    const noteEditTagsInput = shadow.getElementById('fr-note-edit-tags');
+
+    const refreshTagSuggestions = async () => {
+      if (!tagSuggestionsEl) return;
+      const map = await loadTaggedHighlights();
+      const allTags = new Set();
+      Object.values(map).forEach((entry) => {
+        if (Array.isArray(entry?.tags)) entry.tags.forEach((t) => allTags.add(t));
+      });
+      tagSuggestionsEl.innerHTML = '';
+      Array.from(allTags).sort().forEach((t) => {
+        const opt = document.createElement('option');
+        opt.value = t;
+        tagSuggestionsEl.appendChild(opt);
+      });
+    };
 
     function hidePopovers() {
       selToolbar.classList.remove('open');
@@ -2877,6 +3262,7 @@
       selToolbar.classList.add('open');
       noteBox.classList.remove('open');
       noteInput.value = '';
+      if (tagInput) tagInput.value = '';
 
       const tbWidth = selToolbar.offsetWidth || 240;
       const left = Math.max(12, Math.min(window.innerWidth - tbWidth - 12, rect.left + rect.width / 2 - tbWidth / 2));
@@ -2926,15 +3312,20 @@
     shadow.getElementById('fr-sel-note-btn').addEventListener('click', () => {
       noteBox.classList.toggle('open');
       if (noteBox.classList.contains('open')) {
+        refreshTagSuggestions();
         noteInput.focus();
       }
     });
 
     shadow.getElementById('fr-sel-note-save').addEventListener('click', () => {
       if (!savedSelectionRange) return;
-      wrapRangeWithMark(savedSelectionRange, noteInput.value.trim(), articleEl, prefs.highlighterColor);
+      const tags = parseHighlightTags(tagInput?.value || '');
+      wrapRangeWithMark(savedSelectionRange, noteInput.value.trim(), articleEl, prefs.highlighterColor, tags);
       (shadow.getSelection ? shadow.getSelection() : window.getSelection())?.removeAllRanges();
       hidePopovers();
+      if (tags.length > 0) {
+        showToast(`Guardado en Etiquetas (${tags.map((t) => `#${t}`).join(', ')})`);
+      }
     });
 
     shadow.getElementById('fr-sel-search').addEventListener('click', () => {
@@ -2962,6 +3353,10 @@
 
       activeNoteMarkId = mark.dataset.noteId;
       noteEditInput.value = mark.dataset.note || '';
+      if (noteEditTagsInput) {
+        noteEditTagsInput.value = parseHighlightTags(mark.dataset.tags || '').join(', ');
+      }
+      refreshTagSuggestions();
       const rect = (postit || mark).getBoundingClientRect();
       notePopover.classList.add('open');
       notePopover.style.left = `${Math.max(12, Math.min(window.innerWidth - 280, rect.left))}px`;
@@ -2973,6 +3368,7 @@
       const marks = articleEl.querySelectorAll(`mark.fr-mark[data-note-id="${activeNoteMarkId}"]`);
       if (marks.length > 0) {
         const val = noteEditInput.value.trim();
+        const tags = parseHighlightTags(noteEditTagsInput?.value || '');
         marks.forEach((mark) => {
           mark.dataset.note = val;
           if (val) {
@@ -2982,8 +3378,20 @@
             delete mark.dataset.hasNote;
             mark.removeAttribute('title');
           }
+          if (tags.length > 0) {
+            mark.dataset.tags = tags.join(',');
+          } else {
+            delete mark.dataset.tags;
+          }
         });
         syncPostitForMark(marks[marks.length - 1], articleEl);
+        const quoteText = Array.from(marks).map((m) => m.textContent.trim()).join(' ').replace(/\s+/g, ' ').trim();
+        upsertTaggedHighlight(activeNoteMarkId, {
+          quote: quoteText,
+          note: val,
+          tags,
+          color: marks[0].dataset.color || prefs.highlighterColor
+        }).then(() => renderNotesList(articleEl));
         renderNotesList(articleEl);
         if (isSavedArticle) autoSaveIfPersisted(articleEl);
       }
@@ -3012,6 +3420,7 @@
           firstMark: mark,
           quotes: [],
           note: mark.dataset.note || '',
+          tags: parseHighlightTags(mark.dataset.tags || ''),
           color: mark.dataset.color || prefs.highlighterColor || '#fef08a'
         });
       }
@@ -3469,9 +3878,13 @@
 
   function buildNotesMarkdown(articleEl) {
     const grouped = collectGroupedNotes(articleEl);
-    const title = currentArticle?.title || document.title || 'Artículo';
-    const url = currentArticle?.url || window.location.href;
-    const lines = [`# ${title}`, '', `Fuente: ${url}`, ''];
+    const meta = buildCurrentArticleCitationMeta();
+    const lines = [`# ${meta.title}`, ''];
+    if (meta.author) lines.push(`- **Autor:** ${meta.author}`);
+    if (meta.siteName) lines.push(`- **Sitio:** ${meta.siteName}`);
+    lines.push(`- **Fuente:** ${meta.url}`);
+    lines.push(`- **Fecha de acceso:** ${meta.accessedAt}`);
+    lines.push(`- **Cita (APA):** ${formatAcademicCitation(meta, 'apa')}`, '');
 
     if (grouped.size === 0 && stickyNotes.length === 0) {
       lines.push('_Sin resaltados ni notas._');
@@ -3485,6 +3898,9 @@
         lines.push(`> "${quote}"`);
         if (entry.note) {
           lines.push('', `- **Nota:** ${entry.note.trim()}`);
+        }
+        if (Array.isArray(entry.tags) && entry.tags.length > 0) {
+          lines.push(`- **Etiquetas:** ${entry.tags.map((t) => `#${t}`).join(', ')}`);
         }
         lines.push('');
       });
@@ -3502,6 +3918,96 @@
     return lines.join('\n').trim() + '\n';
   }
 
+  async function buildAllNotesMarkdown() {
+    const [taggedMap, stickyMap] = await Promise.all([loadTaggedHighlights(), loadAllStickyNotes()]);
+    const query = notesSearchQuery.trim().toLowerCase();
+    const byUrl = new Map();
+
+    const ensureSource = (url, meta = {}) => {
+      const key = String(url || 'sin-url').trim();
+      if (!byUrl.has(key)) {
+        byUrl.set(key, {
+          meta: {
+            title: meta.title || formatStickyDomain(key) || 'Fuente',
+            author: meta.author || '',
+            siteName: meta.siteName || formatStickyDomain(key),
+            url: key,
+            year: meta.year || String(new Date().getFullYear()),
+            accessedAt: meta.accessedAt || new Date().toISOString().slice(0, 10)
+          },
+          highlights: [],
+          stickies: []
+        });
+      }
+      return byUrl.get(key);
+    };
+
+    Object.values(taggedMap).forEach((entry) => {
+      const matchesQuery = !query ||
+        (entry.quote || '').toLowerCase().includes(query) ||
+        (entry.note || '').toLowerCase().includes(query) ||
+        (entry.title || '').toLowerCase().includes(query) ||
+        (entry.author || '').toLowerCase().includes(query) ||
+        (Array.isArray(entry.tags) && entry.tags.some((t) => t.includes(query)));
+      if (!matchesQuery) return;
+      ensureSource(entry.url, entry).highlights.push(entry);
+    });
+
+    Object.entries(stickyMap).forEach(([url, arr]) => {
+      if (!Array.isArray(arr)) return;
+      arr.forEach((note) => {
+        const noteUrl = note.url || url;
+        const matchesQuery = !query ||
+          (note.text || '').toLowerCase().includes(query) ||
+          (note.title || '').toLowerCase().includes(query) ||
+          noteUrl.toLowerCase().includes(query);
+        if (!matchesQuery) return;
+        ensureSource(noteUrl, { title: note.title }).stickies.push(note);
+      });
+    });
+
+    const today = new Date().toISOString().slice(0, 10);
+    const lines = ['# Todas las Notas y Resaltados', '', `- **Exportado:** ${today}`, `- **Fuentes:** ${byUrl.size}`, ''];
+
+    if (byUrl.size === 0) {
+      lines.push('_Sin notas ni resaltados guardados._');
+      return lines.join('\n');
+    }
+
+    let idx = 1;
+    byUrl.forEach(({ meta, highlights, stickies }) => {
+      lines.push(`## ${idx}. ${meta.title}`, '');
+      lines.push(`- **Cita (APA):** ${formatAcademicCitation(meta, 'apa')}`);
+      if (meta.author) lines.push(`- **Autor:** ${meta.author}`);
+      if (meta.url) lines.push(`- **Fuente:** ${meta.url}`);
+      lines.push('');
+
+      if (highlights.length > 0) {
+        highlights.forEach((entry) => {
+          const quote = String(entry.quote || '').replace(/\s+/g, ' ').trim();
+          if (quote) lines.push(`> "${quote}"`);
+          if (entry.note) lines.push('', `- **Nota:** ${String(entry.note).trim()}`);
+          if (Array.isArray(entry.tags) && entry.tags.length > 0) {
+            lines.push(`- **Etiquetas:** ${entry.tags.map((t) => `#${t}`).join(', ')}`);
+          }
+          lines.push('');
+        });
+      }
+
+      if (stickies.length > 0) {
+        lines.push('**Notas flotantes:**', '');
+        stickies.forEach((note, sIdx) => {
+          const body = String(note.text || '').trim() || '(Nota vacía)';
+          lines.push(`${sIdx + 1}. ${body.replace(/\n+/g, ' ')}`);
+        });
+        lines.push('');
+      }
+      idx += 1;
+    });
+
+    return lines.join('\n').trim() + '\n';
+  }
+
   function formatStickyDomain(url) {
     try {
       return new URL(url).hostname.replace(/^www\./, '');
@@ -3510,11 +4016,124 @@
     }
   }
 
+  function getFilteredTaggedEntries(entries) {
+    const query = notesSearchQuery.trim().toLowerCase();
+    return entries.filter((item) => {
+      const tags = Array.isArray(item.tags) ? item.tags : [];
+      if (activeHighlightTagFilter && !tags.includes(activeHighlightTagFilter)) {
+        return false;
+      }
+      if (!query) return true;
+      return (
+        (item.quote || '').toLowerCase().includes(query) ||
+        (item.note || '').toLowerCase().includes(query) ||
+        (item.title || '').toLowerCase().includes(query) ||
+        (item.author || '').toLowerCase().includes(query) ||
+        tags.some((t) => t.includes(query))
+      );
+    });
+  }
+
   async function renderNotesList(articleEl) {
     const listEl = shadow?.getElementById('fr-notes-list');
+    const tagsExportBar = shadow?.getElementById('fr-tags-export-bar');
     if (!listEl) return;
 
+    if (tagsExportBar) {
+      tagsExportBar.style.display = notesDrawerTab === 'tags' ? 'flex' : 'none';
+    }
+
     const query = notesSearchQuery.trim().toLowerCase();
+
+    if (notesDrawerTab === 'tags') {
+      const map = await loadTaggedHighlights();
+      const allEntries = Object.values(map).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+      const tagCounts = new Map();
+      allEntries.forEach((entry) => {
+        (Array.isArray(entry.tags) ? entry.tags : []).forEach((t) => {
+          tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+        });
+      });
+      if (activeHighlightTagFilter && !tagCounts.has(activeHighlightTagFilter)) {
+        activeHighlightTagFilter = null;
+      }
+
+      const chipsEl = shadow?.getElementById('fr-tags-filter-chips');
+      if (chipsEl) {
+        chipsEl.innerHTML = '';
+        if (allEntries.length > 0) {
+          const mkChip = (label, tagVal) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = activeHighlightTagFilter === tagVal ? 'fr-tag-chip-btn active' : 'fr-tag-chip-btn';
+            btn.textContent = label;
+            btn.addEventListener('click', () => {
+              activeHighlightTagFilter = tagVal;
+              renderNotesList(articleEl);
+            });
+            return btn;
+          };
+          chipsEl.appendChild(mkChip(`Todas (${allEntries.length})`, null));
+          Array.from(tagCounts.entries())
+            .sort((a, b) => a[0].localeCompare(b[0]))
+            .forEach(([tag, count]) => {
+              chipsEl.appendChild(mkChip(`#${tag} (${count})`, tag));
+            });
+        }
+      }
+
+      const filtered = getFilteredTaggedEntries(allEntries);
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<p class="fr-notes-empty">${allEntries.length === 0 ? 'Aún no tienes resaltados con etiquetas. Selecciona texto, pulsa "Nota" y escribe una etiqueta (ej: fe, estudio).' : 'No hay resaltados etiquetados con este filtro.'}</p>`;
+        return;
+      }
+
+      const citeFormat = shadow?.getElementById('fr-tags-cite-format')?.value || 'apa';
+      listEl.innerHTML = '';
+      filtered.forEach((entry) => {
+        const card = document.createElement('div');
+        card.className = 'fr-note-card fr-note-card--tagged';
+        const tagsHtml = (Array.isArray(entry.tags) ? entry.tags : [])
+          .map((t) => `<span class="fr-note-tag-pill">#${escapeHtml(t)}</span>`)
+          .join('');
+        const noteHtml = entry.note ? `<div class="fr-note-text">${escapeHtml(entry.note)}</div>` : '';
+        const domain = formatStickyDomain(entry.url);
+        const citationPreview = formatAcademicCitation(entry, citeFormat);
+        card.innerHTML = `
+          <div class="fr-note-tags-row">${tagsHtml}</div>
+          <blockquote class="fr-note-quote" style="border-left-color:${escapeHtml(entry.color || '#fef08a')};">${escapeHtml(entry.quote)}</blockquote>
+          ${noteHtml}
+          <div class="fr-note-cite-preview" title="${escapeHtml(citationPreview)}">${escapeHtml(entry.title || domain)} · ${escapeHtml(entry.year || '')}</div>
+          <div class="fr-note-actions">
+            <button class="fr-btn fr-btn-xs" data-action="copy-cite">Copiar cita</button>
+            <button class="fr-btn fr-btn-xs" data-action="open-url">Abrir</button>
+            <button class="fr-btn fr-btn-xs" data-action="delete-tagged">Quitar</button>
+          </div>
+        `;
+        card.querySelector('[data-action="copy-cite"]').addEventListener('click', () => {
+          const fmt = shadow?.getElementById('fr-tags-cite-format')?.value || 'apa';
+          const inc = shadow?.getElementById('fr-tags-include-quote')?.checked !== false;
+          const out = formatTaggedHighlightsExport([entry], fmt, inc);
+          navigator.clipboard?.writeText(out).then(() => showToast(`Cita ${fmt.toUpperCase()} copiada`));
+        });
+        card.querySelector('[data-action="open-url"]').addEventListener('click', () => {
+          if (entry.url) window.open(entry.url, '_blank', 'noopener,noreferrer');
+        });
+        card.querySelector('[data-action="delete-tagged"]').addEventListener('click', async () => {
+          await removeTaggedHighlight(entry.id);
+          const mark = articleEl.querySelector(`mark.fr-mark[data-note-id="${entry.id}"]`);
+          if (mark) {
+            articleEl.querySelectorAll(`mark.fr-mark[data-note-id="${entry.id}"]`).forEach((m) => {
+              delete m.dataset.tags;
+            });
+            if (isSavedArticle) autoSaveIfPersisted(articleEl);
+          }
+          renderNotesList(articleEl);
+        });
+        listEl.appendChild(card);
+      });
+      return;
+    }
 
     if (notesDrawerTab === 'all') {
       const allMap = await loadAllStickyNotes();
@@ -3655,9 +4274,13 @@
         const noteMarkup = noteText
           ? `<div class="fr-note-text">${escapeHtml(noteText)}</div>`
           : (isChurchSource ? `<div class="fr-note-text" style="color:var(--fr-muted);font-size:12px;">Resaltado de tu cuenta</div>` : '');
+        const tagsMarkup = Array.isArray(entry.tags) && entry.tags.length > 0
+          ? `<div class="fr-note-tags-row">${entry.tags.map((t) => `<span class="fr-note-tag-pill">#${escapeHtml(t)}</span>`).join('')}</div>`
+          : '';
         const card = document.createElement('div');
         card.className = 'fr-note-card';
         card.innerHTML = `
+          ${tagsMarkup}
           <blockquote class="fr-note-quote" style="border-left-color:${escapeHtml(entry.color)};">${escapeHtml(quote)}</blockquote>
           ${noteMarkup}
           <div class="fr-note-actions">
@@ -3698,7 +4321,20 @@
     const exportMdBtn = shadow.getElementById('fr-notes-export-md');
     const tabPageBtn = shadow.getElementById('fr-notes-tab-page');
     const tabAllBtn = shadow.getElementById('fr-notes-tab-all');
+    const tabTagsBtn = shadow.getElementById('fr-notes-tab-tags');
+    const citeFormatSelect = shadow.getElementById('fr-tags-cite-format');
+    const includeQuoteCheck = shadow.getElementById('fr-tags-include-quote');
+    const copyCiteBtn = shadow.getElementById('fr-tags-copy-cite');
+    const exportCiteBtn = shadow.getElementById('fr-tags-export-cite');
     const searchInput = shadow.getElementById('fr-notes-search');
+
+    const setNotesTab = (tabName) => {
+      notesDrawerTab = tabName;
+      tabPageBtn?.classList.toggle('active', tabName === 'page');
+      tabAllBtn?.classList.toggle('active', tabName === 'all');
+      tabTagsBtn?.classList.toggle('active', tabName === 'tags');
+      renderNotesList(articleEl);
+    };
 
     renderNotesList(articleEl);
 
@@ -3721,18 +4357,58 @@
       createStickyNote();
     });
 
-    tabPageBtn?.addEventListener('click', () => {
-      notesDrawerTab = 'page';
-      tabPageBtn.classList.add('active');
-      tabAllBtn?.classList.remove('active');
-      renderNotesList(articleEl);
+    tabPageBtn?.addEventListener('click', () => setNotesTab('page'));
+    tabAllBtn?.addEventListener('click', () => setNotesTab('all'));
+    tabTagsBtn?.addEventListener('click', () => setNotesTab('tags'));
+
+    citeFormatSelect?.addEventListener('change', () => {
+      if (notesDrawerTab === 'tags') renderNotesList(articleEl);
     });
 
-    tabAllBtn?.addEventListener('click', () => {
-      notesDrawerTab = 'all';
-      tabAllBtn.classList.add('active');
-      tabPageBtn?.classList.remove('active');
-      renderNotesList(articleEl);
+    const getTaggedEntriesForExport = async () => {
+      const map = await loadTaggedHighlights();
+      const allEntries = Object.values(map).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+      return getFilteredTaggedEntries(allEntries);
+    };
+
+    copyCiteBtn?.addEventListener('click', async () => {
+      const entries = await getTaggedEntriesForExport();
+      if (entries.length === 0) {
+        showToast('No hay resaltados etiquetados para copiar');
+        return;
+      }
+      const fmt = citeFormatSelect?.value || 'apa';
+      const inc = includeQuoteCheck?.checked !== false;
+      const text = formatTaggedHighlightsExport(entries, fmt, inc);
+      navigator.clipboard?.writeText(text).then(() => {
+        showToast(fmt === 'markdown' ? 'Markdown copiado al portapapeles' : `Citas ${fmt.toUpperCase()} copiadas al portapapeles`);
+      });
+    });
+
+    exportCiteBtn?.addEventListener('click', async () => {
+      const entries = await getTaggedEntriesForExport();
+      if (entries.length === 0) {
+        showToast('No hay resaltados etiquetados para exportar');
+        return;
+      }
+      const fmt = citeFormatSelect?.value || 'apa';
+      const inc = includeQuoteCheck?.checked !== false;
+      const text = formatTaggedHighlightsExport(entries, fmt, inc);
+      const ext = fmt === 'bibtex' ? 'bib' : fmt === 'ris' ? 'ris' : fmt === 'markdown' ? 'md' : 'txt';
+      const mime = fmt === 'bibtex'
+        ? 'application/x-bibtex;charset=utf-8'
+        : fmt === 'markdown'
+          ? 'text/markdown;charset=utf-8'
+          : 'text/plain;charset=utf-8';
+      const tagSlug = activeHighlightTagFilter ? `-${activeHighlightTagFilter}` : '';
+      const blob = new Blob([text], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = fmt === 'markdown' ? `investigacion${tagSlug}.md` : `citas-${fmt}${tagSlug}.${ext}`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast(`Exportado en formato ${fmt.toUpperCase()}`);
     });
 
     searchInput?.addEventListener('input', () => {
@@ -3740,16 +4416,33 @@
       renderNotesList(articleEl);
     });
 
-    copyMdBtn?.addEventListener('click', () => {
-      const md = buildNotesMarkdown(articleEl);
+    const getActiveTabMarkdown = async () => {
+      if (notesDrawerTab === 'tags') {
+        const entries = await getTaggedEntriesForExport();
+        const inc = includeQuoteCheck?.checked !== false;
+        return formatTaggedHighlightsMarkdown(entries, inc) || '# Notas y Citas de Investigación\n\n_Sin resaltados etiquetados._\n';
+      }
+      if (notesDrawerTab === 'all') {
+        return buildAllNotesMarkdown();
+      }
+      return buildNotesMarkdown(articleEl);
+    };
+
+    copyMdBtn?.addEventListener('click', async () => {
+      const md = await getActiveTabMarkdown();
       navigator.clipboard?.writeText(md).then(() => {
         showToast('Resaltados y notas copiados en Markdown');
       });
     });
 
-    exportMdBtn?.addEventListener('click', () => {
-      const md = buildNotesMarkdown(articleEl);
-      const slug = (currentArticle?.title || 'notas-lectura')
+    exportMdBtn?.addEventListener('click', async () => {
+      const md = await getActiveTabMarkdown();
+      const baseTitle = notesDrawerTab === 'tags'
+        ? `investigacion${activeHighlightTagFilter ? '-' + activeHighlightTagFilter : ''}`
+        : notesDrawerTab === 'all'
+          ? 'todas-las-notas'
+          : (currentArticle?.title || 'notas-lectura');
+      const slug = baseTitle
         .toLowerCase()
         .replace(/[^a-z0-9]+/gi, '-')
         .replace(/^-|-$/g, '')
@@ -3758,7 +4451,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `${slug}-notas.md`;
+      a.download = notesDrawerTab === 'page' ? `${slug}-notas.md` : `${slug}.md`;
       a.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
       showToast('Archivo Markdown exportado');
@@ -3894,18 +4587,22 @@
 
     const syncToolbarRedundancy = () => {
       const isNarrow = typeof window !== 'undefined' && window.innerWidth <= 900;
-      const railExpanded = !isNarrow && !rail.classList.contains('is-collapsed');
+      const isCollapsed = rail.classList.contains('is-collapsed');
+      const railExpanded = !isNarrow && !isCollapsed;
       const outlineOpen = Boolean(shadow.getElementById('fr-outline')?.classList?.contains('open'));
       proxyBtns.forEach((proxyBtn) => {
+        proxyBtn.tabIndex = isCollapsed ? -1 : 0;
+        proxyBtn.setAttribute('aria-hidden', String(isCollapsed));
         const targetId = proxyBtn.dataset.proxyFor;
         const origBtn = shadow.getElementById(targetId);
         if (origBtn) {
           const shouldHide = railExpanded && !(outlineOpen && targetId === 'fr-outline-toggle');
           origBtn.classList.toggle('fr-rail-synced-hidden', shouldHide);
+          origBtn.tabIndex = shouldHide ? -1 : 0;
+          origBtn.setAttribute('aria-hidden', String(shouldHide));
         }
       });
       if (railToggle) {
-        const isCollapsed = rail.classList.contains('is-collapsed');
         railToggle.setAttribute('aria-expanded', String(!isCollapsed));
         railToggle.title = isCollapsed ? 'Expandir barra lateral' : 'Colapsar barra lateral';
         railToggle.setAttribute('aria-label', railToggle.title);
@@ -3921,14 +4618,19 @@
 
     window.addEventListener('resize', () => {
       const isNarrow = window.innerWidth <= 900;
-      const railExpanded = !isNarrow && !rail.classList.contains('is-collapsed');
+      const isCollapsed = rail.classList.contains('is-collapsed');
+      const railExpanded = !isNarrow && !isCollapsed;
       const outlineOpen = Boolean(shadow.getElementById('fr-outline')?.classList?.contains('open'));
       proxyBtns.forEach((proxyBtn) => {
+        proxyBtn.tabIndex = isCollapsed ? -1 : 0;
+        proxyBtn.setAttribute('aria-hidden', String(isCollapsed));
         const targetId = proxyBtn.dataset.proxyFor;
         const origBtn = shadow.getElementById(targetId);
         if (origBtn) {
           const shouldHide = railExpanded && !(outlineOpen && targetId === 'fr-outline-toggle');
           origBtn.classList.toggle('fr-rail-synced-hidden', shouldHide);
+          origBtn.tabIndex = shouldHide ? -1 : 0;
+          origBtn.setAttribute('aria-hidden', String(shouldHide));
         }
       });
     });
@@ -4881,7 +5583,7 @@
       listEl.innerHTML = '';
       refs.forEach((ref, idx) => {
         const refId = String(ref?.id ?? idx + 1);
-        const refNum = String(ref?.num ?? ref?.number ?? ref?.label ?? idx + 1);
+        const refNum = String(ref?.marker ?? ref?.num ?? ref?.number ?? ref?.label ?? idx + 1);
         const safeHtml = ref?.html
           ? sanitizeRefHtml(ref.html)
           : escapeHtml(ref?.text || '');
@@ -5364,8 +6066,44 @@
     const toolbarModeToggle = shadow.getElementById('fr-toolbar-mode-toggle');
     const dockModeToggle = shadow.getElementById('fr-dock-mode-toggle');
     const dockSyncBtn = shadow.getElementById('fr-dock-sync-btn');
+    const dockStyleBtn = shadow.getElementById('fr-dock-style-btn');
+    const dockCoverImg = shadow.getElementById('fr-dock-cover');
+    const playerStyleSelect = shadow.getElementById('fr-player-style');
     const dockVoiceBtn = shadow.getElementById('fr-dock-voice-btn');
     const dockStopBtn = shadow.getElementById('fr-dock-stop');
+
+    const fallbackCoverUrl = chrome.runtime?.getURL ? chrome.runtime.getURL('icons/musicantes-isotipo.png') : '';
+    const articleHeroImg = currentArticle?.authorImage || currentArticle?.heroImage || currentArticle?.coverImage || currentArticle?.image || articleEl?.querySelector('img[src]:not([src^="data:image/svg"])')?.getAttribute('src') || fallbackCoverUrl;
+    if (dockCoverImg) {
+      dockCoverImg.src = articleHeroImg || fallbackCoverUrl;
+      dockCoverImg.onerror = () => {
+        if (fallbackCoverUrl && dockCoverImg.src !== fallbackCoverUrl) {
+          dockCoverImg.src = fallbackCoverUrl;
+        }
+      };
+    }
+
+    const applyPlayerStyle = (style) => {
+      const resolved = style === 'waveform-card' ? 'waveform-card' : 'classic';
+      if (audioDock) audioDock.dataset.playerStyle = resolved;
+      if (playerStyleSelect) playerStyleSelect.value = resolved;
+      if (dockStyleBtn) {
+        dockStyleBtn.classList.toggle('active', resolved === 'waveform-card');
+        dockStyleBtn.title = resolved === 'waveform-card' ? 'Cambiar a Dock clásico' : 'Cambiar a Waveform Card (con portada)';
+        dockStyleBtn.setAttribute('aria-label', dockStyleBtn.title);
+      }
+    };
+    applyPlayerStyle(prefs.playerStyle || 'classic');
+    playerStyleSelect?.addEventListener('change', (e) => {
+      const next = e.target.value;
+      applyPlayerStyle(next);
+      savePrefs({ playerStyle: next });
+    });
+    dockStyleBtn?.addEventListener('click', () => {
+      const next = (audioDock?.dataset.playerStyle === 'waveform-card') ? 'classic' : 'waveform-card';
+      applyPlayerStyle(next);
+      savePrefs({ playerStyle: next });
+    });
     const BAR_COUNT = 48;
     let waveBars = [];
     let isScrubbing = false;
@@ -7036,14 +7774,34 @@
       if (helpModal?.classList.contains('open')) {
         helpModal.classList.remove('open');
         shadow.getElementById('fr-help-backdrop')?.classList.remove('open');
-        shadow.getElementById('fr-help-toggle')?.classList.remove('active');
+        const helpBtn = shadow.getElementById('fr-help-toggle');
+        helpBtn?.classList.remove('active');
+        helpBtn?.focus();
         return;
       }
       const settingsPopover = shadow?.getElementById('fr-settings-popover');
       if (settingsPopover?.classList.contains('open')) {
         settingsPopover.classList.remove('open');
         shadow.getElementById('fr-settings-backdrop')?.classList.remove('open');
-        shadow.getElementById('fr-settings-toggle')?.classList.remove('active');
+        const settingsBtn = shadow.getElementById('fr-settings-toggle');
+        settingsBtn?.classList.remove('active');
+        settingsBtn?.focus();
+        return;
+      }
+      const notesDrawer = shadow?.getElementById('fr-notes-drawer');
+      if (notesDrawer?.classList.contains('open')) {
+        notesDrawer.classList.remove('open');
+        const notesBtn = shadow.getElementById('fr-notes-toggle');
+        notesBtn?.classList.remove('active');
+        notesBtn?.focus();
+        return;
+      }
+      const outlineDrawer = shadow?.getElementById('fr-outline');
+      if (outlineDrawer?.classList.contains('open')) {
+        outlineDrawer.classList.remove('open');
+        const outlineBtn = shadow.getElementById('fr-outline-toggle');
+        outlineBtn?.classList.remove('active');
+        outlineBtn?.focus();
         return;
       }
       const refsDrawer = shadow?.getElementById('fr-refs-drawer');
