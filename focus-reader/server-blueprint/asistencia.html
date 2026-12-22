@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asistencia y Soporte — Modo Enfocado (Musicantes)</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #047857;
+      --border: rgba(24, 24, 27, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 26px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 24px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: rgba(4, 120, 87, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(4, 120, 87, 0.1);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid rgba(4, 120, 87, 0.35);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Musicantes Ecuador · Soporte Oficial</span>
+    <h1>Asistencia — Modo Enfocado</h1>
+    <p>
+      ¿Necesitas ayuda con <strong>Modo Enfocado</strong>, quieres sugerir una mejora o reportar una página donde el lector no se extrajo bien?
+      Aquí tienes la guía rápida y nuestros canales de soporte directo.
+    </p>
+
+    <h2>1. Atajos y funciones principales</h2>
+    <ul>
+      <li><strong>Activar o salir del lector:</strong> presiona <code>Alt + R</code> o haz clic en el icono de la extensión (<code>Esc</code> para cerrar paneles).</li>
+      <li><strong>Enfoque de líneas:</strong> atenúa el resto del texto y resalta 1, 3 o 5 líneas para mejorar la concentración.</li>
+      <li><strong>Accesibilidad y estudio LDS:</strong> activa la fuente para dislexia (<em>OpenDyslexic</em>), lectura en voz alta con voces neuronales, traducción integrada, subrayados/notas y navegación continua en <code>churchofjesuschrist.org</code>.</li>
+      <li><strong>Lector automático por dominio:</strong> configúralo desde la página de <em>Opciones</em> de la extensión para abrir tus sitios frecuentes automáticamente en Modo Enfocado.</li>
+    </ul>
+
+    <h2>2. Preguntas frecuentes</h2>
+    <ul>
+      <li><strong>¿Por qué no se activa en páginas internas del navegador?</strong> Chrome y Edge restringen las extensiones en URLs como <code>chrome://</code>, <code>edge://</code> o Chrome Web Store.</li>
+      <li><strong>¿Dónde se guardan mis notas y preferencias?</strong> Todo se almacena localmente en tu navegador mediante <code>chrome.storage</code>.</li>
+      <li><strong>¿Dónde consulto la privacidad?</strong> Lee nuestra <a href="https://apps.musicantesec.com/modo-enfocado/privacidad.html">Política de Privacidad</a>.</li>
+    </ul>
+
+    <h2>3. Contacto y reporte de errores</h2>
+    <p>
+      Escríbenos directamente o abre un reporte técnico indicando la URL de la página y lo ocurrido:
+    </p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:info@musicantesec.com?subject=Soporte%20Modo%20Enfocado">Escribir a info@musicantesec.com</a>
+      <a class="btn btn-outline" href="https://github.com/pavelecKun/chrometools/issues" target="_blank" rel="noopener noreferrer">Reportar problema en GitHub</a>
+    </div>
+
+    <footer>
+      Musicantes Ecuador · Guayaquil, Ecuador · <a href="https://www.musicantesec.com" target="_blank" rel="noopener noreferrer">musicantesec.com</a>
+    </footer>
+  </main>
+</body>
+</html>

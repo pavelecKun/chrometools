@@ -57,4 +57,5 @@ Modo Enfocado no recopila, rastrea ni vende datos personales. Todas tus preferen
 
 ## 4. Declaración de uso de datos
 - **¿Recopila datos de usuario?** No.
-- **Política de privacidad:** `https://apps.musicantesec.com/radar-cultural/privacidad.html`
+- **Política de privacidad:** `https://apps.musicantesec.com/modo-enfocado/privacidad.html`
+- **URL de asistencia:** `https://apps.musicantesec.com/modo-enfocado/asistencia.html`
