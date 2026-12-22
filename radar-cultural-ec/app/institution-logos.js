@@ -29,6 +29,7 @@ export const INSTITUTION_LOGOS = {
   "fomento.culturaypatrimonio.gob.ec": "creatividad-gob-ec.png",
   "fosje.org": "fosje-org.png",
   "guayaquil.gob.ec": "guayaquil-gob-ec.png",
+  "iavq.edu.ec": "iavq-edu-ec.ico",
   "iberescena.org": "iberescena-org.png",
   "ibermusicas.org": "ibermusicas-org.png",
   "iberorquestasjuveniles.org": "iberorquestasjuveniles-org.png",

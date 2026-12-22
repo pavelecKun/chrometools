@@ -1,6 +1,6 @@
 {
-  "version": 1797961222,
-  "updatedAt": "2026-12-22T17:40:22.042877+00:00",
+  "version": 1797966059,
+  "updatedAt": "2026-12-22T19:00:59.016344+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -319,6 +319,48 @@
       "tipo": "fondo_concursable",
       "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "alcance": "Nacional",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-8097ba6ba4",
+      "titulo": "FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — FORMACIÓN DE PÚBLICOS PARA AUDIENCIAS DEL FUTURO",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=9431c87f273e507e6040fcb07dcb4509",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-812890db59",
+      "titulo": "FORTALECIMIENTO DE EMPRENDIMIENTOS CULTURALES",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — FORTALECIMIENTO DE EMPRENDIMIENTOS CULTURALES",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=e44fea3bec53bcea3b7513ccef5857ac",
+      "destacado": false
+    },
+    {
+      "id": "ifaic-fomento-convocatorias-b35f4b0bbf",
+      "titulo": "MENTORÍA ESPECIALIZADA ITINERANTE",
+      "tipo": "fondo_concursable",
+      "institucion": "IFAIC — Sistema de Fomento Cultural",
+      "disciplinas": [
+        "general"
+      ],
+      "alcance": "Nacional",
+      "ciudad": "Todo el Ecuador",
+      "resumen": "Concurso 2026 (Iniciado) — MENTORÍA ESPECIALIZADA ITINERANTE",
+      "url_oficial": "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=98b297950041a42470269d56260243a1",
       "destacado": false
     },
     {
@@ -2254,20 +2296,6 @@
       "institucion": "Asociación Humboldt / Centro Goethe (Quito)",
       "fecha_inicio": "2026-11-14",
       "lugar": "Teatro Sucre"
-    },
-    {
-      "id": "apify-instagram-agenda-debb4f1c73",
-      "titulo": "🎭 ¡El arte conecta generaciones y transforma miradas!",
-      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
-      "disciplinas": [
-        "danza"
-      ],
-      "ciudad": "Nacional",
-      "lugar": "Instagram @creatividad_ec",
-      "resumen": "🎭 ¡El arte conecta generaciones y transforma miradas! Dale ▶️ a este video y conoce más sobre el concurso Formación de Públicos para Audiencias del Futuro, una iniciativa que busca proyectos que promuevan la participación y el encuentro entre arte, cultura y c",
-      "contenido": "🎭 ¡El arte conecta generaciones y transforma miradas!\n\nDale ▶️ a este video y conoce más sobre el concurso Formación de Públicos para Audiencias del Futuro, una iniciativa que busca proyectos que promuevan la participación y el encuentro entre arte, cultura y ciudadanía.\n\n✅ Seleccionaremos 8 proyectos.\n🏅 Los ganadores recibirán hasta $6.000.\n�¡No te quedes fuera! \n\n📍EL 31 DE DICIEMBRE CIERRAN LAS POSTULACIONES📍 \n💻 Ingresa a nuestra plataforma de concursos, infórmate y postula.\n\nAnímate y sé parte de los procesos que formarán a las nuevas audiencias. 🙌🏽\n\nAgradecimiento locación @cnd_danza_ec \n\n#IFAIC #GestiónCultural #ArteYCultura #CulturaEcuador #FormaciónDePúblicos",
-      "url_oficial": "https://www.instagram.com/p/DhOciboBaqH/",
-      "fecha_inicio": "2026-12-31"
     }
   ],
   "noticias": [
@@ -2403,6 +2431,141 @@
       "contenido": "El Seminario Permanente del ILIA rompió su formato académico tradicional para dar paso a una conferencia performática que trasladó la investigación fuera de los límites de la palabra escrita o hablada. La jornada se desarrolló la tarde del martes 1 de diciembre en la Plaza Pública del MZ14 Centro de Producción e Innovación UArtes, donde se presentaron los hallazgos del proyecto “Dislocar”, dirigido por la docente Sofía Mera.\n\nEn esta puesta en escena participaron los académicos investigadores Blanca Rivadeneira, Cindy Cantos y Juan José Ripalda, junto con Giovanna Ricaurte, de la Dirección de Acompañamiento al Éxito Académico, así como integrantes de la Fundación de Sordos de Babahoyo (FUNSIBA).\n\nMás que asistir como público, los miembros de FUNSIBA actuaron como cocreadores de la experiencia artística, articulando recursos del teatro, el sonido, el video y la palabra para evidenciar el rol activo de las personas con discapacidad en la generación de sentidos y saberes desde las artes.\n\nComo eje metodológico de “Dislocar, la palabra”, la propuesta aplicó la transducción —el desplazamiento de significados entre distintos lenguajes y modalidades sensoriales— como una herramienta aliada de la accesibilidad. A través del cuerpo, los gestos, las imágenes y los estímulos sonoros, el equipo exploró junto con la comunidad universitaria cómo la accesibilidad se construye en el vínculo y el encuentro con el otro, demostrando que el conocimiento investigativo también se produce y transmite desde lo corporal.\n\nSegún destacó el ILIA, esta sesión formó parte de la estrategia para socializar con el público interno los avances de la convocatoria 2026 para la circulación nacional e internacional de creación artística, investigación y vinculación, iniciativa que impulsó a varios docentes a exponer sus proyectos en el extranjero.\n\nTexto: Carmen Cortez/Dircom, con información compartida por el Instituto Latinoamericano de Investigación en Artes (ILIA) en sus redes. Fotos: Tyrone Maridueña/Dircom.",
       "fuente": "Universidad de las Artes (UArtes)",
       "fecha": "2026-12-04"
+    },
+    {
+      "id": "mincultura-noticias-3bae7cc50b",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta concierto con obras de Suppé, Reinecke y Beethoven",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 12 de mayo de 2026.- La Orquesta Sinfónica de Cuenca ofrecerá un nuevo concierto de temporada, este viernes 15 de mayo de 2026, a las 20:00, en el Auditorio General de la Universidad del Azuay, bajo la batuta de su directora titular, Andrea Vela, y con",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-concierto-con-obras-de-suppe-reinecke-y-beethoven/",
+      "contenido": "Cuenca, 12 de mayo de 2026.- La Orquesta Sinfónica de Cuenca ofrecerá un nuevo concierto de temporada, este viernes 15 de mayo de 2026, a las 20:00, en el Auditorio General de la Universidad del Azuay, bajo la batuta de su directora titular, Andrea Vela, y con la participación de la destacada flautista ecuatoriana, Tatiana Dumas Tello, como solista invitada.\n\nEl programa reunirá tres importantes obras del repertorio orquestal europeo: la vibrante obertura Poeta y Aldeano de Franz von Suppé, el refinado Concierto para flauta en Re Mayor, Op. 283 de Carl Reinecke y la magistral Sinfonía No. 4 en Si bemol Mayor, Op. 60 de Ludwig van Beethoven.\n\nUno de los momentos más especiales de la velada será el estreno en Cuenca del Concierto para flauta en Re Mayor de Carl Reinecke, una obra de gran lirismo y virtuosismo escrita en los últimos años de vida del compositor alemán. La interpretación estará a cargo de Tatiana Dumas Tello, reconocida por su versatilidad artística y su activa presencia en la escena musical ecuatoriana.\n\nTatiana Dumas inició su formación musical en el Conservatorio José María Rodríguez y posteriormente obtuvo la Licenciatura en Artes Musicales y Sonoras en la Universidad Hemisferios. Actualmente, cursa una maestría en Jazz y Música Moderna en la Universidad Internacional de La Rioja, España. A lo largo de su trayectoria ha representado al Ecuador en encuentros internacionales y ha participado en importantes proyectos orquestales en Europa y América Latina. Entre sus experiencias más destacadas constan su participación en las Olimpiadas Corales realizadas en Latvia y su trabajo como flautista y piccolista en la Orquesta Bläserjugend Baden-Württemberg, en Alemania. Además, en 2023 obtuvo el segundo lugar en el II Concurso Nacional de Flauta. Su formación artística se ha fortalecido mediante clases maestras con importantes referentes internacionales de la flauta contemporánea y clásica. Ahora, forma parte de la Orquesta Sinfónica de Cuenca y desarrolla una intensa actividad artística en diversos géneros musicales, incluyendo jazz, música latinoamericana, folklore, fusión y música experimental, consolidándose como una intérprete de amplia sensibilidad y gran proyección artística.\n\nEl concierto abrirá con la célebre obertura Poeta y Aldeano , una de las páginas más populares de Franz von Suppé, reconocida por su energía teatral y brillante color orquestal. La noche culminará con la Sinfonía No. 4 de Beethoven, considerada una de las obras más elegantes y luminosas del repertorio sinfónico del compositor alemán.\n\nLa Orquesta Sinfónica de Cuenca invita a toda la ciudadanía a disfrutar de este encuentro musical que reúne tradición, virtuosismo y excelencia artística en uno de los escenarios culturales más importantes de la ciudad.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-05-13"
+    },
+    {
+      "id": "mincultura-noticias-98e19a622e",
+      "titulo": "Orquesta Sinfónica de Cuenca presenta un encuentro sinfónico con Don Medardo y sus Players",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 06 de mayo de 2026.- El jueves 7 y viernes 8 de mayo, a las 20:00, en el Teatro Casa de la Cultura, la Orquesta Sinfónica de Cuenca (OSC) presenta dos conciertos que entregarán al público una propuesta artística que conjuga el repertorio académico con ",
+      "url_oficial": "https://educacion.gob.ec/cultura/orquesta-sinfonica-de-cuenca-presenta-un-encuentro-sinfonico-con-don-medardo-y-sus-players/",
+      "contenido": "Cuenca, 06 de mayo de 2026.- El jueves 7 y viernes 8 de mayo, a las 20:00, en el Teatro Casa de la Cultura, la Orquesta Sinfónica de Cuenca (OSC) presenta dos conciertos que entregarán al público una propuesta artística que conjuga el repertorio académico con la riqueza de la música popular.\n\nBajo la dirección de la maestra Andrea Vela, destacada figura de la dirección orquestal en el Ecuador y con una sólida trayectoria internacional, la OSC ofrecerá un programa que inicia con “La marcha de los soldados suizos” de la obertura de la ópera Guillermo Tell de Gioachino Rossini, una obra emblemática del repertorio sinfónico universal.\n\nEl programa se complementa con una serie de mosaicos musicales que recorren parte fundamental del repertorio popular, integrando obras como La novia, Ladrón de amor, El ausente, Cumbia chonera, Aguacerito, Solo tú, entre muchas otras, en un formato dinámico que celebra la memoria musical colectiva del país.\n\nComo invitados especiales participará la emblemática agrupación Don Medardo y sus Players, referente indiscutible de la música popular ecuatoriana, con más de cinco décadas de trayectoria y una producción discográfica que supera el centenar de grabaciones. Su presencia en este programa representa un encuentro artístico entre dos tradiciones musicales que dialogan desde la identidad y el patrimonio sonoro nacional.\n\nLa dirección estará a cargo de Andrea Vela, reconocida como la primera mujer directora de orquesta del Ecuador con presencia sostenida en orquestas profesionales del país. Su formación académica internacional y su experiencia al frente de importantes agrupaciones en América, Europa y Asia la consolidan como una figura de alto nivel artístico. Su labor ha estado marcada por el impulso al talento ecuatoriano y la creación de proyectos pedagógicos y de difusión musical de gran impacto.\n\nEste concierto propone una experiencia que trasciende lo estrictamente musical, invitando al público a redescubrir la riqueza del repertorio popular en diálogo con el lenguaje sinfónico, en una puesta en escena que conjuga tradición, excelencia e identidad.\n\nEntradas disponibles en:\n\nAlmacén El Surtido (Borrero y Bolívar) y Ticket In https://ticketin.ec/\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-05-07"
+    },
+    {
+      "id": "mincultura-noticias-a91870fb3e",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta dos conciertos homenaje a la revista Chispiola en su vigésimo aniversario",
+      "disciplinas": [
+        "musica",
+        "cine"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 15 de abril de 2026.- La Orquesta Sinfónica de Cuenca (OSC), bajo la batuta titular del maestro Augusto Carrión Rodas, en colaboración con Verónica Tola, Titi Guillén y Lúa Astudillo y la animación del violista de las filas de la OSC, Julio Peralta Apa",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-dos-conciertos-homenaje-a-la-revista-chispiola-en-su-vigesimo-aniversario/",
+      "contenido": "Cuenca, 15 de abril de 2026.- La Orquesta Sinfónica de Cuenca (OSC), bajo la batuta titular del maestro Augusto Carrión Rodas, en colaboración con Verónica Tola, Titi Guillén y Lúa Astudillo y la animación del violista de las filas de la OSC, Julio Peralta Aparicio, presentan dos conciertos didácticos “Alegría Sinfónica” en Homenaje a la revista infantil , Chispiola, en su vigésimo aniversario,este jueves 16 de abril a las 8:30 y 10:45 en el Teatro Sucre, ubicado en la calle Sucre y Luis Cordero con la entrada coordinada por la revista Chispiola.\n\nEstos conciertos son una invitación a un recorrido donde la música se transforma en relato, juego y celebración. Es la propuesta a un viaje sonoro que atraviesa épocas, estilos y emociones: desde la elegancia del clasicismo hasta la vitalidad de los ritmos populares latinoamericanos. Cada obra abre una puerta distinta: la contemplación, la risa, el misterio, la memoria y la fiesta compartida.\n\nEl recorrido inicia con la delicadeza de Mozart y la vitalidad de Strauss, continúa con el carácter narrativo de Saint-Saëns y se adentra en la identidad ecuatoriana con el emblemático pasillo El Aguacate . La velada culmina con arreglos vibrantes que celebran la música popular, llevando al público hacia un cierre lleno de energía y participación.\n\nEste concierto no solo propone escuchar, sino sentir la música como un lenguaje vivo que narra historias, despierta emociones y conecta generaciones y contar con la colaboración especial de la destacada cantante cuencana Verónica Tola y de sus hijas Titi y Lúa seguramente hará de este concierto una experiencia inolvidable.\n\nLa Orquesta Sinfónica de Cuenca reafirma así su compromiso con la formación de públicos y la democratización del acceso a la música, ofreciendo experiencias que permanecen en la memoria colectiva.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-15"
+    },
+    {
+      "id": "mincultura-noticias-4b12b04296",
+      "titulo": "La Orquesta Sinfónica de Cuenca rinde homenaje al Padre Carlos Crespi",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 08 de abril de 2026 La Orquesta Sinfónica de Cuenca, la Universidad Politécnica Salesiana y el Santuario María Auxiliadora presentan el concierto Homenaje al Padre Carlos Crespi, este viernes 10 de abril a las 20:00 en el Santuario María Auxiliadora (V",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-rinde-homenaje-al-padre-carlos-crespi/",
+      "contenido": "Cuenca, 08 de abril de 2026\n\nLa Orquesta Sinfónica de Cuenca, la Universidad Politécnica Salesiana y el Santuario María Auxiliadora presentan el concierto Homenaje al Padre Carlos Crespi, este viernes 10 de abril a las 20:00 en el Santuario María Auxiliadora (Vega Muñoz entre General Torres y Padre Aguirre) con la entrada libre hasta llenar aforo. El concierto estará bajo la batuta titular del maestro Augusto Carrión Rodas\n\nEl Padre Carlos Crespi Croci (1891–1982) fue un sacerdote, misionero y educador italiano radicado en Ecuador, recordado por su profunda labor social en la ciudad de Cuenca. Miembro de la Congregación Salesiana, dedicó su vida al servicio de comunidades vulnerables, especialmente niños y jóvenes. Destacó como promotor de la educación, la cultura, el cine y la asistencia humanitaria. Su obra trascendió el ámbito religioso, convirtiéndose en una figura emblemática de solidaridad y compromiso. Su legado permanece vivo en la memoria colectiva como símbolo de entrega y generosidad.\n\nLa música es capaz de narrar lo invisible, de transformar emociones en paisajes sonoros y de conducirnos por universos donde la pasión, el misterio y la celebración conviven en un mismo pulso. Bajo esta premisa, la OSC presenta un programa que transita entre la ligereza brillante del clasicismo y la intensidad emocional del Romanticismo, culminando en la energía vibrante del siglo XX.\n\nEl concierto abre con la chispeante obertura de Gioachino Rossini, La italiana en Argel , una obra donde el ingenio y el humor se despliegan con elegancia contagiosa. A continuación, el espíritu festivo se intensifica con la obertura Carnaval Romano de Hector Berlioz, un torbellino orquestal que evoca la vitalidad de las celebraciones populares.\n\nEl programa se adentra luego en territorios más oscuros con Una noche en el Monte Calvo de Modest Músorgski, una experiencia sonora inquietante que transporta al oyente a un aquelarre de fuerzas sobrenaturales. En contraste, la obertura-fantasía Romeo y Julieta de Piotr Ilich Chaikovski ofrece uno de los retratos más conmovedores del amor trágico en la historia de la música.\n\nComo cierre, la Obertura Festiva de Dmitri Shostakóvich irrumpe con una explosión de júbilo, coronando la velada con un despliegue de virtuosismo y energía desbordante.\n\nEste concierto invita al público a recorrer un arco emocional que va desde la risa hasta el estremecimiento, desde la penumbra hasta la celebración, recordándonos que la música, en todas sus formas, sigue siendo un espejo vibrante de la condición humana.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-08"
+    },
+    {
+      "id": "mincultura-noticias-b81accb663",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto “De la Tragedia al Resplandor”",
+      "disciplinas": [
+        "musica",
+        "teatro"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 31 de marzo de 2026.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas, presenta el concierto ¡De la Tragedia al Resplandor! entre la oscuridad del destino y la luz de la redención, una obra que revela lo más pr",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-de-la-tragedia-al-resplandor/",
+      "contenido": "Cuenca, 31 de marzo de 2026.- La Orquesta Sinfónica de Cuenca,  bajo la batuta titular del maestro Augusto Carrión Rodas,  presenta el concierto ¡De la Tragedia al Resplandor! entre la oscuridad del destino y la luz de la redención, una obra que revela lo más profundo del alma humana, este jueves 02 de abril a las 20:00 en el Teatro Casa de la Cultura, Núcleo del Azuay, ubicada en la calle Luis Cordero entre Sucre y Presidente Córdova, con la entrada libre.\n\n¡De la Tragedia al Resplandor! es un concierto que invita al público a recorrer un intenso paisaje emocional donde la tragedia, el conflicto y la esperanza se entrelazan con poderosa elocuencia musical.\n\nEl programa abre con la imponente suite del ballet “Romeo y Julieta” de Serguéi Prokófiev, específicamente el célebre fragmento “Montescos y Capuletos”. Inspirada en la tragedia de William Shakespeare, esta música encarna la rivalidad ancestral, el peso del destino y la solemnidad de un mundo marcado por el honor y la confrontación. Su carácter majestuoso, casi ceremonial, se convierte en un retrato sonoro de la tensión dramática que define una de las historias de amor más universales de todos los tiempos.\n\nEn la segunda parte, la Orquesta interpretará la Sinfonía No. 2 en Mi Menor, op. 27 de Serguéi Rachmáninov, una obra monumental que representa el renacer creativo del compositor tras un periodo de profunda crisis personal. A través de una riqueza melódica inigualable y una orquestación profundamente expresiva, la sinfonía despliega un viaje que transita desde la introspección y la melancolía hacia una afirmación luminosa y esperanzadora.\n\nEste concierto propone un arco narrativo que va desde la oscuridad del conflicto humano hasta la posibilidad de redención emocional, va ¡De la Tragedia al Resplandor! , revelando la capacidad de la música sinfónica para conmover, transformar y trascender.\n\nUna experiencia imperdible que reafirma el poder del arte como espejo del alma y celebración de la vida.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-04-01"
+    },
+    {
+      "id": "mincultura-noticias-b564bcc830",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto “Ecos del Alma: Pasión, Memoria y Luz”",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 26 de marzo de 2025 La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de la soprano cuencana Vanessa Freire y el contratenor Lissandro Loor presenta el concierto “Ecos del Alma: Pasión, Memori",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-ecos-del-alma-pasion-memoria-y-luz/",
+      "contenido": "Cuenca, 26 de marzo de 2025\n\nLa Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de la soprano cuencana Vanessa Freire y el contratenor Lissandro Loor presenta el concierto “Ecos del Alma: Pasión, Memoria y Luz”, un repertorio que evoca ese viaje que une la despedida íntima, la intensidad interior y la contemplación sagrada, como si el público atravesara distintas habitaciones del espíritu, este encuentro con la música será este viernes 27 de marzo a las 19:30 en la Iglesia de La Merced (Borrero y Honorato Vázquez, esquina) con la entrada libre.\n\nLa música tiene el poder de revelar aquello que las palabras apenas rozan. Con esta premisa, la Orquesta Sinfónica de Cuenca invita a un concierto que explora las emociones más profundas del ser humano “Ecos del Alma: Pasión, Memoria y Luz” propone un recorrido íntimo y conmovedor. El repertorio reúne tres obras que dialogan desde distintas dimensiones expresivas. Desde la ternura de La muerte de Åase, de Edvard Grieg, se abre un espacio de contemplación serena. Esta obra ofrece una despedida cargada de sensibilidad y recogimiento. A continuación, la intensidad de la Sinfonía No. 49 “La Passione”, de Joseph Haydn, conduce al público hacia un paisaje emocional más profundo. Su carácter introspectivo revela una fuerza contenida de gran impacto. La obra despliega contrastes que invitan a una escucha atenta y reflexiva. El concierto culmina con el Stabat Mater de Giovanni Battista Pergolesi. Esta creación se erige como una de las expresiones más sublimes del repertorio sacro. En ella, la voz humana adquiere un rol central como vehículo de emoción y significado. La participación de solistas invitados aporta una dimensión única a la interpretación. Sus timbres y matices enriquecen el diálogo musical con la Orquesta.\n\nCada obra, desde su singularidad, construye un relato emocional compartido. El público será testigo de un viaje que transita entre la memoria, la pasión y la trascendencia. La experiencia propone un encuentro directo con la sensibilidad. Más que un concierto, es una invitación a sentir profundamente. La Orquesta reafirma así su compromiso con propuestas artísticas de alto nivel con una velada que promete dejar una huella imborrable en el corazón de sus asistentes.\n\nVanessa Freire – Soprano invitada. Soprano ecuatoriana con destacada trayectoria en repertorio operístico y sinfónico-coral, reconocida por su versatilidad vocal y presencia escénica. Formada en el Conservatorio de Cuenca y la Universidad de Cuenca, ha trabajado con directores nacionales e internacionales de renombre.\n\nHa interpretado roles principales en óperas de Wolfgang Amadeus Mozart, Gaetano Donizetti y Giuseppe Verdi, junto a importantes orquestas del país. Su repertorio sinfónico incluye obras emblemáticas como la Novena Sinfonía de Beethoven y el Réquiem de Mozart. Complementa su carrera con una amplia labor pedagógica y de gestión cultural, siendo fundadora de proyectos corales y directora de su propia academia de canto.\n\nLissandro Loor – Contratenor invitado. Formado en la Academia Nacional de Música de Odessa, desarrolló una sólida trayectoria artística en Europa del Este como solista y músico de cámara. Ha representado al Ecuador en festivales internacionales en Europa y América Latina, combinando su labor escénica con la dirección coral.\n\nSu repertorio se centra en la música sacra y barroca, con especial afinidad por Georg Friedrich Händel y Johann Sebastian Bach. Cultiva además la canción de cámara romántica, abordando obras de Franz Schubert y Robert Schumann. Actualmente se desempeña como maestro de canto y solista invitado en orquestas, ensambles y festivales dentro y fuera del país.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-27"
+    },
+    {
+      "id": "mincultura-noticias-261d05caa9",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto Pink Floyd Sinfónico, ecos de un universo sonoro",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de los connotados cantantes Santiago Muñoz y Carolina Padrón, presenta el concierto ¡PINK FLOYD SINFÓNICO, ECOS DE UN UNIVERSO SONORO! un homenaje sin",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-pink-floyd-sinfonico-ecos-de-un-universo-sonoro/",
+      "contenido": "La Orquesta Sinfónica de Cuenca bajo la batuta titular del maestro Augusto Carrión Rodas con la participación de los connotados cantantes Santiago Muñoz y Carolina Padrón, presenta el concierto ¡PINK FLOYD SINFÓNICO, ECOS DE UN UNIVERSO SONORO! un homenaje sinfónico a una de las bandas más influyentes de la historia del rock, este viernes 20 de marzo a las 20:00 en el Teatro Casa de la Cultura. Entradas a la venta en: Ticketmas: https://www.ticketmas.com.ec/event-details/pink-floyd-sinfonico-cuenca\n\nHomenaje a Pink Floyd\n\nPreparar un homenaje a Pink Floyd es casi como tender un puente entre dos mundos musicales: la arquitectura sinfónica y la imaginación infinita del rock progresivo. Pink Floyd transformó el rock en una poderosa metáfora sobre la soledad, la alienación y las barreras invisibles que los seres humanos construyen alrededor de sí mismos. Pink Floyd no solo levantó un muro en la música: lo convirtió en un espejo donde generaciones enteras han visto reflejadas sus miedos, su rebeldía y su deseo de libertad.\n\nA lo largo de la historia del rock, pocas bandas han logrado expandir los límites de la música popular con la profundidad artística y la audacia sonora de Pink Floyd . Desde finales de la década de 1960, el grupo británico desarrolló un lenguaje musical propio que fusionó el rock progresivo, la experimentación sonora y una poderosa dimensión conceptual, convirtiendo sus álbumes en auténticas obras narrativas.\n\nDiscos emblemáticos como The Dark Side of the Moon , Wish You Were Here , Animals y The Wall transformaron la manera de concebir la música contemporánea. En ellos, la banda exploró temas universales como el paso del tiempo, la alienación, la memoria, la crítica social y la fragilidad de la condición humana, construyendo paisajes sonoros de extraordinaria riqueza emocional.\n\nEl legado de Pink Floyd también reside en su visión artística integral: conciertos concebidos como experiencias inmersivas, innovaciones en la producción sonora y una profunda relación entre música, imagen y narrativa. Esta capacidad para unir experimentación musical con una reflexión poética sobre la vida convirtió a la banda en uno de los referentes culturales más influyentes del siglo XX.\n\nEl concierto de esta noche propone un recorrido por algunas de las obras más representativas de su repertorio, piezas que han marcado generaciones y que hoy continúan resonando con la misma fuerza emocional. En este homenaje, la potencia expresiva del rock se encuentra con la dimensión sinfónica, permitiendo redescubrir la música de Pink Floyd desde nuevas texturas sonoras y una perspectiva interpretativa renovada.\n\nMás que un tributo, este programa invita al público a sumergirse en un universo musical donde la imaginación, la introspección y la emoción se entrelazan para crear una experiencia artística inolvidable.\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-20"
+    },
+    {
+      "id": "mincultura-noticias-2bf7481ed1",
+      "titulo": "La Orquesta Sinfónica de Cuenca presenta el concierto sinfónico “Del misterio a la luz: Dvořák y Mahler”",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Cuenca, 11 de marzo de 2025.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas y con la participación de la soprano cuencana, Vanessa Freire, presenta un programa que recorre dos universos musicales: el poema sinfónico ",
+      "url_oficial": "https://educacion.gob.ec/cultura/la-orquesta-sinfonica-de-cuenca-presenta-el-concierto-sinfonico-del-misterio-a-la-luz-dvorak-y-mahler/",
+      "contenido": "Cuenca, 11 de marzo de 2025.- La Orquesta Sinfónica de Cuenca, bajo la batuta titular del maestro Augusto Carrión Rodas y con la participación de la soprano cuencana, Vanessa Freire, presenta un programa que recorre dos universos musicales: el poema sinfónico “La Bruja del Mediodía” de Antonín Dvořák y la Sinfonía No. 4 de Gustav Mahler, una de las obras más delicadas y evocadoras del repertorio sinfónico, este viernes 13 de marzo, a las 20:00 , en el Teatro Casa de la Cultura Ecuatoriana, Núcleo del Azuaz,  con la entrada libre.\n\nEntre la intensidad narrativa de Antonín Dvořák y la delicada arquitectura sonora de Gustav Mahler , el público vivirá un viaje que va desde una leyenda inquietante hasta una visión luminosa del cielo. Un arco emocional digno de una gran velada sinfónica.\n\nLa Sinfonía No. 4 en Sol Mayor de Gustav Mahler posee una particularidad única dentro del repertorio sinfónico: su cuarto movimiento incorpora una voz solista de soprano que canta el poema “Das himmlische Leben” (La vida celestial) , procedente del ciclo poético Des Knaben Wunderhorn . Esta intervención vocal no es un simple añadido, sino el destino expresivo de toda la sinfonía . La soprano se convierte en una especie de voz infantil o angelical que describe, con ingenuidad luminosa, la vida en el cielo. Por ello, el compositor concibió la parte vocal con características muy específicas que se detallan a continuación:\n\nPureza tímbrica y ligereza vocal. Mahler imaginó una voz clara, casi etérea. La soprano debe sonar ligera, transparente y luminosa , evocando la inocencia de un niño que relata un sueño celestial.\n\nInocencia expresiva. La interpretación exige una expresión ingenua y candorosa . El texto describe imágenes del cielo con sencillez y cierta ironía mahleriana. La cantante debe transmitir naturalidad y frescura .\n\nClaridad en la dicción alemana. El texto es fundamental. Cada palabra del poema debe comprenderse claramente, porque la música está íntimamente ligada al contenido poético. La soprano necesita dicción precisa y elegante en alemán .\n\nMusicalidad camerística. Aunque se trata de una sinfonía, la escritura del último movimiento tiene un carácter casi de música de cámara . La soprano dialoga constantemente con instrumentos solistas de la orquesta.\n\nCapacidad narrativa. La cantante actúa como narradora del mundo celestial . Debe saber colorear cada imagen del texto: los santos, los ángeles, la música celestial, la comida del cielo.\n\nControl dinámico y sutileza. Mahler escribe muchos pasajes suaves y delicados . La soprano debe manejar pianísimos muy controlados y una emisión flexible para no romper la atmósfera transparente del movimiento.\n\nCarácter casi infantil en algunos pasajes. Mahler incluso indica en la partitura que el canto debe sonar “muy simple y completamente sin parodia” . La voz debe evocar una visión ingenua del paraíso , más cercana a la mirada de un niño que a la de un personaje operístico.\n\n¡Vive la experiencia de este concierto sinfónicode manera presencial o telemática!\n\nConéctate: Sigue la programación de la Orquesta en sus redes sociales y disfruta sus conciertos en la Sala Digital de YouTube: youtube.com/sinfonicacuenca",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-03-12"
+    },
+    {
+      "id": "mincultura-noticias-8b7fe45190",
+      "titulo": "Los museos de Manabí presentan su agenda cultural de febrero",
+      "disciplinas": [
+        "visuales"
+      ],
+      "ciudad": "Manta",
+      "resumen": "Manta, 6 de febrero de 2026. – Durante el mes de febrero, el Museo Manta, el Museo Bahía de Caráquez y el Museo Portoviejo y Archivo Histórico invitan a la ciudadanía a participar de una variada agenda cultural, diseñada para promover el acceso a la cultura, e",
+      "url_oficial": "https://educacion.gob.ec/cultura/los-museos-de-manabi-presentan-su-agenda-cultural-de-febrero/",
+      "contenido": "Manta, 6 de febrero de 2026. – Durante el mes de febrero, el Museo Manta, el Museo Bahía de Caráquez y el Museo Portoviejo y Archivo Histórico invitan a la ciudadanía a participar de una variada agenda cultural, diseñada para promover el acceso a la cultura, el arte, la lectura y la memoria histórica.\n\nLa programación contempla actividades dirigidas a públicos de todas las edades, con propuestas que fomentan la participación comunitaria, el aprendizaje y el disfrute de los espacios museísticos como lugares vivos de encuentro y diálogo cultural.\n\nMuseo Manta: durante febrero, este repositorio de la memoria desarrollará actividades culturales y educativas que incluyen:\n\n6 de febrero | 10:00 h – Simposio “Manta Ancestral: Navegación oceánica y cacao”: dictador por el catedrático Carlos Núñez Calderón de la Barca, invita a conocer la riqueza histórica y ancestral del territorio mantense, destacando su papel como centro de navegación, intercambio y saberes prehispánicos de la costa del actual Ecuador.\n\n12 y 13 de febrero | 09:00 a 12:00 h y de 14:00 a 16:00 h – Taller: Fotografía sin cámara por María Fernanda García, inicia desde el concepto de “fotografía expandida” que rescata procesos básicos de la imagen.\n\n12 de febrero | 18:00 h – Tertulia Café Poesía y Algo Más, espacio cultural donde se fusionan la literatura, la música y el café para crear un ambiente acogedor y creativo.\n\n13 de febrero | 10:00 h – Taller «Creación de cuentos», producción literaria donde los niños pueden realizar sus propias historias y poemas.\n\n19 de febrero | 10:00 h – Arteterapia de pinturas para niños y jovenes por Waira Ortega, espacio creativo donde las personas pueden expresar sus emociones y pensamientos a través del arte.\n\n20 de febrero | 18:00 h – Cine foro: «La Guitarra de Darío” dirigida por Esteban Fuertes, documental ecuatoriano de 2023 que explora la música ecuatoriana.\n\nMuseo Bahía de Caráquez: presenta una agenda enfocada en la identidad local y la participación ciudadana, con actividades como:\n\n12 de febrero | 08:30 h – Taller: «El país mirado por ellas; mujeres que crean legados patrimoniales», mediación lectora sobre la escritora Rosa Emelia Galarza, un trabajo realizado en conjunto con el INPC.\n\n20 de febrero | 08:30 h – Taller «Pequeños Valientes del futuro», dirigido a niñas y niños de la comunidad, con el propósito de acompañar su desarrollo integral a través del juego, la creatividad y el aprendizaje.\n\n25 de febrero | 08:30 h – Presentación musical «Tocando con el Alma», se interpretarán temas de pasillo y baladas.\n\n26 de febrero | 15:00 h – Reinauguración «Iconografías Ritual de Manabí», en un espacio renovado se exhibirán piezas las diferentes culturas de la reserva arqueológica del Museo Bahía de Caráquez.\n\nMuseo Portoviejo y Archivo Histórico ofrecerá una programación diversa que integra arte, historia y literatura, entre ellas:\n\nDurante el mes de febrero | 11:00 h – Programa itinerante de mediación «Biblioteca Viajera: la lectura llega a tu comunidad”, programa de promoción lectora que lleva libros, historias y actividades culturales a diferentes comunidades, escuelas y espacios públicos.\n\nTodos los martes de febrero | 16:00 h – Programa cultural y conversatorio «Cita con la memoria», conformado por literatos, docentes, investigadores y diversos cronistas de la ciudad, los cuales ayudan a recrear por medio del reconocimiento de fotografías la memoria histórica de Manabí con énfasis en Portoviejo.\n\n18 de febrero | 10:00 h – Mediación lectora «Kiosko de los cuentos: La gotita viajera», a través de cuentos, narraciones, juegos lectores y actividades creativas, el programa fortalece la comprensión lectora, el pensamiento crítico y los valores, al mismo tiempo que promueve el encuentro con la cultura, la identidad y la convivencia\n\n19 y 20 de febrero | de 09:00 a 14:00 h – Feria gastronómica y artesanal, reúne el talento y la tradición de artesanos locales, ofreciendo piezas únicas en cerámica, textiles, madera y más, para llevar un pedazo de nuestra cultura a casa.\n\n25 de febrero | 10:00 h – Encuentro literario Nuestra Tinta, “Voces que escriben nuestra memoria”, espacio que reúne a escritores, narradores y poetas para compartir la palabra, la creación y el pensamiento.\n\n27 de febrero | 10:00 h – Exhibición «Batalla de Tarqui (1829)», mediante documentos del archivo histórico se evidenciará el enfrentamiento entre las tropas de la Gran Colombia.\n\n27 de febrero | 15:00 h – Concierto de piano «Melodías del alma», recital lírico musical donde se entrelazan diferentes artistas bajo las partituras que reposan en el Archivo Histórico de Portoviejo.\n\nLas actividades se desarrollarán a lo largo del mes de febrero y contarán con entrada libre, reafirmando el compromiso de los museos con el acceso democrático a la cultura y el fortalecimiento de la identidad cultural de la provincia.",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-02-06"
+    },
+    {
+      "id": "mincultura-noticias-e4481dfe76",
+      "titulo": "El Museo de Manta presenta una noche dedicada a los videojuegos y la música contemporánea",
+      "disciplinas": [
+        "musica",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Manta",
+      "resumen": "Manta, 21 de enero de 2026. _ El Museo de Manta será escenario de una noche especial que articula videojuegos, música y creación contemporánea, con la presentación del videojuego ecuatoriano Despelote y un concierto en vivo a cargo de Pablo No y Pánico. El eve",
+      "url_oficial": "https://educacion.gob.ec/cultura/el-museo-de-manta-presenta-una-noche-dedicada-a-los-videojuegos-y-la-musica-contemporanea/",
+      "contenido": "Manta, 21 de enero de 2026. _ El Museo de Manta será escenario de una noche especial que articula videojuegos, música y creación contemporánea, con la presentación del videojuego ecuatoriano Despelote y un concierto en vivo a cargo de Pablo No y Pánico. El evento se realizará este viernes 30 de enero, a partir de las 17:00, en el auditorio de este espacio dedicado a la memoria y la cultura.\n\nDespelote, desarrollado por Julián Cordero y Sebastián Valbuena, fue nominado en dos categorías en The Game Awards 2025, uno de los reconocimientos más importantes de la industria de los videojuegos a nivel mundial. El juego propone una mirada íntima y cotidiana sobre la histórica clasificación de Ecuador al Mundial de Fútbol de 2002, ambientada en la ciudad de Quito.\n\nLa presentación estará a cargo de Sebastián Valbuena, responsable del diseño visual y de la banda sonora del videojuego, quien compartirá con el público los procesos creativos detrás de la obra. La propuesta sonora de Despelote dialoga con el lenguaje propio de los videojuegos, manteniendo una identidad marcada por el contexto y la sensibilidad ecuatoriana.\n\nLuego de la presentación, la jornada continuará con un concierto en vivo. Pablo No abrirá la noche con su proyecto musical, para dar paso al cierre a cargo de Pánico, consolidando un cruce entre música independiente y creación contemporánea.\n\nEl evento se plantea como un espacio de encuentro entre videojuegos, música y escena cultural actual, invitando a la escucha, el diálogo y la reflexión en torno a los procesos creativos, los cruces disciplinares y las nuevas formas de producción cultural.",
+      "fuente": "Ministerio de Cultura y Patrimonio",
+      "fecha": "2026-01-20"
     },
     {
       "id": "cce-noticias-b290e19789",
@@ -2714,19 +2877,6 @@
       "resumen": "Disney desarrolla el proyecto junto a Seth Rogen y Evan Goldberg, quienes trabajan en el guion con el actor que interpretó al pequeño Kevin en el filme de 1990.",
       "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/macaulay-culkin-prepara-su-regreso-como-kevin-mccallister-en-una-nueva-pelicula-de-mi-pobre-angelito-nota/",
       "contenido": "Más de tres décadas después de convertirse en Kevin McCallister, Macaulay Culkin estaría de regreso en el universo de Home Alone ( Mi pobre angelito ). Disney trabaja en una nueva secuela de la franquicia y contempla la participación del actor que protagonizó la película original, estrenada en 1990. El proyecto también cuenta con Seth Rogen y Evan Goldberg como productores, según información publicada por la revista Variety .",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-21"
-    },
-    {
-      "id": "eluniverso-cultura-570d9557e8",
-      "titulo": "Actriz Carmen Maura recibirá el Goya de Honor 2027 por su trayectoria de más de 150 películas",
-      "disciplinas": [
-        "cine"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "La Academia de Cine española destacó su carisma y vínculo con el público. Maura suma un premio en Cannes, un César, el Donostia y el Premio Nacional de Cine.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/actriz-carmen-maura-recibira-el-goya-de-honor-2027-por-su-trayectoria-de-mas-de-150-peliculas-nota/",
-      "contenido": "La actriz española Carmen Maura será distinguida con el Goya de Honor 2027, un reconocimiento que entrega la Academia de Cine de España a figuras cuya trayectoria ha dejado una huella en la industria cinematográfica. La intérprete, nacida en Madrid en 1945, recibirá el galardón el próximo 6 de febrero.",
       "fuente": "El Universo — Cultura",
       "fecha": "2026-12-21"
     },
@@ -3720,6 +3870,20 @@
       "contacto": "Instagram: @creatividad_ec · Nacional",
       "resumen": "Canal principal donde el IFAIC publica su agenda diaria de eventos, clases magistrales, charlas, convocatorias y actividades en territorio.",
       "url_oficial": "https://www.instagram.com/creatividad_ec/"
+    },
+    {
+      "id": "srv-iavq-quito",
+      "titulo": "IAVQ — Instituto Superior Universitario de Artes Visuales Quito",
+      "institucion": "Instituto Superior Universitario de Artes Visuales Quito (IAVQ)",
+      "disciplinas": [
+        "visuales",
+        "cine",
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. América y Hernández de Girón (La Mañosca) · Quito · admisiones@iavq.edu.ec · IG: @iavq.ec",
+      "resumen": "Institución de educación superior en Quito especializada en Diseño Gráfico y Multimedia, Producción Audiovisual, Sonido y Acústica, Producción Musical y Artes Visuales.",
+      "url_oficial": "https://iavq.edu.ec/"
     }
   ]
 }

@@ -331,7 +331,8 @@
     "account_names": {
       "creatividad_ec": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "taripak_ideas": "Taripak Ideas · Con apoyo del IFAIC",
-      "integrarte_ch": "IntegrArte · Con respaldo del IFAIC"
+      "integrarte_ch": "IntegrArte · Con respaldo del IFAIC",
+      "iavq.ec": "IAVQ — Instituto Superior Universitario de Artes Visuales Quito"
     },
     "section": "agenda",
     "default_disciplines": ["general"],

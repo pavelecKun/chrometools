@@ -1,6 +1,6 @@
 {
-  "version": 1797959984,
-  "updatedAt": "2026-12-22T17:19:44.816756+00:00",
+  "version": 1797966059,
+  "updatedAt": "2026-12-22T19:00:59.016344+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -2803,6 +2803,19 @@
       "fecha": "2026-12-14"
     },
     {
+      "id": "eluniverso-cultura-6fe83a09db",
+      "titulo": "‘You can see everything’, la delgada línea entre realidad y ficción que apunta a los Óscar",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "La cinta suena entre la prensa especializada de Hollywood como posible candidata a competir en el apartado a mejor película del año.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/you-can-see-everything-la-delgada-linea-entre-realidad-y-ficcion-que-apunta-a-los-oscar-nota/",
+      "contenido": "Un jugoso fraude en Silicon Valley y un giro narrativo inédito han convertido You can see everything (Puedes verlo todo) , un documental centrado en la caída de la empresaria Elizabeth Holmes , en un éxito inesperado en EE. UU. que agita las redes sociales y desafía las reglas del cine.",
+      "fuente": "El Universo — Cultura",
+      "fecha": "2026-12-22"
+    },
+    {
       "id": "eluniverso-cultura-00d3cc8422",
       "titulo": "Britney Spears asegura que escribió su autobiografía por motivos comerciales y pide que dejen de atacar a Justin Timberlake",
       "disciplinas": [
@@ -2825,19 +2838,6 @@
       "resumen": "Las artistas, que han hecho carrera en TV y en teatro, reinterpretaron un 'trend' de abrazo grupal al ritmo de \"Santa Claus Is Coming to Town\".",
       "url_oficial": "https://eluniverso.com/entretenimiento/gente/paola-farias-reune-a-actrices-ecuatorianas-para-un-video-navideno-amigas-y-hermanas-del-camino-nota/",
       "contenido": "La actriz y cantante Paola Farías quiso animar la temporada navideña con un video grabado junto con sus amigas y colegas Miriam Murillo, Carolina Ossa, Claudia Gómez y Carmen Angulo , así como Prisca Bustamante , que pertenece a este grupo aunque no pudo estar.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-22"
-    },
-    {
-      "id": "eluniverso-cultura-6fe83a09db",
-      "titulo": "‘You Can See Everything’, la delgada línea entre realidad y ficción que apunta a los Óscar",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "La cinta suena entre la prensa especializada de Hollywood como posible candidata a competir en el apartado a mejor película del año.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/you-can-see-everything-la-delgada-linea-entre-realidad-y-ficcion-que-apunta-a-los-oscar-nota/",
-      "contenido": "Un jugoso fraude en Silicon Valley y un giro narrativo inédito han convertido You can see everything (Puedes verlo todo) , un documental centrado en la caída de la empresaria Elizabeth Holmes , en un éxito inesperado en EE. UU. que agita las redes sociales y desafía las reglas del cine.",
       "fuente": "El Universo — Cultura",
       "fecha": "2026-12-22"
     },
@@ -2877,32 +2877,6 @@
       "resumen": "Disney desarrolla el proyecto junto a Seth Rogen y Evan Goldberg, quienes trabajan en el guion con el actor que interpretó al pequeño Kevin en el filme de 1990.",
       "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/macaulay-culkin-prepara-su-regreso-como-kevin-mccallister-en-una-nueva-pelicula-de-mi-pobre-angelito-nota/",
       "contenido": "Más de tres décadas después de convertirse en Kevin McCallister, Macaulay Culkin estaría de regreso en el universo de Home Alone ( Mi pobre angelito ). Disney trabaja en una nueva secuela de la franquicia y contempla la participación del actor que protagonizó la película original, estrenada en 1990. El proyecto también cuenta con Seth Rogen y Evan Goldberg como productores, según información publicada por la revista Variety .",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-21"
-    },
-    {
-      "id": "eluniverso-cultura-570d9557e8",
-      "titulo": "Actriz Carmen Maura recibirá el Goya de Honor 2027 por su trayectoria de más de 150 películas",
-      "disciplinas": [
-        "cine"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "La Academia de Cine española destacó su carisma y vínculo con el público. Maura suma un premio en Cannes, un César, el Donostia y el Premio Nacional de Cine.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/actriz-carmen-maura-recibira-el-goya-de-honor-2027-por-su-trayectoria-de-mas-de-150-peliculas-nota/",
-      "contenido": "La actriz española Carmen Maura será distinguida con el Goya de Honor 2027, un reconocimiento que entrega la Academia de Cine de España a figuras cuya trayectoria ha dejado una huella en la industria cinematográfica. La intérprete, nacida en Madrid en 1945, recibirá el galardón el próximo 6 de febrero.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-21"
-    },
-    {
-      "id": "eluniverso-cultura-6455e3f76b",
-      "titulo": "Conciertos en Ecuador para el 2027: Karol G, Ha*Ash, Paulo Londra y Don Omar entre los artistas anunciados",
-      "disciplinas": [
-        "musica"
-      ],
-      "ciudad": "Quito",
-      "resumen": "Enero comenzará con tres fechas de Karol G en Quito, mientras que Don Omar cerrará octubre con presentaciones también en Guayaquil.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/musica/conciertos-en-ecuador-para-el-2027-karol-g-haash-paulo-londra-y-don-omar-entre-los-artistas-anunciados-nota/",
-      "contenido": "La música internacional tendrá una importante presencia en Ecuador durante 2027.",
       "fuente": "El Universo — Cultura",
       "fecha": "2026-12-21"
     },
@@ -3896,6 +3870,20 @@
       "contacto": "Instagram: @creatividad_ec · Nacional",
       "resumen": "Canal principal donde el IFAIC publica su agenda diaria de eventos, clases magistrales, charlas, convocatorias y actividades en territorio.",
       "url_oficial": "https://www.instagram.com/creatividad_ec/"
+    },
+    {
+      "id": "srv-iavq-quito",
+      "titulo": "IAVQ — Instituto Superior Universitario de Artes Visuales Quito",
+      "institucion": "Instituto Superior Universitario de Artes Visuales Quito (IAVQ)",
+      "disciplinas": [
+        "visuales",
+        "cine",
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. América y Hernández de Girón (La Mañosca) · Quito · admisiones@iavq.edu.ec · IG: @iavq.ec",
+      "resumen": "Institución de educación superior en Quito especializada en Diseño Gráfico y Multimedia, Producción Audiovisual, Sonido y Acústica, Producción Musical y Artes Visuales.",
+      "url_oficial": "https://iavq.edu.ec/"
     }
   ]
 }

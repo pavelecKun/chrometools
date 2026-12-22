@@ -1971,6 +1971,20 @@
       "contacto": "Instagram: @creatividad_ec · Nacional",
       "resumen": "Canal principal donde el IFAIC publica su agenda diaria de eventos, clases magistrales, charlas, convocatorias y actividades en territorio.",
       "url_oficial": "https://www.instagram.com/creatividad_ec/"
+    },
+    {
+      "id": "srv-iavq-quito",
+      "titulo": "IAVQ — Instituto Superior Universitario de Artes Visuales Quito",
+      "institucion": "Instituto Superior Universitario de Artes Visuales Quito (IAVQ)",
+      "disciplinas": [
+        "visuales",
+        "cine",
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Av. América y Hernández de Girón (La Mañosca) · Quito · admisiones@iavq.edu.ec · IG: @iavq.ec",
+      "resumen": "Institución de educación superior en Quito especializada en Diseño Gráfico y Multimedia, Producción Audiovisual, Sonido y Acústica, Producción Musical y Artes Visuales.",
+      "url_oficial": "https://iavq.edu.ec/"
     }
   ]
 }
