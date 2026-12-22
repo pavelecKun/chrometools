@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import html as html_lib
 import json
+import os
 import re
 import unicodedata
 import urllib.request
@@ -694,10 +695,125 @@ def parse_fomento_ifaic(payload: list[Any], source: dict[str, Any]) -> list[dict
     return items
 
 
+_SPANISH_MONTHS_FULL = {
+    "enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6,
+    "julio": 7, "agosto": 8, "septiembre": 9, "setiembre": 9, "octubre": 10,
+    "noviembre": 11, "diciembre": 12,
+    "ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6,
+    "jul": 7, "ago": 8, "sep": 9, "oct": 10, "nov": 11, "dic": 12,
+}
+
+_IG_DATE_RE = re.compile(
+    r"\b(\d{1,2})\s+de\s+("
+    r"enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre|"
+    r"ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic"
+    r")(?:\s+(?:de|del)\s+(\d{4}))?\b",
+    re.IGNORECASE,
+)
+
+_IG_TIME_RE = re.compile(r"\b(\d{1,2})(?::(\d{2})|h(\d{2})?)\b(?:\s*(am|pm))?", re.IGNORECASE)
+
+
+def _extract_ig_date(text: str, fallback_iso: str | None, ref_today: date | None = None) -> str | None:
+    m = _IG_DATE_RE.search(text or "")
+    if m:
+        day = int(m.group(1))
+        mon = _SPANISH_MONTHS_FULL.get(m.group(2).lower())
+        if mon and 1 <= day <= 31:
+            today = ref_today or date.today()
+            if m.group(3):
+                year = int(m.group(3))
+            else:
+                year = today.year
+                if mon < today.month - 2:
+                    year += 1
+            try:
+                return date(year, mon, day).isoformat()
+            except ValueError:
+                pass
+    return fallback_iso
+
+
+def _extract_ig_time(text: str) -> str | None:
+    m = _IG_TIME_RE.search(text or "")
+    if not m:
+        return None
+    hour = int(m.group(1))
+    minute = int(m.group(2) or m.group(3) or "0")
+    ampm = (m.group(4) or "").lower()
+    if ampm == "pm" and hour < 12:
+        hour += 12
+    elif ampm == "am" and hour == 12:
+        hour = 0
+    if 0 <= hour <= 23 and 0 <= minute <= 59:
+        return f"{hour:02d}:{minute:02d}"
+    return None
+
+
+def parse_apify_instagram(
+    posts: list[dict[str, Any]],
+    source: dict[str, Any],
+    ref_today: date | None = None,
+) -> list[dict[str, Any]]:
+    """Parsea items del dataset de Apify Instagram Scraper a eventos de agenda."""
+    if not isinstance(posts, list):
+        return []
+    account_names = source.get("account_names") or {}
+    items: list[dict[str, Any]] = []
+
+    for post in posts:
+        if not isinstance(post, dict):
+            continue
+        url = (post.get("url") or "").strip()
+        caption = (post.get("caption") or "").strip()
+        if not url or not caption:
+            continue
+
+        owner = (post.get("ownerUsername") or "").strip().lstrip("@")
+        inst_name = account_names.get(owner.lower()) or source.get("name", f"Instagram @{owner}" if owner else "Instagram")
+        first_line = next((ln.strip() for ln in caption.splitlines() if ln.strip()), "")
+        clean_title = re.sub(r"#\S+", "", first_line).strip(" .·-|—")
+        if len(clean_title) < 6:
+            clean_title = re.sub(r"\s+", " ", re.sub(r"#\S+", "", caption)).strip()[:120]
+
+        pub_iso = parse_iso_date(post.get("timestamp"))
+        fecha_inicio = _extract_ig_date(caption, pub_iso, ref_today=ref_today)
+        hora = _extract_ig_time(caption)
+        combined = f"{clean_title} {caption}"
+
+        item: dict[str, Any] = {
+            "id": make_id(source["id"], url),
+            "titulo": clean_title[:160],
+            "institucion": inst_name,
+            "disciplinas": classify_disciplines(combined, source.get("default_disciplines")),
+            "ciudad": detect_city(combined, source.get("default_city", "Nacional")),
+            "lugar": f"Instagram @{owner}" if owner else source.get("default_venue", inst_name),
+            "resumen": re.sub(r"\s+", " ", caption).strip()[:260],
+            "contenido": caption,
+            "url_oficial": url,
+        }
+        if fecha_inicio:
+            item["fecha_inicio"] = fecha_inicio
+        if hora:
+            item["hora"] = hora
+        items.append(item)
+    return items
+
+
 def fetch_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     src_type = source.get("type")
-    url = source["url"]
-    if src_type == "fomento_ifaic":
+    url = source.get("url", "")
+    if src_type == "apify_instagram":
+        token_env = source.get("token_env", "APIFY_TOKEN")
+        token = os.environ.get(token_env, "").strip()
+        if not token:
+            return []
+        task_id = source["task_id"]
+        api_url = f"https://api.apify.com/v2/actor-tasks/{task_id}/runs/last/dataset/items?token={token}&status=SUCCEEDED"
+        raw = http_get_bytes(api_url, timeout=25)
+        posts = json.loads(raw.decode("utf-8"))
+        items = parse_apify_instagram(posts if isinstance(posts, list) else [], source)
+    elif src_type == "fomento_ifaic":
         raw = http_post_bytes(url, {"institucion": source.get("institucion_hash", "c4ca4238a0b923820dcc509a6f75849b")})
         payload = json.loads(raw.decode("utf-8"))
         items = parse_fomento_ifaic(payload if isinstance(payload, list) else [], source)

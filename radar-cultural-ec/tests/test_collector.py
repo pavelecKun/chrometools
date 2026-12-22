@@ -259,6 +259,34 @@ class CollectorTests(unittest.TestCase):
             "https://fomento.culturaypatrimonio.gob.ec/concursoDetalle?hash=bbb222",
         )
 
+    def test_parse_apify_instagram_extracts_date_time_and_title(self):
+        posts = [
+            {
+                "url": "https://www.instagram.com/creatividad_ec/p/DhOGjL7JFFH/",
+                "ownerUsername": "creatividad_ec",
+                "timestamp": "2026-12-21T20:00:00.000Z",
+                "caption": (
+                    "Taller virtual de Mentoría Especializada Itinerante\n"
+                    "Martes 22 de diciembre a las 15:00 por Zoom.\n"
+                    "#IFAIC #Cultura"
+                ),
+            }
+        ]
+        source = {
+            "id": "apify-ig",
+            "name": "Agenda Instagram",
+            "account_names": {"creatividad_ec": "IFAIC"},
+            "section": "agenda",
+            "default_disciplines": ["general"],
+            "default_city": "Nacional",
+        }
+        items = collect.parse_apify_instagram(posts, source, ref_today=date(2026, 12, 22))
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["institucion"], "IFAIC")
+        self.assertEqual(items[0]["fecha_inicio"], "2026-12-22")
+        self.assertEqual(items[0]["hora"], "15:00")
+        self.assertIn("Mentoría Especializada Itinerante", items[0]["titulo"])
+
 
 if __name__ == "__main__":
     unittest.main()

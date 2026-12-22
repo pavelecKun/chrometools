@@ -23,6 +23,8 @@ jobs:
           python-version: "3.12"
 
       - name: Ejecutar recolector cultural
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: |
           python radar-cultural-ec/collector/collect.py \
             --output radar-cultural-ec/data/feed.json

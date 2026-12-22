@@ -321,5 +321,22 @@
     "default_venue": "Asociación Humboldt / Centro Goethe · Vancouver E5-54 y Polonia, Quito",
     "max_age_days": 90,
     "max_items": 10
+  },
+  {
+    "id": "apify-instagram-agenda",
+    "name": "Agenda Cultural Instagram (IFAIC)",
+    "type": "apify_instagram",
+    "task_id": "musicantesec~radar-cultural-ec-instagram",
+    "token_env": "APIFY_TOKEN",
+    "account_names": {
+      "creatividad_ec": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
+      "taripak_ideas": "Taripak Ideas · Con apoyo del IFAIC",
+      "integrarte_ch": "IntegrArte · Con respaldo del IFAIC"
+    },
+    "section": "agenda",
+    "default_disciplines": ["general"],
+    "default_city": "Nacional",
+    "filter_events": true,
+    "max_items": 15
   }
 ]
