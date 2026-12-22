@@ -1208,8 +1208,8 @@
       "url_oficial": "https://afcuenca.org.ec/agenda-cultural/"
     },
     {
-      "id": "ev-ifaic-instagram-agenda",
-      "titulo": "Agenda de Eventos y Clases Magistrales — IFAIC (@creatividad_ec)",
+      "id": "ev-ifaic-taller-mentoria-2026-12-22",
+      "titulo": "Taller Virtual: Mentoría Especializada Itinerante — IFAIC",
       "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
       "disciplinas": [
         "musica",
@@ -1219,14 +1219,49 @@
         "cine",
         "literatura"
       ],
-      "ciudad": "Todo el Ecuador",
+      "ciudad": "Todo el Ecuador / En línea",
       "fecha_inicio": "2026-12-22",
-      "fecha_cierre": "2027-02-28",
-      "hora": "Publicaciones diarias en Instagram",
-      "lugar": "Instagram @creatividad_ec · Nacional",
-      "precio": "Acceso público / según evento",
-      "resumen": "El IFAIC difunde sus eventos presenciales, clases magistrales, convocatorias y activaciones culturales diariamente en su cuenta oficial de Instagram @creatividad_ec.",
-      "url_oficial": "https://www.instagram.com/creatividad_ec/"
+      "fecha_cierre": "2026-12-22",
+      "hora": "15:00",
+      "lugar": "Zoom (ID: 869 0769 3376)",
+      "precio": "Acceso libre (virtual)",
+      "resumen": "Taller virtual informativo sobre el concurso Mentoría Especializada Itinerante (5 proyectos de hasta $5.000; postulaciones hasta el 8 de enero de 2027). Enlace Zoom: https://us06web.zoom.us/j/86907693376.",
+      "url_oficial": "https://www.instagram.com/creatividad_ec/p/DhOGjL7JFFH/"
+    },
+    {
+      "id": "ev-ifaic-ticci-muyu-2026-12-23",
+      "titulo": "El Origen está en la Semilla — Ticci Muyu (Mediación Artística)",
+      "institucion": "Taripak Ideas · Con apoyo del IFAIC",
+      "disciplinas": [
+        "teatro",
+        "literatura"
+      ],
+      "ciudad": "Nacional",
+      "fecha_inicio": "2026-12-23",
+      "fecha_cierre": "2026-12-23",
+      "hora": "16:30",
+      "lugar": "Ex Retén Policial · Barrio Víctor Emilio Valdivieso (Tierras Coloradas)",
+      "precio": "Acceso público",
+      "resumen": "Jornada de mediación artística y educomunicacional para infancias y comunidad sobre saberes ancestrales y soberanía alimentaria, con el apoyo del IFAIC.",
+      "url_oficial": "https://www.instagram.com/taripak_ideas/p/DhOq2Y3PLTC/"
+    },
+    {
+      "id": "ev-ifaic-sozapato-suiza-2027",
+      "titulo": "Historias para Abrazarnos | Suiza 2027 — Encuentro Literario con Sozapato",
+      "institucion": "IntegrArte · Con respaldo del IFAIC",
+      "disciplinas": [
+        "literatura",
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Internacional (Suiza)",
+      "fecha_inicio": "2027-01-10",
+      "fecha_cierre": "2027-01-23",
+      "hora": "Según sede (11:00–19:00 CET)",
+      "lugar": "Zürich, St. Gallen, Biel/Bienne, Bern, Rapperswil-Jona y Luzern",
+      "precio": "Consultar por sede",
+      "resumen": "Gira de lecturas, conversatorios y talleres en Suiza con la autora e ilustradora ecuatoriana Sozapato, respaldada por el concurso Movilidad Estratégica del IFAIC.",
+      "url_oficial": "https://www.instagram.com/integrarte_ch/p/DhOL29KkbUM/"
     }
   ],
   "noticias": [],
