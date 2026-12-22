@@ -53,29 +53,6 @@
 
 ---
 
-## Ilustraciones originales (Musicantes Ilustrado)
-
-Colección de ilustraciones editoriales creadas para **Radar Cultural Ecuador** (`radar-cultural-ec/icons/ilustraciones/`):
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="radar-cultural-ec/icons/ilustraciones/ecuador-identidad.png" width="240" alt="Ecuador y su identidad cultural" /><br />
-      <sub><b>Ecuador y su identidad cultural</b></sub>
-    </td>
-    <td align="center">
-      <img src="radar-cultural-ec/icons/ilustraciones/abdon-calderon.png" width="240" alt="Abdón Calderón y su relato" /><br />
-      <sub><b>Abdón Calderón y su relato</b></sub>
-    </td>
-    <td align="center">
-      <img src="radar-cultural-ec/icons/ilustraciones/pueblos-indigenas.png" width="240" alt="Pueblos y nacionalidades indígenas del Ecuador" /><br />
-      <sub><b>Pueblos y nacionalidades indígenas</b></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ## Actualización automática y privacidad
 
 - **Catálogo cultural en vivo:** un flujo de **GitHub Actions** ejecuta el recolector cada **6 horas** y publica automáticamente `radar-cultural-ec/data/feed.json` y `radar-cultural-ec/data/agenda.ics` en GitHub Pages.
@@ -83,12 +60,16 @@ Colección de ilustraciones editoriales creadas para **Radar Cultural Ecuador** 
 
 ---
 
-## Instalación en modo desarrollador
+## Descarga e instalación en modo desarrollador
 
-1. Clona o descarga este repositorio.
-2. Abre `chrome://extensions` (en Google Chrome) o `edge://extensions` (en Microsoft Edge).
+1. Haz clic en **Code → Download ZIP** (o clona este repositorio) y descomprime la carpeta.
+2. Abre `chrome://extensions` (Google Chrome) o `edge://extensions` (Microsoft Edge).
 3. Activa el **Modo de desarrollador** (*Developer mode*).
-4. Haz clic en **Cargar descomprimida** (*Load unpacked*) y selecciona la carpeta de la extensión que deseas instalar (`radar-cultural-ec`, `focus-reader`, `subtitle-extractor` o `docket-notes`).
+4. Haz clic en **Cargar descomprimida** (*Load unpacked*) y selecciona la carpeta de la extensión que deseas instalar:
+   - `radar-cultural-ec`
+   - `focus-reader`
+   - `subtitle-extractor`
+   - `docket-notes`
 
 ---
 

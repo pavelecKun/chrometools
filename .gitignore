@@ -9,3 +9,11 @@ desktop.ini
 .env.*
 node_modules/
 .superpowers/
+__pycache__/
+*.pyc
+_desde-comet/
+chrome-store-assets/
+docs/
+gemini-sidebar/
+promo-reel-1/
+uartes-directorio/
