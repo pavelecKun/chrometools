@@ -1,6 +1,6 @@
 {
-  "version": 1797957001,
-  "updatedAt": "2026-12-22T16:30:01.791172+00:00",
+  "version": 1797958227,
+  "updatedAt": "2026-12-22T16:50:27.470068+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -2768,6 +2768,19 @@
       "fecha": "2026-12-14"
     },
     {
+      "id": "eluniverso-cultura-00d3cc8422",
+      "titulo": "Britney Spears asegura que escribió su autobiografía por motivos comerciales y pide que dejen de atacar a Justin Timberlake",
+      "disciplinas": [
+        "literatura"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "Spears recordó la publicación de su libro ‘The Woman in Me’, en 2023, y aseguró que actualmente no compartiría detalles de su antigua relación con el cantante.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/gente/britney-spears-asegura-que-escribio-su-autobiografia-por-motivos-comerciales-y-pide-que-dejen-de-atacar-a-justin-timberlake-nota/",
+      "contenido": "Britney Spears volvió a referirse públicamente a su relación con Justin Timberlake, pero esta vez para expresar su respaldo al cantante y cuestionar la exposición que tuvo su historia sentimental en sus propias memorias. A través de un mensaje publicado en Instagram, la artista aseguró que escribió el libro por motivos comerciales y que, en la actualidad, no volvería a compartir detalles de su vida privada.",
+      "fuente": "El Universo — Cultura",
+      "fecha": "2026-12-22"
+    },
+    {
       "id": "eluniverso-cultura-3b34e95099",
       "titulo": "Paola Farías reúne a actrices ecuatorianas para un video navideño: “Amigas y hermanas del camino”",
       "disciplinas": [
@@ -2855,19 +2868,6 @@
       "resumen": "Enero comenzará con tres fechas de Karol G en Quito, mientras que Don Omar cerrará octubre con presentaciones también en Guayaquil.",
       "url_oficial": "https://eluniverso.com/entretenimiento/musica/conciertos-en-ecuador-para-el-2027-karol-g-haash-paulo-londra-y-don-omar-entre-los-artistas-anunciados-nota/",
       "contenido": "La música internacional tendrá una importante presencia en Ecuador durante 2027.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-21"
-    },
-    {
-      "id": "eluniverso-cultura-36be3f0df7",
-      "titulo": "Tini Stoessel y Rodrigo de Paul se casaron en Argentina en una celebración con Lionel Messi entre los invitados",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "Cerca de 300 personas fueron invitadas a la celebración, que también contó con la presencia de artistas, como Maria Becerra, Nicki Nicole y Ricky Montaner.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/tini-stoessel-y-rodrigo-de-paul-se-casaron-en-argentina-en-una-celebracion-con-lionel-messi-entre-los-invitados-nota/",
-      "contenido": "El futbolista argentino Rodrigo de Paul y la cantante y actriz Tini Stoessel celebraron su boda este sábado, 19 de diciembre, en una fiesta realizada en la provincia de Buenos Aires (Argentina). La recepción tuvo lugar en El Dok Haras, un establecimiento ubicado en la ciudad de Exaltación de la Cruz, a unos 90 kilómetros de la capital argentina.",
       "fuente": "El Universo — Cultura",
       "fecha": "2026-12-21"
     },

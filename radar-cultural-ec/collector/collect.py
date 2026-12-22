@@ -7,6 +7,7 @@ y genera un feed.json estático listo para GitHub Pages o Musicantes.
 from __future__ import annotations
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import html as html_lib
 import json
@@ -859,14 +860,26 @@ def run_collection(
     }
 
     if not dry_run:
+        def _collect_one(src: dict[str, Any]) -> tuple[dict[str, Any], list[dict[str, Any]], Exception | None]:
+            try:
+                return src, fetch_source(src), None
+            except Exception as exc:
+                return src, [], exc
+
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            futures = [pool.submit(_collect_one, src) for src in sources]
+            results_by_id: dict[str, list[dict[str, Any]]] = {}
+            for fut in as_completed(futures):
+                src, items, err = fut.result()
+                if err is not None:
+                    print(f"[WARN] {src['id']} omitido ({err})")
+                else:
+                    results_by_id[src["id"]] = items
+                    print(f"[OK] {src['id']}: {len(items)} items")
+
         for src in sources:
             section = src.get("section", "noticias")
-            try:
-                items = fetch_source(src)
-                scraped.setdefault(section, []).extend(items)
-                print(f"[OK] {src['id']}: {len(items)} items")
-            except Exception as exc:
-                print(f"[WARN] {src['id']} omitido ({exc})")
+            scraped.setdefault(section, []).extend(results_by_id.get(src["id"], []))
 
     feed = merge_and_dedupe(manual_data, scraped)
     output_path.parent.mkdir(parents=True, exist_ok=True)
