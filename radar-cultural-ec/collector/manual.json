@@ -2313,6 +2313,21 @@
       "contacto": "Centro Histórico · Calles Bolívar y Rocafuerte · Loja",
       "resumen": "Escenario patrimonial del centro de Loja para obras de teatro, recitales musicales, muestras de danza y festivales escénicos.",
       "url_oficial": "https://agendaculturalloja.com/eventos"
+    },
+    {
+      "id": "srv-cocha-escena-otavalo",
+      "titulo": "Casa de Artes Cocha Escena — Otavalo",
+      "institucion": "Casa de Artes Cocha Escena",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Otavalo",
+      "contacto": "Otavalo · Tel: 098 420 2301 · facebook.com/CochaEscena",
+      "resumen": "Espacio cultural independiente en Otavalo con talleres de música, dibujo, pintura, danza, teatro y programación artística comunitaria.",
+      "url_oficial": "https://www.facebook.com/CochaEscena"
     }
   ]
 }
