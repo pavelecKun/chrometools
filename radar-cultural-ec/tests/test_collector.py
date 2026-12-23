@@ -287,6 +287,55 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(items[0]["hora"], "15:00")
         self.assertIn("Mentoría Especializada Itinerante", items[0]["titulo"])
 
+    def test_parse_apify_facebook_and_filter_non_events(self):
+        posts = [
+            {
+                "url": "https://www.facebook.com/CochaEscena/posts/111",
+                "pageName": "CochaEscena",
+                "time": "2026-07-29T01:23:38.000Z",
+                "text": (
+                    "🎶 Te invitamos a la inauguración del Colchón Musical.\n"
+                    "Sábado 1 de agosto a las 4:30 pm\n"
+                    "Otavalo, Casa de Artes Cocha Escena"
+                ),
+            },
+            {
+                "url": "https://www.facebook.com/CochaEscena/posts/222",
+                "pageName": "CochaEscena",
+                "time": "2026-08-01T12:00:00.000Z",
+                "text": "Nuestro más sentido pésame a la familia por el fallecimiento de un gran maestro del teatro.",
+            },
+            {
+                "url": "https://www.facebook.com/CochaEscena/posts/333",
+                "pageName": "CochaEscena",
+                "time": "2026-08-02T12:00:00.000Z",
+                "text": "¡Felicitaciones a todos los artistas en su día! Feliz cumpleaños a nuestra directora.",
+            },
+            {
+                "url": "https://www.facebook.com/CochaEscena/posts/444",
+                "pageName": "CochaEscena",
+                "time": "2026-08-03T12:00:00.000Z",
+                "text": "🎭🎭🎭🙌🙌🙌",
+            },
+        ]
+        source = {
+            "id": "apify-fb",
+            "name": "Agenda Facebook",
+            "account_names": {"cochaescena": "Casa de Artes Cocha Escena"},
+            "section": "agenda",
+            "default_disciplines": ["teatro", "musica"],
+            "default_city": "Otavalo",
+            "default_venue": "Casa de Artes Cocha Escena · Otavalo",
+        }
+        items = collect.parse_apify_facebook(posts, source, ref_today=date(2026, 7, 29))
+        self.assertEqual(len(items), 3)
+        filtered = [it for it in items if collect.is_event_item(it)]
+        self.assertEqual(len(filtered), 1)
+        self.assertEqual(filtered[0]["institucion"], "Casa de Artes Cocha Escena")
+        self.assertEqual(filtered[0]["fecha_inicio"], "2026-08-01")
+        self.assertEqual(filtered[0]["hora"], "16:30")
+        self.assertEqual(filtered[0]["ciudad"], "Otavalo")
+
 
 if __name__ == "__main__":
     unittest.main()

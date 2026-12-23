@@ -325,16 +325,34 @@ def is_cultural_item(item: dict[str, Any]) -> bool:
 
 EVENT_ITEM_RE = re.compile(
     r"\b("
-    r"clase\s+magistral|clases\s+magistrales|taller|talleres|seminario|conversatorio|"
+    r"clase\s+magistral|clases\s+magistrales|clases\s+de|taller|talleres|seminario|conversatorio|"
     r"charla|ciclo|festival|encuentro|concierto|funci[oó]n|exposici[oó]n|muestra|"
-    r"foro|congreso|coloquio|jornada|evento|eventos|agenda|inauguraci[oó]n"
+    r"foro|congreso|coloquio|jornada|evento|eventos|agenda|inauguraci[oó]n|clausura|"
+    r"presentaci[oó]n|lanzamiento|estreno|proyecci[oó]n|recital|obra|espect[aá]culo|"
+    r"inscripciones\s+abiertas|entrada\s+libre|te\s+invitamos|les\s+invitamos|invita\s+a"
+    r")\b",
+    re.IGNORECASE,
+)
+
+NON_EVENT_RE = re.compile(
+    r"\b("
+    r"p[eé]same|condolencias?|fallecimiento|deceso|en\s+paz\s+descanse|q\.?\s*e\.?\s*p\.?\s*d\.?|"
+    r"nota\s+de\s+pesar|sentido\s+p[eé]same|acompa[ñn]amos\s+en\s+el\s+dolor|"
+    r"lamentamos\s+(?:profundamente\s+)?el\s+(?:fallecimiento|sensible|deceso)|"
+    r"vuela\s+alto|despedimos\s+con\s+dolor|"
+    r"felicitaci[oó]n(?:es)?|felicidades|feliz\s+cumplea[ñn]os|feliz\s+d[ií]a|enhorabuena|"
+    r"orgullo\s+(?:nacional|cultural|ecuatoriano)|saludamos\s+a|homenaje\s+p[oó]stumo|"
+    r"gracias\s+por\s+(?:su\s+asistencia|acompa[ñn]arnos|dejar\s+sus\s+huellitas|participar)|"
+    r"pasamos\s+las\s+mejores\s+vacaciones"
     r")\b",
     re.IGNORECASE,
 )
 
 
 def is_event_item(item: dict[str, Any]) -> bool:
-    text = f"{item.get('titulo', '')} {item.get('resumen', '')}"
+    text = f"{item.get('titulo', '')} {item.get('resumen', '')} {item.get('contenido', '')}"
+    if NON_EVENT_RE.search(text):
+        return False
     return bool(EVENT_ITEM_RE.search(text))
 
 
@@ -750,6 +768,46 @@ def _extract_ig_time(text: str) -> str | None:
     return None
 
 
+def _build_social_event_item(
+    *,
+    source: dict[str, Any],
+    url: str,
+    text: str,
+    inst_name: str,
+    lugar: str,
+    pub_iso: str | None,
+    ref_today: date | None = None,
+) -> dict[str, Any] | None:
+    first_line = next((ln.strip() for ln in text.splitlines() if ln.strip()), "")
+    clean_title = re.sub(r"#\S+", "", first_line).strip(" .·-|—")
+    # Descarta posts vacíos o compuestos únicamente por emojis/símbolos sin palabras.
+    if len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]", clean_title)) < 4:
+        clean_title = re.sub(r"\s+", " ", re.sub(r"#\S+", "", text)).strip()[:120]
+    if len(re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]", clean_title)) < 4:
+        return None
+
+    fecha_inicio = _extract_ig_date(text, pub_iso, ref_today=ref_today)
+    hora = _extract_ig_time(text)
+    combined = f"{clean_title} {text}"
+
+    item: dict[str, Any] = {
+        "id": make_id(source["id"], url),
+        "titulo": clean_title[:160],
+        "institucion": inst_name,
+        "disciplinas": classify_disciplines(combined, source.get("default_disciplines")),
+        "ciudad": detect_city(combined, source.get("default_city", "Nacional")),
+        "lugar": lugar,
+        "resumen": re.sub(r"\s+", " ", text).strip()[:260],
+        "contenido": text,
+        "url_oficial": url,
+    }
+    if fecha_inicio:
+        item["fecha_inicio"] = fecha_inicio
+    if hora:
+        item["hora"] = hora
+    return item
+
+
 def parse_apify_instagram(
     posts: list[dict[str, Any]],
     source: dict[str, Any],
@@ -771,48 +829,82 @@ def parse_apify_instagram(
 
         owner = (post.get("ownerUsername") or "").strip().lstrip("@")
         inst_name = account_names.get(owner.lower()) or source.get("name", f"Instagram @{owner}" if owner else "Instagram")
-        first_line = next((ln.strip() for ln in caption.splitlines() if ln.strip()), "")
-        clean_title = re.sub(r"#\S+", "", first_line).strip(" .·-|—")
-        if len(clean_title) < 6:
-            clean_title = re.sub(r"\s+", " ", re.sub(r"#\S+", "", caption)).strip()[:120]
-
-        pub_iso = parse_iso_date(post.get("timestamp"))
-        fecha_inicio = _extract_ig_date(caption, pub_iso, ref_today=ref_today)
-        hora = _extract_ig_time(caption)
-        combined = f"{clean_title} {caption}"
-
-        item: dict[str, Any] = {
-            "id": make_id(source["id"], url),
-            "titulo": clean_title[:160],
-            "institucion": inst_name,
-            "disciplinas": classify_disciplines(combined, source.get("default_disciplines")),
-            "ciudad": detect_city(combined, source.get("default_city", "Nacional")),
-            "lugar": f"Instagram @{owner}" if owner else source.get("default_venue", inst_name),
-            "resumen": re.sub(r"\s+", " ", caption).strip()[:260],
-            "contenido": caption,
-            "url_oficial": url,
-        }
-        if fecha_inicio:
-            item["fecha_inicio"] = fecha_inicio
-        if hora:
-            item["hora"] = hora
-        items.append(item)
+        lugar = f"Instagram @{owner}" if owner else source.get("default_venue", inst_name)
+        item = _build_social_event_item(
+            source=source,
+            url=url,
+            text=caption,
+            inst_name=inst_name,
+            lugar=lugar,
+            pub_iso=parse_iso_date(post.get("timestamp")),
+            ref_today=ref_today,
+        )
+        if item:
+            items.append(item)
     return items
+
+
+def parse_apify_facebook(
+    posts: list[dict[str, Any]],
+    source: dict[str, Any],
+    ref_today: date | None = None,
+) -> list[dict[str, Any]]:
+    """Parsea items del dataset de Apify Facebook Posts Scraper a eventos de agenda."""
+    if not isinstance(posts, list):
+        return []
+    account_names = source.get("account_names") or {}
+    items: list[dict[str, Any]] = []
+
+    for post in posts:
+        if not isinstance(post, dict):
+            continue
+        url = (post.get("url") or post.get("topLevelUrl") or "").strip()
+        text = (post.get("text") or "").strip()
+        if not url or not text:
+            continue
+
+        page_name = (post.get("pageName") or "").strip()
+        user_name = ((post.get("user") or {}).get("name") or "").strip() if isinstance(post.get("user"), dict) else ""
+        inst_name = (
+            account_names.get(page_name.lower())
+            or user_name
+            or source.get("name", page_name or "Facebook")
+        )
+        lugar = source.get("default_venue") or inst_name
+        pub_iso = parse_iso_date(post.get("time"))
+        item = _build_social_event_item(
+            source=source,
+            url=url,
+            text=text,
+            inst_name=inst_name,
+            lugar=lugar,
+            pub_iso=pub_iso,
+            ref_today=ref_today,
+        )
+        if item:
+            items.append(item)
+    return items
+
+
+def _fetch_apify_task_dataset(source: dict[str, Any]) -> list[dict[str, Any]]:
+    token_env = source.get("token_env", "APIFY_TOKEN")
+    token = os.environ.get(token_env, "").strip()
+    if not token:
+        return []
+    task_id = source["task_id"]
+    api_url = f"https://api.apify.com/v2/actor-tasks/{task_id}/runs/last/dataset/items?token={token}&status=SUCCEEDED"
+    raw = http_get_bytes(api_url, timeout=25)
+    posts = json.loads(raw.decode("utf-8"))
+    return posts if isinstance(posts, list) else []
 
 
 def fetch_source(source: dict[str, Any]) -> list[dict[str, Any]]:
     src_type = source.get("type")
     url = source.get("url", "")
     if src_type == "apify_instagram":
-        token_env = source.get("token_env", "APIFY_TOKEN")
-        token = os.environ.get(token_env, "").strip()
-        if not token:
-            return []
-        task_id = source["task_id"]
-        api_url = f"https://api.apify.com/v2/actor-tasks/{task_id}/runs/last/dataset/items?token={token}&status=SUCCEEDED"
-        raw = http_get_bytes(api_url, timeout=25)
-        posts = json.loads(raw.decode("utf-8"))
-        items = parse_apify_instagram(posts if isinstance(posts, list) else [], source)
+        items = parse_apify_instagram(_fetch_apify_task_dataset(source), source)
+    elif src_type == "apify_facebook":
+        items = parse_apify_facebook(_fetch_apify_task_dataset(source), source)
     elif src_type == "fomento_ifaic":
         raw = http_post_bytes(url, {"institucion": source.get("institucion_hash", "c4ca4238a0b923820dcc509a6f75849b")})
         payload = json.loads(raw.decode("utf-8"))

@@ -339,5 +339,21 @@
     "default_city": "Nacional",
     "filter_events": true,
     "max_items": 15
+  },
+  {
+    "id": "apify-facebook-agenda",
+    "name": "Agenda Cultural Facebook (Cocha Escena)",
+    "type": "apify_facebook",
+    "task_id": "musicantesec~radar-cultural-ec-facebook",
+    "token_env": "APIFY_TOKEN",
+    "account_names": {
+      "cochaescena": "Casa de Artes Cocha Escena"
+    },
+    "section": "agenda",
+    "default_disciplines": ["teatro", "musica", "danza", "visuales"],
+    "default_city": "Otavalo",
+    "default_venue": "Casa de Artes Cocha Escena · Otavalo",
+    "filter_events": true,
+    "max_items": 15
   }
 ]
