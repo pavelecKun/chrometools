@@ -1357,22 +1357,22 @@
         "musica"
       ],
       "ciudad": "Quito",
-      "contacto": "csnm.edu.ec",
-      "resumen": "Carreras de tercer nivel tecnológico en música, instrumento, canto y composición (requiere Registro Nacional y prueba de suficiencia).",
-      "url_oficial": "https://csnm.edu.ec/"
+      "contacto": "Calle Cochapata E12-56 y Manuel Abascal (El Batán) · Tel: (02) 248-6666 ext. 117",
+      "resumen": "Carreras de tercer nivel tecnológico en música, instrumento, canto y composición, además de niveles infantil y juvenil (requiere Registro Nacional y prueba de suficiencia).",
+      "url_oficial": "https://www.csnm.edu.ec/"
     },
     {
       "id": "srv-conservatorio-cuenca",
       "titulo": "Conservatorio Superior “José María Rodríguez”",
-      "institucion": "Conservatorio Superior — Cuenca",
+      "institucion": "Conservatorio Superior Público — Cuenca",
       "disciplinas": [
         "musica",
         "danza"
       ],
       "ciudad": "Cuenca",
-      "contacto": "Muñoz Vernaza y Padre Aguirre · Convocatorias abril–mayo",
-      "resumen": "Formación musical y de danza en niveles iniciales y superiores en el Azuay.",
-      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+      "contacto": "Av. Muñoz Vernaza 5100 y Padre Aguirre · Tel: (07) 420-5334 / (07) 284-7428",
+      "resumen": "Histórica institución pública de formación musical y de danza en niveles iniciales, bachillerato y superiores en el Azuay.",
+      "url_oficial": "https://conservatoriosuperjmr.wixsite.com/josemariarodriguez"
     },
     {
       "id": "srv-conservatorio-loja",
@@ -1382,20 +1382,20 @@
         "musica"
       ],
       "ciudad": "Loja",
-      "contacto": "Admisión vía Registro Nacional",
+      "contacto": "Av. Salvador Bustamante Celi y Orillas del Zamora (Campus Jipiro) · Tel/WA: 099 307 1765 · conservatorio@conservatoriosuperiorsbc.edu.ec",
       "resumen": "Formación musical superior técnica y tecnológica en la provincia de Loja.",
-      "url_oficial": "https://admision.educacion.gob.ec/"
+      "url_oficial": "https://conservatoriosuperiorsbc.edu.ec/"
     },
     {
       "id": "srv-conservatorio-neumane",
-      "titulo": "Conservatorio “Antonio Neumane”",
-      "institucion": "Formación Musical — Guayaquil",
+      "titulo": "Conservatorio Nacional de Música “Antonio Neumane”",
+      "institucion": "Conservatorio Público — Guayaquil",
       "disciplinas": [
         "musica"
       ],
       "ciudad": "Guayaquil",
-      "contacto": "Preinscripción presencial y pruebas de aptitud",
-      "resumen": "Histórico conservatorio de Guayaquil con ciclos formativos musicales en régimen Costa.",
+      "contacto": "Hurtado 506 y Esmeraldas · Tel: (04) 245-0573",
+      "resumen": "Histórico conservatorio público de Guayaquil con ciclos formativos musicales (nivel escolar, ciclo básico y bachillerato en artes musicales) en régimen Costa.",
       "url_oficial": "https://www.educacionsuperior.gob.ec/"
     },
     {
@@ -1985,6 +1985,291 @@
       "contacto": "Av. América y Hernández de Girón (La Mañosca) · Quito · admisiones@iavq.edu.ec · IG: @iavq.ec",
       "resumen": "Institución de educación superior en Quito especializada en Diseño Gráfico y Multimedia, Producción Audiovisual, Sonido y Acústica, Producción Musical y Artes Visuales.",
       "url_oficial": "https://iavq.edu.ec/"
+    },
+    {
+      "id": "srv-conservatorio-rachmaninov",
+      "titulo": "Conservatorio de Música y Artes Sergei Rachmaninov",
+      "institucion": "Conservatorio Particular — Guayaquil",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Urdesa Central, Av. Las Lomas #430 (entre 5ta y 6ta) · Tel: (04) 238-5198 / (04) 283-6347",
+      "resumen": "Conservatorio particular de Guayaquil especializado en enseñanza técnica de piano, violín, guitarra, canto y formación musical temprana.",
+      "url_oficial": "https://www.facebook.com/"
+    },
+    {
+      "id": "srv-conservatorio-rimsky-korsakov",
+      "titulo": "Conservatorio Superior de Música Rimsky-Korsakov",
+      "institucion": "Conservatorio Particular — Guayaquil",
+      "disciplinas": [
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Urdesa Central, Calle Los Cedros #107 y Víctor Emilio Estrada · Tel: (04) 253-0844",
+      "resumen": "Centro particular de formación artística y musical en instrumentos académicos y ballet en Guayaquil.",
+      "url_oficial": "https://www.facebook.com/"
+    },
+    {
+      "id": "srv-conservatorio-paganini",
+      "titulo": "Conservatorio Particular Niccolò Paganini",
+      "institucion": "Conservatorio Particular — Guayaquil",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Cdla. La Garzota 1, Av. Hermano Miguel y Miguel Jijón, Mz. 21, Villa 20",
+      "resumen": "Formación instrumental, canto, música de cámara y dirección orquestal, vinculado a la Fundación Armonía y Orquesta Filarmónica Juvenil de Guayaquil.",
+      "url_oficial": "https://www.facebook.com/"
+    },
+    {
+      "id": "srv-conservatorio-chopin",
+      "titulo": "Conservatorio Particular Federico Chopin",
+      "institucion": "Conservatorio Particular — Guayaquil",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Calle Hurtado #901 y Carchi / Esmeraldas",
+      "resumen": "Histórico conservatorio particular guayaquileño con formación infantil y juvenil en piano, violín, guitarra, vientos, percusión y canto.",
+      "url_oficial": "https://www.facebook.com/"
+    },
+    {
+      "id": "srv-conservatorio-jorge-manzano",
+      "titulo": "Conservatorio de Música Jorge Manzano",
+      "institucion": "Conservatorio Particular — Guayaquil",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Hurtado 901 y Tungurahua · Tel: (04) 237-5032",
+      "resumen": "Institución particular en Guayaquil orientada a la enseñanza instrumental (piano, guitarra) y cursos libres o formativos.",
+      "url_oficial": "https://www.facebook.com/"
+    },
+    {
+      "id": "srv-conservatorio-jaime-mola",
+      "titulo": "Conservatorio Superior de Música Jaime Mola",
+      "institucion": "Conservatorio Público / Fiscomisional — Quito",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Versalles N25-42 y Colón · Tel: (02) 254-0853 / (02) 252-2624",
+      "resumen": "Formación musical académica y superior en Quito con programas infantiles, juveniles y de profesionalización instrumental.",
+      "url_oficial": "https://www.conservatoriojaimemola.edu.ec/"
+    },
+    {
+      "id": "srv-conservatorio-franz-liszt",
+      "titulo": "Conservatorio Franz Liszt",
+      "institucion": "Conservatorio Particular — Quito",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Barón de Carondelet N37B (280) y Sánchez de Ávila · Tel: (02) 227-1210 / 099 449 3643",
+      "resumen": "Conservatorio particular en Quito con programas de formación musical clásica, contemporánea y preparación instrumental.",
+      "url_oficial": "http://franzliszt.edu.ec/"
+    },
+    {
+      "id": "srv-conservatorio-mozarte",
+      "titulo": "Conservatorio Mozarte",
+      "institucion": "Conservatorio Particular — Quito",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Quito",
+      "contacto": "Carlos Arroyo del Río N35-11 y Germán Alemán · Quito",
+      "resumen": "Centro particular de enseñanza musical e instrumental para niños, jóvenes y adultos en Quito.",
+      "url_oficial": "https://conservatoriomozarte.com/"
+    },
+    {
+      "id": "srv-conservatorio-anton-bruckner",
+      "titulo": "Conservatorio Superior de Arte “Anton Bruckner”",
+      "institucion": "Conservatorio Particular — Loja",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Loja",
+      "contacto": "Juan de Salinas #158-33, entre Simón Bolívar y Bernardo Valdivieso · Tel: (07) 257-5511 / 099 769 6832 · info@antonbruckner.edu.ec",
+      "resumen": "Conservatorio particular superior en Loja dedicado a la formación musical académica, instrumental y coral.",
+      "url_oficial": "https://www.antonbruckner.edu.ec/"
+    },
+    {
+      "id": "srv-conservatorio-la-merced",
+      "titulo": "Conservatorio Superior “La Merced”",
+      "institucion": "Conservatorio Particular — Ambato",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Ambato",
+      "contacto": "Ambato · Provincia de Tungurahua",
+      "resumen": "Reconocido conservatorio de la zona central del país con formación académica en diversas especialidades instrumentales y artísticas.",
+      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+    },
+    {
+      "id": "srv-conservatorio-machala",
+      "titulo": "Conservatorio de Música de Machala",
+      "institucion": "Ministerio de Educación — Machala",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Machala",
+      "contacto": "Machala · Provincia de El Oro · Formación pública gratuita",
+      "resumen": "Conservatorio público avalado por el Ministerio de Educación con programas gratuitos en vientos, cuerdas frotadas, percusión, guitarra y canto.",
+      "url_oficial": "https://educacion.gob.ec/"
+    },
+    {
+      "id": "srv-mozarteum-manta",
+      "titulo": "Fundación Mozarteum Manta — Escuela de Música",
+      "institucion": "Fundación Mozarteum Manta",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Manta",
+      "contacto": "Manta · Provincia de Manabí",
+      "resumen": "Escuela de música y programa de acción social con malla curricular de conservatorio y orquestas sinfónicas infanto-juveniles en Manabí.",
+      "url_oficial": "https://mozarteummanta.org/"
+    },
+    {
+      "id": "srv-conservatorio-babahoyo",
+      "titulo": "Conservatorio de Música de Babahoyo “Johann Sebastian Bach”",
+      "institucion": "Conservatorio Público — Babahoyo",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Babahoyo",
+      "contacto": "Babahoyo · Provincia de Los Ríos",
+      "resumen": "Institución de formación y práctica instrumental para niños y jóvenes en la provincia de Los Ríos.",
+      "url_oficial": "https://educacion.gob.ec/"
+    },
+    {
+      "id": "srv-conservatorio-zamora",
+      "titulo": "Conservatorio Superior Nacional de Música “Marcos Antonio Ochoa Muñoz”",
+      "institucion": "Conservatorio Público — Zamora Chinchipe",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Zamora",
+      "contacto": "Ciudad de Zamora (cobertura provincial incluida Yantzaza) · Zamora Chinchipe",
+      "resumen": "Principal referente público de educación musical y conservatorio en la provincia amazónica de Zamora Chinchipe.",
+      "url_oficial": "https://educacion.gob.ec/"
+    },
+    {
+      "id": "srv-istm-ulpiano-torre",
+      "titulo": "Instituto Superior Tecnológico de Música “Luis Ulpiano de la Torre”",
+      "institucion": "Educación Superior Pública — Cotacachi / Imbabura",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cotacachi",
+      "contacto": "Cotacachi · Provincia de Imbabura (cerca de Ibarra)",
+      "resumen": "Instituto público histórico de formación musical técnica y superior en la provincia de Imbabura.",
+      "url_oficial": "https://www.educacionsuperior.gob.ec/"
+    },
+    {
+      "id": "srv-instituto-ines-cobo",
+      "titulo": "Instituto de Música “Inés Cobo Donoso”",
+      "institucion": "Conservatorio / Instituto Público — Cotopaxi",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Latacunga",
+      "contacto": "Cantón Pujilí / Zona Latacunga · Provincia de Cotopaxi",
+      "resumen": "Referente público histórico de educación musical y formación técnico-instrumental para niños y jóvenes en Cotopaxi.",
+      "url_oficial": "https://educacion.gob.ec/"
+    },
+    {
+      "id": "srv-ist-riobamba-musica",
+      "titulo": "Instituto Superior Tecnológico Riobamba — Carrera de Música Popular",
+      "institucion": "IST Riobamba (Público)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Riobamba",
+      "contacto": "Riobamba · Provincia de Chimborazo",
+      "resumen": "Oferta pública gratuita de tercer nivel técnico-tecnológico en Música Popular en la región central interandina.",
+      "url_oficial": "https://istriobamba.edu.ec/"
+    },
+    {
+      "id": "srv-conservatorio-cristobal-ojeda",
+      "titulo": "Conservatorio Particular de Música “Cristóbal Ojeda Dávila”",
+      "institucion": "Conservatorio Particular — Santo Domingo",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Santo Domingo",
+      "contacto": "Santo Domingo de los Tsáchilas",
+      "resumen": "Formación musical avalada por el Ministerio de Educación en piano, guitarra, violín, vientos y percusión, con orquesta juvenil y coros.",
+      "url_oficial": "https://educacion.gob.ec/"
+    },
+    {
+      "id": "srv-ucsg-artes-musicales",
+      "titulo": "UCSG — Licenciatura en Artes Musicales",
+      "institucion": "Universidad Católica de Santiago de Guayaquil (UCSG)",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Guayaquil",
+      "contacto": "Av. Carlos Julio Arosemena Km 1.5 · Guayaquil",
+      "resumen": "Licenciatura en Artes Musicales enfocada en teoría, armonía, entrenamiento auditivo, arreglos, dirección de ensambles y tecnología del sonido.",
+      "url_oficial": "https://www.ucsg.edu.ec/"
+    },
+    {
+      "id": "srv-utpl-artes",
+      "titulo": "UTPL — Carreras de Artes Escénicas y Artes Visuales",
+      "institucion": "Universidad Técnica Particular de Loja (UTPL)",
+      "disciplinas": [
+        "teatro",
+        "danza",
+        "visuales"
+      ],
+      "ciudad": "Loja",
+      "contacto": "San Cayetano Alto s/n · Loja",
+      "resumen": "Oferta presencial en Artes Escénicas (teatro, danza, nuevas tecnologías y economía creativa) y Artes Visuales, además de posgrado en Pedagogía en las Artes.",
+      "url_oficial": "https://www.utpl.edu.ec/"
+    },
+    {
+      "id": "srv-unae-artes",
+      "titulo": "UNAE & UArtes — Pedagogía de las Artes y Humanidades",
+      "institucion": "Universidad Nacional de Educación (UNAE) / UArtes",
+      "disciplinas": [
+        "musica",
+        "teatro",
+        "danza",
+        "visuales",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Azogues",
+      "contacto": "Chuquipata · Azogues (Cañar) · Programa conjunto con UArtes (Guayaquil)",
+      "resumen": "Carrera conjunta UNAE–UArtes orientada a la docencia artística con menciones en artes sonoras, escénicas, visuales, cine y literatura.",
+      "url_oficial": "https://unae.edu.ec/"
+    },
+    {
+      "id": "srv-puce-ibarra-musica",
+      "titulo": "PUCE Sede Ibarra — Escuela de Música",
+      "institucion": "Pontificia Universidad Católica del Ecuador — Sede Ibarra",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Ibarra",
+      "contacto": "Av. Jorge Guzmán Rueda y Av. Aurelio Espinosa Pólit · Ibarra",
+      "resumen": "Escuela de Música y agrupaciones académicas universitarias (Coro, Grupo de Cámara, Grupo Wayra) en Imbabura.",
+      "url_oficial": "https://www.pucesi.edu.ec/"
+    },
+    {
+      "id": "srv-uda-diseno-arte",
+      "titulo": "UDA — Facultad de Diseño, Arquitectura y Arte",
+      "institucion": "Universidad del Azuay (UDA)",
+      "disciplinas": [
+        "visuales",
+        "teatro"
+      ],
+      "ciudad": "Cuenca",
+      "contacto": "Av. 24 de Mayo 7-77 y Hernán Malo · Cuenca",
+      "resumen": "Oferta académica universitaria en diseño gráfico, textil, de objetos e interiores, complementada con talleres culturales de artes visuales y escénicas.",
+      "url_oficial": "https://www.uazuay.edu.ec/"
     }
   ]
 }
