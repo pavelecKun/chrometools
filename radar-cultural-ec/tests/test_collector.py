@@ -336,6 +336,38 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(filtered[0]["hora"], "16:30")
         self.assertEqual(filtered[0]["ciudad"], "Otavalo")
 
+    def test_parse_html_events_excludes_category_paths_and_extracts_date(self):
+        raw_html = (
+            '<a href="/eventos/categoria/teatro">Cat</a>'
+            '<a href="/eventos/este-fin-de-semana">Resumen</a>'
+            '<a href="/eventos/obra-teatro-loja">Obra</a>'
+        )
+        detail_html = (
+            "<html><head>"
+            "<meta name='description' content='Función el martes, 29 de diciembre de 2026 en Teatro Segundo Cueva Celi.'>"
+            "</head><body><h1>Cicatrices de Cristal</h1></body></html>"
+        )
+        source = {
+            "id": "agenda-loja",
+            "name": "Agenda Cultural Loja",
+            "url": "https://agendaculturalloja.com/eventos",
+            "path_filter": "/eventos/",
+            "exclude_paths": ["/categoria/", "/este-fin-de-semana"],
+            "default_disciplines": ["teatro"],
+            "default_city": "Loja",
+            "default_venue": "Teatro Segundo Cueva Celi · Loja",
+        }
+        orig_get = collect.http_get_bytes
+        collect.http_get_bytes = lambda url, timeout=12: detail_html.encode("utf-8")
+        try:
+            items = collect.parse_html_events(raw_html, source)
+        finally:
+            collect.http_get_bytes = orig_get
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["titulo"], "Cicatrices de Cristal")
+        self.assertEqual(items[0]["fecha_inicio"], "2026-12-29")
+        self.assertEqual(items[0]["ciudad"], "Loja")
+
 
 if __name__ == "__main__":
     unittest.main()

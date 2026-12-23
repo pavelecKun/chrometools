@@ -2270,6 +2270,49 @@
       "contacto": "Av. 24 de Mayo 7-77 y Hernán Malo · Cuenca",
       "resumen": "Oferta académica universitaria en diseño gráfico, textil, de objetos e interiores, complementada con talleres culturales de artes visuales y escénicas.",
       "url_oficial": "https://www.uazuay.edu.ec/"
+    },
+    {
+      "id": "srv-teatro-benjamin-carrion-loja",
+      "titulo": "Teatro Nacional Benjamín Carrión Mora — Loja",
+      "institucion": "Teatro Nacional Benjamín Carrión Mora",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Loja",
+      "contacto": "Av. Salvador Bustamante Celi y Agustín Carrión (frente al Parque Jipiro) · Loja",
+      "resumen": "Principal teatro de Loja (900+ butacas), sede de la Orquesta Sinfónica de Loja y escenario estelar del Festival Internacional de Artes Vivas (FIAVL).",
+      "url_oficial": "https://agendaculturalloja.com/eventos"
+    },
+    {
+      "id": "srv-teatro-segundo-cueva-celi-loja",
+      "titulo": "Teatro de Artes Segundo Cueva Celi (CCE Loja)",
+      "institucion": "Casa de la Cultura Ecuatoriana — Núcleo de Loja",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "cine",
+        "literatura"
+      ],
+      "ciudad": "Loja",
+      "contacto": "Bernardo Valdivieso y Rocafuerte · Loja",
+      "resumen": "Sala de la CCE Núcleo de Loja dedicada a teatro independiente, conciertos, ciclos de cine, recitales y presentaciones culturales.",
+      "url_oficial": "https://agendaculturalloja.com/eventos"
+    },
+    {
+      "id": "srv-teatro-bolivar-loja",
+      "titulo": "Teatro Bolívar — Loja",
+      "institucion": "Teatro Bolívar (Centro Histórico de Loja)",
+      "disciplinas": [
+        "teatro",
+        "musica",
+        "danza"
+      ],
+      "ciudad": "Loja",
+      "contacto": "Centro Histórico · Calles Bolívar y Rocafuerte · Loja",
+      "resumen": "Escenario patrimonial del centro de Loja para obras de teatro, recitales musicales, muestras de danza y festivales escénicos.",
+      "url_oficial": "https://agendaculturalloja.com/eventos"
     }
   ]
 }

@@ -450,12 +450,15 @@ def parse_oei_html_items(raw_html: str, source: dict[str, Any]) -> list[dict[str
 def parse_html_events(raw_html: str, source: dict[str, Any]) -> list[dict[str, Any]]:
     base_url = source["url"]
     path_filter = source.get("path_filter", "/eventos/")
+    exclude_paths = source.get("exclude_paths") or []
     max_items = source.get("max_items") or 8
 
     event_urls: list[str] = []
     seen: set[str] = set()
     for href in re.findall(r'href=["\']([^"\']+)["\']', raw_html, re.I):
         if path_filter not in href or "format=ical" in href:
+            continue
+        if any(ex in href for ex in exclude_paths):
             continue
         full_url = urljoin(base_url, href.strip())
         if full_url not in seen:
@@ -495,18 +498,20 @@ def parse_html_events(raw_html: str, source: dict[str, Any]) -> list[dict[str, A
             resumen = f"Función y programación en cartelera de {source['name']}."
 
         disciplines = classify_disciplines(f"{raw_title} {resumen}", source.get("default_disciplines"))
-        items.append(
-            {
-                "id": make_id(source["id"], ev_url),
-                "titulo": raw_title[:160],
-                "institucion": source["name"],
-                "disciplinas": disciplines,
-                "ciudad": source.get("default_city", "Nacional"),
-                "lugar": source.get("default_venue", source["name"]),
-                "resumen": resumen[:240],
-                "url_oficial": ev_url,
-            }
-        )
+        item: dict[str, Any] = {
+            "id": make_id(source["id"], ev_url),
+            "titulo": raw_title[:160],
+            "institucion": source["name"],
+            "disciplinas": disciplines,
+            "ciudad": source.get("default_city", "Nacional"),
+            "lugar": source.get("default_venue", source["name"]),
+            "resumen": resumen[:240],
+            "url_oficial": ev_url,
+        }
+        fecha_inicio = _extract_ig_date(resumen, None)
+        if fecha_inicio:
+            item["fecha_inicio"] = fecha_inicio
+        items.append(item)
     return items
 
 

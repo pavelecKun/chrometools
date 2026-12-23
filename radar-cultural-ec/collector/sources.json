@@ -355,5 +355,22 @@
     "default_venue": "Casa de Artes Cocha Escena · Otavalo",
     "filter_events": true,
     "max_items": 15
+  },
+  {
+    "id": "agenda-cultural-loja",
+    "name": "Agenda Cultural Loja (Teatros y CCE Loja)",
+    "type": "html_events",
+    "url": "https://agendaculturalloja.com/eventos",
+    "path_filter": "/eventos/",
+    "exclude_paths": [
+      "/categoria/",
+      "/esta-semana",
+      "/este-fin-de-semana"
+    ],
+    "section": "agenda",
+    "default_disciplines": ["teatro", "musica", "danza", "visuales"],
+    "default_city": "Loja",
+    "default_venue": "Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja",
+    "max_items": 10
   }
 ]
