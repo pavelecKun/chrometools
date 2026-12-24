@@ -7,7 +7,7 @@ X-WR-CALNAME:Radar Cultural Ecuador — Musicantes
 X-WR-TIMEZONE:America/Guayaquil
 BEGIN:VEVENT
 UID:367d44e8119bab2e@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Navidad de Película con la Filarmónica Municipal de Guayaquil
@@ -17,7 +17,7 @@ URL:https://www.guayaquil.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0aa674b7246db81@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270108
 SUMMARY:Previa 76ª FFF Ambato: Inscripciones y Serenatas Barriales
@@ -27,7 +27,7 @@ URL:https://ambato.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:96d5842c3b8db1da@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20270101
 SUMMARY:Muestras «Sombrero de paja toquilla» y «Huellas del pasado»
@@ -37,7 +37,7 @@ URL:https://www.culturamanabi.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:3755d6dc1e698205@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:36.º Concurso Tradicional de Años Viejos — Portoviejo
@@ -47,7 +47,7 @@ URL:https://www.portoviejo.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:0258784b9c2a495b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20270131
 SUMMARY:Inscripciones Cursos Gratuitos de Instrumentos de Viento
@@ -57,7 +57,7 @@ URL:https://www.esmeraldas.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:8f8ece842c57a145@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Cantonización de Salinas: Desfiles Cívicos y Culturales
@@ -67,7 +67,7 @@ URL:https://www.salinas.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd3f52ce8a5ebd4@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270110
 SUMMARY:Matrículas e Inicio de Clases UPSE (Santa Elena)
@@ -77,7 +77,7 @@ URL:https://www.upse.edu.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca510dac42dfc23@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Concierto Navideño «Voces Juveniles» — ESPOCH
@@ -87,7 +87,7 @@ URL:https://www.espoch.edu.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:5f071beffd1675df@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20270107
 SUMMARY:Festividades y Desfile Central del Niño Rey de Reyes (150 Comparsas)
@@ -97,7 +97,7 @@ URL:https://www.riobamba.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:ac3e567b02337e3e@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:El Junco: Comunidad de Lectura («Mientras dos o más estén presentes\, ya hay lectura»)
@@ -107,7 +107,7 @@ URL:https://sensorial.org.ec/voces/el-junco-comunidad-de-lectura/
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1dac95192b60a2@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270301
 SUMMARY:Súmate a la Agenda de Entrevistas Voces 2027
@@ -117,7 +117,7 @@ URL:https://sensorial.org.ec/voces-sumate/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d4c37d825b60ada@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261221
 SUMMARY:Temporada Navideña: Las Marujas Navideñas\, Las Mariscalas y El Miche Forever
@@ -127,7 +127,7 @@ URL:https://www.buenplan.com.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:a3da9fd8bc8b1744@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Inicio de actividades académicas Posgrados UArtes (Cohorte 2027)
@@ -137,7 +137,7 @@ URL:https://www.uartes.edu.ec/sitio/
 END:VEVENT
 BEGIN:VEVENT
 UID:32a2b73d6d20d5a9@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270213
 SUMMARY:Evaluación de Competencias y Admisiones — Universidad de las Artes (UArtes)
@@ -147,7 +147,7 @@ URL:https://admisiones.uartes.edu.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:a59f37409a0d322c@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261219
 SUMMARY:Inscripción Virtual — Conservatorios e Institutos Superiores Públicos
@@ -157,7 +157,7 @@ URL:https://admision.educacion.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:c13d71dc3bd254a0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Gala de Año Nuevo: “Viena en Guayaquil 2027” — Orquesta Sinfónica de Guayaquil
@@ -167,7 +167,7 @@ URL:https://osg.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:10adf8bf98a0438b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261220
 SUMMARY:Ballet “El Cascanueces” con música en vivo — Orquesta Sinfónica Nacional
@@ -177,7 +177,7 @@ URL:https://www.casadelamusica.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:79a5f90722c6eb4c@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Concierto “Navidad que abraza” — Orquesta Sinfónica de Loja y Coro Polifonar
@@ -187,7 +187,7 @@ URL:https://sinfonicadeloja.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:beb1e776c95cd968@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261219
 SUMMARY:Conciertos Navideños Oficiales — Orquesta Sinfónica de Cuenca
@@ -197,7 +197,7 @@ URL:https://sinfonicacuenca.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:332da7bfe60f7e14@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Kapak Raymi Infantil y Ceremonia Ancestral — Museo Pumapungo
@@ -207,7 +207,7 @@ URL:https://www.culturaypatrimonio.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:7107bdbd87b81316@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Concierto “Navidad para todos” — Fundación Orquesta Sinfónica Juvenil (FOSJE)
@@ -217,7 +217,7 @@ URL:https://fosje.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d3c48896e17fa510@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:“Una noche de cumbia y salsa sinfónica” — OSNE
@@ -227,7 +227,7 @@ URL:https://sinfonicanacional.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:b00d2d56d0e166d2@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261228
 SUMMARY:Museo Nacional del Ecuador (MuNa): Salas permanentes y muestras temporales
@@ -237,7 +237,7 @@ URL:https://museonacional.gob.ec/
 END:VEVENT
 BEGIN:VEVENT
 UID:b598b79817968c53@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Concierto de Temporada: Orquesta Sinfónica Nacional y Coro Mixto
@@ -247,7 +247,7 @@ URL:https://teatrosucre.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:e44e396d9fe170da@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20280101
 SUMMARY:OEI Ecuador — Agenda de Eventos\, Simposios y Encuentros Culturales
@@ -257,7 +257,7 @@ URL:https://oei.int/eventos/
 END:VEVENT
 BEGIN:VEVENT
 UID:17430f150c29fb29@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Encendido de la Navidad — Teatro Sánchez Aguilar
@@ -267,7 +267,7 @@ URL:https://www.teatrosanchezaguilar.org/#encendido-navidad-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:3281629c56f33ba1@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261208
 SUMMARY:Navidad Sinfónica — Teatro Sánchez Aguilar & Orquesta Sinfónica de Guayaquil
@@ -277,7 +277,7 @@ URL:https://www.teatrosanchezaguilar.org/#navidad-sinfonica-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:3a279a17f10b7c8a@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261224
 SUMMARY:Funciones Especiales de Temporada y Clausura — Teatro Sánchez Aguilar
@@ -287,7 +287,7 @@ URL:https://www.teatrosanchezaguilar.org/#cierre-temporada-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:7867b9d7b935b06f@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Luz Pinos en Concierto — Teatro Sánchez Aguilar
@@ -297,7 +297,7 @@ URL:https://www.teatrosanchezaguilar.org/#luz-pinos-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9f818969a7e2313e@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Giselle (Ballet Clásico) — Teatro Sánchez Aguilar
@@ -307,7 +307,7 @@ URL:https://www.teatrosanchezaguilar.org/#giselle-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9a7196b5553f4107@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270301
 SUMMARY:Temporada de Conciertos — Teatro Centro Cívico Eloy Alfaro (Casa de la OSG)
@@ -317,7 +317,7 @@ URL:https://osg.gob.ec/#agenda-centro-civico
 END:VEVENT
 BEGIN:VEVENT
 UID:6024cf2bd1f005d3@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20270301
 SUMMARY:Agenda Cultural Semanal y Mensual — Alianza Francesa de Cuenca
@@ -327,7 +327,7 @@ URL:https://afcuenca.org.ec/agenda-cultural/
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a1671272f455f0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Taller Virtual: Mentoría Especializada Itinerante — IFAIC
@@ -337,7 +337,7 @@ URL:https://www.instagram.com/creatividad_ec/p/DhOGjL7JFFH/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7e288b7b9e073c0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:El Origen está en la Semilla — Ticci Muyu (Mediación Artística)
@@ -347,7 +347,7 @@ URL:https://www.instagram.com/taripak_ideas/p/DhOq2Y3PLTC/
 END:VEVENT
 BEGIN:VEVENT
 UID:5525b5ec96b37a1f@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270124
 SUMMARY:Historias para Abrazarnos | Suiza 2027 — Encuentro Literario con Sozapato
@@ -357,7 +357,7 @@ URL:https://www.instagram.com/integrarte_ch/p/DhOL29KkbUM/
 END:VEVENT
 BEGIN:VEVENT
 UID:37f2685d5eb34ecb@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251216
 DTEND;VALUE=DATE:20251217
 SUMMARY:Por convenio UArtes – Fasinarm\, en MZ14 hubo danza y un “Nacimiento viviente”\; obras las dirigió la graduada Karol Viera
@@ -367,7 +367,7 @@ URL:http://mz14.uartes.edu.ec/por-convenio-uartes-fasinarm-en-el-mz14-se-present
 END:VEVENT
 BEGIN:VEVENT
 UID:00124e47050cb551@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251125
 DTEND;VALUE=DATE:20251126
 SUMMARY:UA Festival Cole se inspiró en Guayaquil y su Ruta Centro\; final y premiación desataron emociones en la calle Panamá
@@ -377,7 +377,7 @@ URL:http://mz14.uartes.edu.ec/ua-festival-cole-2025-se-inspiro-en-guayaquil-y-su
 END:VEVENT
 BEGIN:VEVENT
 UID:7507380ea6d6e6c2@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251030
 DTEND;VALUE=DATE:20251031
 SUMMARY:UArtes y CDH mantienen un convenio de cooperación y en ese marco se realizó en el MZ14 el cierre de “Aulas Abiertas”
@@ -387,7 +387,7 @@ URL:http://mz14.uartes.edu.ec/uartes-y-cdh-mantienen-un-convenio-de-cooperacion-
 END:VEVENT
 BEGIN:VEVENT
 UID:9604d6c4eac7ee68@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251028
 DTEND;VALUE=DATE:20251029
 SUMMARY:Festival de Salsa que organizó la UArtes para Ruta Centro se tomó la calle Panamá
@@ -397,7 +397,7 @@ URL:http://mz14.uartes.edu.ec/festival-de-salsa-que-organizo-la-uartes-en-el-mar
 END:VEVENT
 BEGIN:VEVENT
 UID:7996a6cd9b00c571@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251001
 DTEND;VALUE=DATE:20251002
 SUMMARY:Muestra “Extramuros. Brincar barreras… Abrir caminos” recoge la memoria social y colectiva de comunidades quiteñas
@@ -407,7 +407,7 @@ URL:http://mz14.uartes.edu.ec/la-memoria-social-y-colectiva-de-comunidades-quite
 END:VEVENT
 BEGIN:VEVENT
 UID:66fd1e05894cac2d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20250911
 DTEND;VALUE=DATE:20250912
 SUMMARY:Segundo día de jornada interuniversitaria\, en la Plaza Pública\; hubo presentación de proyectos\, muestra y evento sonoro
@@ -417,7 +417,7 @@ URL:http://mz14.uartes.edu.ec/segundo-dia-de-jornada-interuniversitaria-en-la-pl
 END:VEVENT
 BEGIN:VEVENT
 UID:0118d914887c0034@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20250911
 DTEND;VALUE=DATE:20250912
 SUMMARY:BIENALSUR 2025 inauguró dos muestras en la UArtes\, una de las sedes en Ecuador del evento cultural que recorre el mundo
@@ -427,7 +427,7 @@ URL:http://mz14.uartes.edu.ec/bienalsur-2025-inauguro-dos-muestras-en-la-uartes/
 END:VEVENT
 BEGIN:VEVENT
 UID:25b242d92642cff4@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20250827
 DTEND;VALUE=DATE:20250828
 SUMMARY:“Fantasmas en la máquina”\, muestra de procesos de los estudiantes de la Maestría en Artes Visuales y Nuevos Medios
@@ -437,7 +437,7 @@ URL:http://mz14.uartes.edu.ec/fantasmas-en-la-maquina-muestra-de-los-procesos-cr
 END:VEVENT
 BEGIN:VEVENT
 UID:2a2b3fbf9db5bd30@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20250603
 DTEND;VALUE=DATE:20250604
 SUMMARY:Convocatoria Institucional 2025 UArtes Ediciones – Plan de Publicaciones 2026
@@ -447,7 +447,7 @@ URL:http://mz14.uartes.edu.ec/convocatoria-institucional-2025-uartes-ediciones-p
 END:VEVENT
 BEGIN:VEVENT
 UID:8da220877c39d32b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20250404
 DTEND;VALUE=DATE:20250405
 SUMMARY:En cooperación interuniversitaria con la UG\, el MZ14 UArtes desarrolló el taller “Prototipado de Mobiliario Serial”
@@ -457,7 +457,7 @@ URL:http://mz14.uartes.edu.ec/en-cooperacion-interuniversitaria-con-la-ug-el-mz1
 END:VEVENT
 BEGIN:VEVENT
 UID:da0fc83acfb873f2@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Episodio 10 de Chill & Bach: Igor Stravinsky
@@ -467,7 +467,7 @@ URL:https://osg.gob.ec/2026/07/03/episodio-10-de-chill-bach-igor-stravinsky/
 END:VEVENT
 BEGIN:VEVENT
 UID:4ac5076eba832ed6@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Convocatoria Audiciones – Viola
@@ -477,7 +477,7 @@ URL:https://osg.gob.ec/2026/07/03/convocatoria-audiciones-viola/
 END:VEVENT
 BEGIN:VEVENT
 UID:66b0f4b6ddf5549d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
 SUMMARY:Rendición de Cuentas 2025
@@ -487,7 +487,7 @@ URL:https://osg.gob.ec/2026/03/24/rendicion-de-cuentas-2025/
 END:VEVENT
 BEGIN:VEVENT
 UID:b81f7b1397a999a6@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:Inteligencia musical de Chill&Bach
@@ -497,7 +497,7 @@ URL:https://osg.gob.ec/2026/03/12/inteligencia-musical-de-chillbach/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7814671db7158f0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
 SUMMARY:Ecuador busca a sus próximos representantes para la Orquesta Juvenil Iberoamericana 2026
@@ -507,7 +507,7 @@ URL:https://osg.gob.ec/2026/03/10/ecuador-busca-a-sus-proximos-representantes-pa
 END:VEVENT
 BEGIN:VEVENT
 UID:fa63a70c654c612d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260204
 DTEND;VALUE=DATE:20260205
 SUMMARY:Episodio 5 de Chill&Bach | Música contra la barbarie
@@ -517,7 +517,7 @@ URL:https://osg.gob.ec/2026/02/04/episodio-5-de-chillbach-musica-contra-la-barba
 END:VEVENT
 BEGIN:VEVENT
 UID:3231c155e756fc02@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:Gala de Año Nuevo 2026\, nuevo álbum de la Orquesta Sinfónica de Guayaquil
@@ -527,7 +527,7 @@ URL:https://osg.gob.ec/2026/02/03/gala-de-ano-nuevo-2026-nuevo-album-de-la-orque
 END:VEVENT
 BEGIN:VEVENT
 UID:1d06427fb07e022b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
 SUMMARY:PLAN ANUAL DE CONTRATACIÓN (PAC) 2026
@@ -537,7 +537,7 @@ URL:https://osg.gob.ec/2026/01/15/plan-anual-de-contratacion-pac-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:59989e4b0f8aaa56@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260115
 DTEND;VALUE=DATE:20260116
 SUMMARY:PLAN OPERATIVO ANUAL (POA) 2026
@@ -547,7 +547,7 @@ URL:https://osg.gob.ec/2026/01/15/plan-operativo-anual-poa-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e9df7d990c2dc1e@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260114
 DTEND;VALUE=DATE:20260115
 SUMMARY:📢CONVOCATORIA IBERORQUESTAS ABIERTA: Galardón Jóvenes Intérpretes
@@ -557,7 +557,7 @@ URL:https://osg.gob.ec/2026/01/14/%f0%9f%93%a2convocatoria-iberorquestas-abierta
 END:VEVENT
 BEGIN:VEVENT
 UID:819bb51d032eadf5@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Concierto Clausura Seminario Dirección Orquestal
@@ -567,7 +567,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/09/03/concierto-clausura-seminar
 END:VEVENT
 BEGIN:VEVENT
 UID:92420671c59eedf3@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:La novena sinfonía de Beethoven con coros y solistas
@@ -577,7 +577,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:137d0793a42d238c@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:LO TOME PRESTADO Verónica Tola
@@ -587,7 +587,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:ca9fecba6685b993@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:Concierto aniversario 54
@@ -597,7 +597,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:48aa7ec769efb9a1@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (jueves)
@@ -607,7 +607,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:2effb60d4f9e82e9@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:DOS DIAS\, DOS MUNDOS\, UNA ORQUESTA. (viernes)
@@ -617,7 +617,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:03ed90e94431fa17@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:CONCIERTO DE CLAUSURA DE LA II EDICIÓN DEL SEMINARIO DE DIRECCIÓN ORQUESTAL
@@ -627,7 +627,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:a3181fdb1a9b0675@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:Elige Crear Cuenca
@@ -637,7 +637,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:1f6cdba3cd48b08b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:PASILLLO ECUATORIANO SINFÓNICO
@@ -647,7 +647,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:445b9158c67b9d09@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:2026 II Temporada Beethoven y Thaikovsky
@@ -657,7 +657,7 @@ URL:https://www.sinfonicacuenca.gob.ec/osc/2026/06/24/amorfuegoyvirtuosismo-2-2-
 END:VEVENT
 BEGIN:VEVENT
 UID:d1d07e81fc154ab4@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251202
 DTEND;VALUE=DATE:20251203
 SUMMARY:Agenda de actividades. Diciembre 2025
@@ -667,7 +667,7 @@ URL:https://sinfonicadeloja.gob.ec/agenda-de-actividades-diciembre-2025/
 END:VEVENT
 BEGIN:VEVENT
 UID:7604ff19cfb8bf01@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251027
 DTEND;VALUE=DATE:20251028
 SUMMARY:Metodología y resolución para la preselección de Director/a titular de la Orquesta Sinfónica de Loja
@@ -677,7 +677,7 @@ URL:https://sinfonicadeloja.gob.ec/metodologia-y-resolucion-para-la-preseleccion
 END:VEVENT
 BEGIN:VEVENT
 UID:4e67af4d594900bd@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20251017
 DTEND;VALUE=DATE:20251018
 SUMMARY:CONVOCATORIA A AUDICIONES
@@ -687,7 +687,7 @@ URL:https://sinfonicadeloja.gob.ec/convocatoria-a-audiciones/
 END:VEVENT
 BEGIN:VEVENT
 UID:94792b0955d34140@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220412
 DTEND;VALUE=DATE:20220413
 SUMMARY:Concierto de Semana Santa
@@ -697,7 +697,7 @@ URL:https://sinfonicadeloja.gob.ec/concierto-de-semana-santa/
 END:VEVENT
 BEGIN:VEVENT
 UID:093365d389bc16d0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220411
 DTEND;VALUE=DATE:20220412
 SUMMARY:OSL presentó a su Director Titular\, Maestro Iñigo Pirfano
@@ -707,7 +707,7 @@ URL:https://sinfonicadeloja.gob.ec/osl-presento-a-su-director-titular-maestro-in
 END:VEVENT
 BEGIN:VEVENT
 UID:03daa1711025158e@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220322
 DTEND;VALUE=DATE:20220323
 SUMMARY:Director coreano ofrece concierto con la Orquesta Sinfónica de Loja
@@ -717,7 +717,7 @@ URL:https://sinfonicadeloja.gob.ec/director-coreano-ofrece-concierto-con-la-orqu
 END:VEVENT
 BEGIN:VEVENT
 UID:939bf73c714c8607@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220316
 DTEND;VALUE=DATE:20220317
 SUMMARY:Maestro Augusto Carrión\, toma la batuta de la Sinfónica de Loja como director invitado
@@ -727,7 +727,7 @@ URL:https://sinfonicadeloja.gob.ec/maestro-augusto-carrion-toma-la-batuta-de-la-
 END:VEVENT
 BEGIN:VEVENT
 UID:c559c0c16d58aa3f@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220223
 DTEND;VALUE=DATE:20220224
 SUMMARY:DÉBORA\, otra mirada a la novela de Pablo Palacio
@@ -737,7 +737,7 @@ URL:https://sinfonicadeloja.gob.ec/debora-otra-mirada-a-la-novela-de-pablo-palac
 END:VEVENT
 BEGIN:VEVENT
 UID:45505f27dde140bb@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220208
 DTEND;VALUE=DATE:20220209
 SUMMARY:SERENATA\, II CONCIERTO DE TEMPORADA DE LA ORQUESTA SINFÓNICA DE LOJA
@@ -747,7 +747,7 @@ URL:https://sinfonicadeloja.gob.ec/serenata-ii-concierto-de-temporada-de-la-orqu
 END:VEVENT
 BEGIN:VEVENT
 UID:fd01f74a7eee154d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20220204
 DTEND;VALUE=DATE:20220205
 SUMMARY:CONCIERTO DE INICIO DE LA I TEMPORADA 2022
@@ -757,7 +757,7 @@ URL:https://sinfonicadeloja.gob.ec/218197/
 END:VEVENT
 BEGIN:VEVENT
 UID:7d002d90c0286305@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260721
 DTEND;VALUE=DATE:20260722
 SUMMARY:El IFAIC presenta el Ciclo de Clases Magistrales «Puentes»: Herramientas para la internacionalización de la música independiente
@@ -766,8 +766,28 @@ DESCRIPTION:IFAIC — Clases Magistrales y Eventos | En el marco del programa Pu
 URL:https://creatividad.gob.ec/2026/07/21/programa-puentes-un-ciclo-de-clases-magistrales-para-impulsar-la-industria-musical-independiente/
 END:VEVENT
 BEGIN:VEVENT
+UID:80f6b559f1497126@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20260702
+DTEND;VALUE=DATE:20260703
+SUMMARY:Colombia será la sede de la cuarta edición de la Orquesta Juvenil Iberoamericana 2026
+LOCATION:Nacional
+DESCRIPTION:IFAIC — Clases Magistrales y Eventos | Del 14 al 20 de julio de 2026\, Colombia se convertirá en el epicentro musical de la región al acoger la cuarta edición de la Orquesta Juvenil Iberoamericana (OJI 2026). Esta destacada iniciativa del Programa Iberorquestas Juveniles reunirá a 78 jóvenes intérpr | https://creatividad.gob.ec/2026/07/02/colombia-sera-la-sede-de-la-cuarta-edicion-de-la-orquesta-juvenil-iberoamericana-2026/
+URL:https://creatividad.gob.ec/2026/07/02/colombia-sera-la-sede-de-la-cuarta-edicion-de-la-orquesta-juvenil-iberoamericana-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7bb7abeaab0961@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Camino a Loja 2026: Convocatoria prioriza la descentralización artística en cuatro provincias con USD 60.000 en incentivos
+LOCATION:Loja
+DESCRIPTION:IFAIC — Clases Magistrales y Eventos | Con un enfoque técnico diseñado para fortalecer las capacidades creativas en territorio\, el Instituto de Fomento a las Artes\, Innovación y Creatividades (IFAIC) formalizó los lineamientos de la convocatoria pública para el Programa Nacional Camino a Loja 2026. | https://creatividad.gob.ec/2026/06/30/camino-a-loja-2026-convocatoria-prioriza-la-descentralizacion-artistica-en-cuatro-provincias-con-usd-60-000-en-incentivos/
+URL:https://creatividad.gob.ec/2026/06/30/camino-a-loja-2026-convocatoria-prioriza-la-descentralizacion-artistica-en-cuatro-provincias-con-usd-60-000-en-incentivos/
+END:VEVENT
+BEGIN:VEVENT
 UID:171350dc870faaad@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:La técnica detrás de la escena: cómo producir en espacios medianos y pequeños
@@ -777,7 +797,7 @@ URL:https://creatividad.gob.ec/2026/06/19/la-tecnica-detras-de-la-escena-como-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:7d58bfa0256abd5b@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:Sin estrategia\, la IA solo multiplica el caos: IFAIC abre clase magistral de Inteligencia Artificial para el sector cultural
@@ -787,7 +807,7 @@ URL:https://creatividad.gob.ec/2026/06/19/sin-estrategia-la-ia-solo-multiplica-e
 END:VEVENT
 BEGIN:VEVENT
 UID:7cf739dc43624073@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:Detrás del telón: La magia y seguridad de la tramoya escénica se revelan en una clase magistral gratuita
@@ -797,7 +817,7 @@ URL:https://creatividad.gob.ec/2026/06/09/detras-del-telon-la-magia-y-seguridad-
 END:VEVENT
 BEGIN:VEVENT
 UID:ff12940c73f30d1d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:Ibermúsicas celebra 15 años con el lanzamiento de 15 convocatorias históricas para el sector musical
@@ -807,7 +827,7 @@ URL:https://creatividad.gob.ec/2026/06/01/ibermusicas-celebra-15-anos-con-el-lan
 END:VEVENT
 BEGIN:VEVENT
 UID:53fa113447643ccf@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:NOVIEMBRE | PROGRAMA CULTURAL — Alianza Francesa de Quito
@@ -817,7 +837,7 @@ URL:https://www.afquito.org.ec/agenda-cultural/
 END:VEVENT
 BEGIN:VEVENT
 UID:4805e79cf10688c7@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Inauguración Exposición Culturas del Agua
@@ -827,7 +847,7 @@ URL:https://centroaleman.org/eventos/inauguracion-exposicion-culturas-del-agua/
 END:VEVENT
 BEGIN:VEVENT
 UID:d739336fe358ef34@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:Inauguración Exposición “NEOVERSOS: Tres artistas\, múltiples realidades”
@@ -837,7 +857,7 @@ URL:https://centroaleman.org/eventos/inauguracion-exposicion-neoversos-tres-arti
 END:VEVENT
 BEGIN:VEVENT
 UID:03584f62a8c93186@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261008
 DTEND;VALUE=DATE:20261009
 SUMMARY:Inauguración exposición: ‘Identidades” de un colectivo internacional.
@@ -847,7 +867,7 @@ URL:https://centroaleman.org/eventos/inauguracion-exposicion-identidades-de-un-c
 END:VEVENT
 BEGIN:VEVENT
 UID:699557422773010d@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Misa Luterana en alemán
@@ -857,7 +877,7 @@ URL:https://centroaleman.org/eventos/misa-luterana-en-aleman-4/
 END:VEVENT
 BEGIN:VEVENT
 UID:40e0501fc1ccbdf3@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Érase una vez en Quito
@@ -867,7 +887,7 @@ URL:https://asociacion-humboldt.org.ec/events/erase-una-vez-en-quito-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d3db36d17a4b669@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Die Theorie von Allem (La teoría del todo)
@@ -877,7 +897,7 @@ URL:https://asociacion-humboldt.org.ec/events/die-theorie-von-allem/
 END:VEVENT
 BEGIN:VEVENT
 UID:ecdd3a1d71466e84@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Weihnachtsmarkt
@@ -887,7 +907,7 @@ URL:https://asociacion-humboldt.org.ec/events/weihnachtsmarkt-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0b733d5a7dd3ceb5@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Cine Club del Gato Naranja
@@ -897,7 +917,7 @@ URL:https://asociacion-humboldt.org.ec/events/cine-club-del-gato-naranja-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae0f5de54021f0ba@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Píramo y Tisbe: 111 modos de largarse
@@ -907,7 +927,7 @@ URL:https://asociacion-humboldt.org.ec/events/piramo-y-tisbe-111-modos-de-largar
 END:VEVENT
 BEGIN:VEVENT
 UID:53944b0c70ac80f5@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Píramo y Tisbe: 111 modos de largarse
@@ -917,7 +937,7 @@ URL:https://asociacion-humboldt.org.ec/events/piramo-y-tisbe-111-modos-de-largar
 END:VEVENT
 BEGIN:VEVENT
 UID:43f212c8452029ca@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Festival Equis
@@ -927,7 +947,7 @@ URL:https://asociacion-humboldt.org.ec/events/festival-equis/
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6ae0f2a9e845ba@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Draw A Line – Trazar una línea
@@ -937,7 +957,7 @@ URL:https://asociacion-humboldt.org.ec/events/draw-a-line-trazar-una-linea/
 END:VEVENT
 BEGIN:VEVENT
 UID:50c2f83be8eb756f@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Digital Concert Hall
@@ -947,12 +967,182 @@ URL:https://asociacion-humboldt.org.ec/events/digital-concert-hall-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:63e67168163fb1a0@musicantesec.com
-DTSTAMP:20261223T184604Z
+DTSTAMP:20261224T182445Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Las Reinas Indias
 LOCATION:Teatro Sucre · Quito
 DESCRIPTION:Asociación Humboldt / Centro Goethe (Quito) | ÓPERA Las Reinas Indias Colectiva Yama Teatro Nacional Sucre Jueves 12\, viernes 13 y sábado 14 de noviembre\; 19h Entrada $20\, de venta en la boletería del Teatro Nacional Sucre y en línea en teatrosucre.com La Colectiva Yama regresa a los escenarios con una pr | https://asociacion-humboldt.org.ec/events/las-reinas-indias/
 URL:https://asociacion-humboldt.org.ec/events/las-reinas-indias/
+END:VEVENT
+BEGIN:VEVENT
+UID:e895c00b17bbbbc8@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🌱 ¡Gracias a sus aportes seguimos construyendo la normativa cultural!
+LOCATION:Instagram @creatividad_ec · Nacional
+DESCRIPTION:IFAIC — Instituto de Fomento a las Artes\, Innovación y Creatividades | 🌱 ¡Gracias a sus aportes seguimos construyendo la normativa cultural! Con gran acogida concluimos la primera etapa de socialización de la Propuesta de Reglamento para la Implementación de la Red de Gestión Cultural Comunitaria. 🤝🎭 💬 A través de encuentros pres | https://www.instagram.com/p/DhTsznvCMDr/
+URL:https://www.instagram.com/p/DhTsznvCMDr/
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7cf0145dbeec43@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🎻 La música abre nuevas oportunidades
+LOCATION:Instagram @alzaalzaecuador · Nacional
+DESCRIPTION:Agenda Cultural Instagram (IFAIC) | 15:00 | 🎻 La música abre nuevas oportunidades. Movimiento Sonoro: Armonía que Trasciende invita a niñas\, niños y jóvenes\, a partir de los 5 años\, a participar en sus talleres gratuitos de formación musical en Cayambe. 🎼 Solfeo\, armonía\, música de cámara y orquesta. 📅  | https://www.instagram.com/p/DhQ7wFfo8TA/
+URL:https://www.instagram.com/p/DhQ7wFfo8TA/
+END:VEVENT
+BEGIN:VEVENT
+UID:5096c7045d208dab@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:✨ ¡Un 2026 de trabajo colectivo que fortalece el arte y la cultura de Ecuador!
+LOCATION:Instagram @creatividad_ec · Nacional
+DESCRIPTION:IFAIC — Instituto de Fomento a las Artes\, Innovación y Creatividades | ✨ ¡Un 2026 de trabajo colectivo que fortalece el arte y la cultura de Ecuador! 📲 Te invitamos a revisar un resumen de los resultados de nuestra gestión del último año en el que inyectamos más de 💰5.2 millones de dólares para el desarrollo de proyectos artístic | https://www.instagram.com/p/DhSyh37CGlw/
+URL:https://www.instagram.com/p/DhSyh37CGlw/
+END:VEVENT
+BEGIN:VEVENT
+UID:168a1b22d3fb13b5@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🔔¡ESTE SÁBADO!
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | 16:00 | 🔔¡ESTE SÁBADO! Kikuyo Editorial invita a dar la bienvenida a Urkukuna\, un libro de autoría de la fotógrafa y escritora kichwa Wayra Ana Velásquez y la ilustradora y dibujante chilena Antonieta Corvalán. 📖🌋 Este sábado nos encontraremos para compartir un espaci | https://www.facebook.com/CochaEscena/posts/pfbid0HpNh8vvMzvLR7f2jmGP4N26rwdXSxWqUBDSHJYoPEzNsGrfidhn3UxjRpBCFHwgXl
+URL:https://www.facebook.com/CochaEscena/posts/pfbid0HpNh8vvMzvLR7f2jmGP4N26rwdXSxWqUBDSHJYoPEzNsGrfidhn3UxjRpBCFHwgXl
+END:VEVENT
+BEGIN:VEVENT
+UID:da2318ff4b89a0f3@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Clases de Guitarra 🎼
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | Clases de Guitarra 🎼 Explora nuestro mundo musical mientras aprendes guitarra desde cero. 🎶 Técnica 🎶 Creación 🎶 Repertorio nacional e internacional Lugar: Casa de Artes Cocha Escena Horario: Martes y Jueves 4:00pm ¡Inscríbete! 🎸 ☀️ Déjanos un mensaje para más | https://www.facebook.com/reel/2805787096523166/
+URL:https://www.facebook.com/reel/2805787096523166/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ea367d235a98100@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Este sábado 28 de noviembre a las 19:00
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | 19:00 | Este sábado 28 de noviembre a las 19:00 💃🏻Una obra danzada por el colectivo Pacha\, bajo la dirección de Mauricio Muñoz ¡Te esperamos! | https://www.facebook.com/reel/2162416284633951/
+URL:https://www.facebook.com/reel/2162416284633951/
+END:VEVENT
+BEGIN:VEVENT
+UID:a627895f6040f1e0@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Clases de Guitarra 🎼
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | Clases de Guitarra 🎼 Explora nuestro mundo musical mientras aprendes guitarra desde cero. 🎶 Técnica 🎶 Creación 🎶 Repertorio nacional e internacional Lugar: Casa de Artes Cocha Escena Horario: Martes y Jueves 3:30pm ¡Inscríbete! 🎸 ☀️ Déjanos un mensaje para más | https://www.facebook.com/CochaEscena/posts/pfbid02idesefg1YktjMhZab24ZqmtucvyShLKo5NNogi7Ts5PLJT9ac12SqFbbReoRpgiel
+URL:https://www.facebook.com/CochaEscena/posts/pfbid02idesefg1YktjMhZab24ZqmtucvyShLKo5NNogi7Ts5PLJT9ac12SqFbbReoRpgiel
+END:VEVENT
+BEGIN:VEVENT
+UID:63cbb59ab3a17081@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:✨La Casa de Artes presenta su agenda de octubre✨
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | ✨La Casa de Artes presenta su agenda de octubre✨ 🎭Listos para compartir emociones profundas y maravillarnos con el talento de nuestras invitadas. ✨¡Los esperamos! #arte #cultura #magia #teatro #otavalo | https://www.facebook.com/CochaEscena/posts/pfbid0Ltw62HustDfWL9iNsJqPNCYdajV6aKMcetKrG9qwirnGwSu9HSqTDUGsYsBP7Tk4l
+URL:https://www.facebook.com/CochaEscena/posts/pfbid0Ltw62HustDfWL9iNsJqPNCYdajV6aKMcetKrG9qwirnGwSu9HSqTDUGsYsBP7Tk4l
+END:VEVENT
+BEGIN:VEVENT
+UID:75c6a2da259ae1ec@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:🤩 La Casa de Artes presenta su agenda de agosto con la gran clausura de los talleres vacacionales
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | 🤩 La Casa de Artes presenta su agenda de agosto con la gran clausura de los talleres vacacionales. 😌 Ven a disfrutar del talento de los participantes en las muestras finales de danza andina\, danza urbana\, ballet\, teatro\, música y dibujo. 🙌🏼 Acompáñanos a celeb | https://www.facebook.com/CochaEscena/posts/pfbid02q7LUVqxj99H5Jh19Mko4h83ieai2iZarMw5Ugo8TRmRCiNKpJzrX5TE7a7ZKFW3Gl
+URL:https://www.facebook.com/CochaEscena/posts/pfbid02q7LUVqxj99H5Jh19Mko4h83ieai2iZarMw5Ugo8TRmRCiNKpJzrX5TE7a7ZKFW3Gl
+END:VEVENT
+BEGIN:VEVENT
+UID:45e5ef648e16f63d@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:🎻 Concierto de Violín 2026
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | 10:00 | 🎻 Concierto de Violín 2026 ✨ La música nace del esfuerzo\, florece con la disciplina y cobra vida cuando se comparte. Nuestros estudiantes culminan una etapa de aprendizaje y desean invitarte a un concierto donde cada obra interpretada refleja dedicación\, creci | https://www.facebook.com/CochaEscena/posts/pfbid02EtDzhBnS1HaAeRFu7JVVV6Cd1kK6r58hkQBL4SgJ45Vq4eAprGDL7UQN39vAj59Ml
+URL:https://www.facebook.com/CochaEscena/posts/pfbid02EtDzhBnS1HaAeRFu7JVVV6Cd1kK6r58hkQBL4SgJ45Vq4eAprGDL7UQN39vAj59Ml
+END:VEVENT
+BEGIN:VEVENT
+UID:756d41c8f34c44a6@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:🎶 Te invitamos a la inauguración del Colchón Musical. 🎶
+LOCATION:Casa de Artes Cocha Escena · Otavalo · Otavalo
+DESCRIPTION:Casa de Artes Cocha Escena | 16:30 | 🎶 Te invitamos a la inauguración del Colchón Musical. 🎶 Espacio de creación colectiva. 🌻 Hecho con el fin de encontrarnos para hacer música de una manera cuidada\, amena\, creativa y consciente. ☀️ Música ajena\, propia y música del mundo. 🌎 Cantos para agradecer | https://www.facebook.com/CochaEscena/posts/pfbid0Evjh6bmD7Wm7TXvbD3ZLMRiKSLw9w44vj2GSTWhwqX71J62o9T2kor5ys3hkGEqyl
+URL:https://www.facebook.com/CochaEscena/posts/pfbid0Evjh6bmD7Wm7TXvbD3ZLMRiKSLw9w44vj2GSTWhwqX71J62o9T2kor5ys3hkGEqyl
+END:VEVENT
+BEGIN:VEVENT
+UID:7cb17e4bca8169ea@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Lectura y premiación del Concurso de Testamentos 2026
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | ¿Qué hacer en Loja? Descubre Lectura y premiación del Concurso de Testamentos 2026 (martes\, 29 de diciembre de 2026) en Auditorio Pablo Palacio\, Casa de la Cult | https://agendaculturalloja.com/eventos/lectura-y-premiacion-concurso-de-testamentos-cce-2026
+URL:https://agendaculturalloja.com/eventos/lectura-y-premiacion-concurso-de-testamentos-cce-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:59c08dae4930f174@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Rockdriguez Blues: Concierto Rock y Blues
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | Concierto de Rockdriguez Blues: Concierto Rock y Blues en Loja: viernes\, 18 de diciembre de 2026 en Teatro Segundo Cueva Celi\, Casa de la Cultura Benjamín Carrión - Loja. Conoce horarios\, ubicación y detalles en la Agenda Cultural de Loja. | https://agendaculturalloja.com/eventos/rockdriguez-blues-concierto-rock-y-blues-cce-dic-2026
+URL:https://agendaculturalloja.com/eventos/rockdriguez-blues-concierto-rock-y-blues-cce-dic-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:9a4f0ff77c197149@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:"Cicatrices de Cristal" — Muestra escénica de Navidad y Fin de Año
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | ¿Qué hacer en Loja? Descubre "Cicatrices de Cristal" — Muestra escénica de Navidad y Fin de Año (jueves\, 17 de diciembre de 2026) en Teatro Segundo Cueva Celi\, | https://agendaculturalloja.com/eventos/cicatrices-de-cristal-escuela-teatro-bitacora-cce-dic-2026
+URL:https://agendaculturalloja.com/eventos/cicatrices-de-cristal-escuela-teatro-bitacora-cce-dic-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:d90bb6ec748e081c@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Recital de avances académicos de la Academia Ruanvica
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | ¿Qué hacer en Loja? Descubre Recital de avances académicos de la Academia Ruanvica (miércoles\, 16 de diciembre de 2026) en Auditorio Pablo Palacio\, Casa de la C | https://agendaculturalloja.com/eventos/recital-avances-academicos-academia-ruanvica-cce-dic-2026
+URL:https://agendaculturalloja.com/eventos/recital-avances-academicos-academia-ruanvica-cce-dic-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:60ad584f79517c97@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Recital de la Escuela de Instrumentos Andinos
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | ¿Qué hacer en Loja? Descubre Recital de la Escuela de Instrumentos Andinos (martes\, 15 de diciembre de 2026) en Auditorio Pablo Palacio\, Casa de la Cultura Benj | https://agendaculturalloja.com/eventos/recital-escuela-de-instrumentos-andinos-cce-dic-2026
+URL:https://agendaculturalloja.com/eventos/recital-escuela-de-instrumentos-andinos-cce-dic-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a39f9c3902e42d@musicantesec.com
+DTSTAMP:20261224T182445Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Presentación del libro "Mil días en el infierno"
+LOCATION:Teatros Benjamín Carrión Mora / Segundo Cueva Celi / Bolívar · Loja · Loja
+DESCRIPTION:Agenda Cultural Loja (Teatros y CCE Loja) | ¿Qué hacer en Loja? Descubre Presentación del libro "Mil días en el infierno" (miércoles\, 9 de diciembre de 2026) en Teatro Segundo Cueva Celi\, Casa de la Cultu | https://agendaculturalloja.com/eventos/presentacion-libro-mil-dias-en-el-infierno-cce-dic-2026
+URL:https://agendaculturalloja.com/eventos/presentacion-libro-mil-dias-en-el-infierno-cce-dic-2026
 END:VEVENT
 END:VCALENDAR
