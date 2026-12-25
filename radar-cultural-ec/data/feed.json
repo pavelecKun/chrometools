@@ -1,6 +1,6 @@
 {
-  "version": 1798136685,
-  "updatedAt": "2026-12-24T18:24:45.834123+00:00",
+  "version": 1798223168,
+  "updatedAt": "2026-12-25T18:26:08.054032+00:00",
   "source": "Musicantes Radar Cultural (Automatizado + Curaduría)",
   "oportunidades": [
     {
@@ -77,22 +77,6 @@
       "monto_o_beneficio": "Cuarto nivel · Admisiones abiertas",
       "resumen": "Posgrado profesionalizante para músicos, directores de orquesta/coros e intérpretes; incluye audición y entrevista. También Maestría en Branding y Transmedia (Online).",
       "url_oficial": "https://www.uees.edu.ec/"
-    },
-    {
-      "id": "ifci-fomento-musical-2027",
-      "tipo": "fondo_concursable",
-      "titulo": "Línea de Fomento a la Producción Musical y Sonora",
-      "institucion": "IFCI — Instituto de Fomento a la Creatividad y la Innovación",
-      "disciplinas": [
-        "musica"
-      ],
-      "alcance": "Nacional",
-      "ciudad": "Todo el Ecuador",
-      "fecha_cierre": "2026-12-24",
-      "monto_o_beneficio": "Hasta $12.000",
-      "resumen": "Apoyo financiero no reembolsable para grabación, mezcla, masterización y circulación de proyectos musicales ecuatorianos.",
-      "url_oficial": "https://www.creatividad.gob.ec/",
-      "destacado": true
     },
     {
       "id": "beca-doctorado-artes-daad",
@@ -2296,38 +2280,6 @@
       "fecha_inicio": "2026-12-23"
     },
     {
-      "id": "apify-instagram-agenda-9720355ba7",
-      "titulo": "🎻 La música abre nuevas oportunidades",
-      "institucion": "Agenda Cultural Instagram (IFAIC)",
-      "disciplinas": [
-        "musica",
-        "danza"
-      ],
-      "ciudad": "Nacional",
-      "lugar": "Instagram @alzaalzaecuador",
-      "resumen": "🎻 La música abre nuevas oportunidades. Movimiento Sonoro: Armonía que Trasciende invita a niñas, niños y jóvenes, a partir de los 5 años, a participar en sus talleres gratuitos de formación musical en Cayambe. 🎼 Solfeo, armonía, música de cámara y orquesta. 📅 ",
-      "contenido": "🎻 La música abre nuevas oportunidades.\n\nMovimiento Sonoro: Armonía que Trasciende invita a niñas, niños y jóvenes, a partir de los 5 años, a participar en sus talleres gratuitos de formación musical en Cayambe.\n\n🎼 Solfeo, armonía, música de cámara y orquesta.\n\n📅 Martes, miércoles y viernes\n🕒 De 15h00 a 18h00\n📍 Casa comunal del barrio San Pedro, calles Vivar y Terán.\n📲 Inscripciones e información: 095 907 9823\n\n¡Sé parte de Movimiento Sonoro!\n\nCon el apoyo de @creatividad_ec \n\n#MovimientoSonoro",
-      "url_oficial": "https://www.instagram.com/p/DhQ7wFfo8TA/",
-      "fecha_inicio": "2026-12-22",
-      "hora": "15:00"
-    },
-    {
-      "id": "apify-instagram-agenda-00e56bb2aa",
-      "titulo": "✨ ¡Un 2026 de trabajo colectivo que fortalece el arte y la cultura de Ecuador!",
-      "institucion": "IFAIC — Instituto de Fomento a las Artes, Innovación y Creatividades",
-      "disciplinas": [
-        "musica",
-        "visuales",
-        "literatura"
-      ],
-      "ciudad": "Nacional",
-      "lugar": "Instagram @creatividad_ec",
-      "resumen": "✨ ¡Un 2026 de trabajo colectivo que fortalece el arte y la cultura de Ecuador! 📲 Te invitamos a revisar un resumen de los resultados de nuestra gestión del último año en el que inyectamos más de 💰5.2 millones de dólares para el desarrollo de proyectos artístic",
-      "contenido": "✨ ¡Un 2026 de trabajo colectivo que fortalece el arte y la cultura de Ecuador!\n\n📲 Te invitamos a revisar un resumen de los resultados de nuestra gestión del último año en el que inyectamos más de 💰5.2 millones de dólares para el desarrollo de proyectos artísticos y culturales.\n\nGracias a la entrega de fondo de fomento tuvimos nuevas obras, libros, exposiciones, residencias, giras, producciones musicales y más…🎭🎨🩰🎻 \n\n📝 Y con nuestro programa de formación continua @puentes_ec llegamos a las 24 provincias con espacios formativos en diferentes disciplinas artísticas. \n\n🙌🏽 Gracias a los creadores, artistas, gestores culturales y ciudadanía en general que han confiado en el IFAIC, han postulado en nuestros concursos, han sido parte de nuestros talleres y en suma, nos ayudan a impulsar al sector.\n\n🔥¡Seguimos adelante porque la cultura se construye con gestión, se fortalece con oportunidades y se transforma con resultados!🔥",
-      "url_oficial": "https://www.instagram.com/p/DhSyh37CGlw/",
-      "fecha_inicio": "2026-12-23"
-    },
-    {
       "id": "apify-facebook-agenda-b6e1567af4",
       "titulo": "🔔¡ESTE SÁBADO!",
       "institucion": "Casa de Artes Cocha Escena",
@@ -2887,19 +2839,6 @@
       "fecha": "2026-12-15"
     },
     {
-      "id": "elcomercio-cultura-79972dd9c6",
-      "titulo": "Banksy, el GRAFITERO",
-      "disciplinas": [
-        "general"
-      ],
-      "ciudad": "Quito",
-      "resumen": "El arte urbano se ennoblece con las hazañas de un grafitero que encontró en las paredes espacios para mantenerse…oculto.",
-      "url_oficial": "https://www.elcomercio.com/tendencias/cultura/banksy-grafitero-don-correcto/",
-      "contenido": "En realidad, su técnica es el stencil : pinturas que se realizan a base de moldes con spray de colores. Banksy, el grafitero , es un referente en el mundo del arte urbano por hacer proezas en los edificios de Londres y otras ciudades del mundo, y mantenerse oculto.\n\nNació en Bristol en la década de los 70. Desde entonces su leyenda no ha parado de crecer como experto del aerosol y también del mercadeo . Admirado por la mayoría y odiado por algunos -cargados de envidia-, Banksy confiesa que “la gracia está en dedicar menos tiempo a hacer el dibujo que el que le lleva a la gente mirarlo”.\n\nImágenes subversivas\n\nLa identidad de Banksy es un misterio porque buena parte del mundo hace que así sea. Probablemente, hay varias causas. La primera es el carácter efímero de su arte, que termina por dar forma a un personaje enigmático y atractivo. Otras causas podrían ser el anonimato y la ilegalidad del grafiti.\n\nLo curioso es que muchos hablan de él porque solo han visto sus obras que son, en esencia, imágenes subversivas: emoticones sonrientes en vez de caras o asesinos disparando plátanos; ratas con taladros, monos con armas de destrucción masiva, niñas acurrucadas frente a misiles, agentes de policía paseando con elegantes perros de razas aristocráticas , o un guardia de la reina pintando el símbolo de la anarquía …\n\nLetra gruesa\n\nLos stencils de Banksy son hermosos, sobre todo los coloreados de negro, porque son ingeniosos y firmados con letra gruesa, que lo caracteriza. En ocasiones, escribe palabras sueltas, lúdicas, intensamente lúdicas , con sarcasmos, provocaciones , juegos de palabras y máximas.\n\n“Este no es lugar para tomar fotografías ”, “Por orden de la agencia nacional de la vía pública esta pared es un espacio destinado a los grafitis” … son frases escritas por Banksy en algunos monumentos emblemáticos . Y claro, al día siguiente, esos espacios aparecen pintados por otros grafitis.\n\nEl ingenio del artista ha ido de menos a más, y se ha expandido por Gran Bretaña, Europa y el mundo cultural, desde el arte callejero hasta el mundo comercial y artístico formal. Prueba de ello son sus exposiciones en galerías. La primera fue “Turf War”, un éxito.\n\nSonreír y pensar\n\nEl secreto de este artista irreverente está en provocar. Banksy es un provocador nato. Su meta es generar sonrisas y pensamientos divergentes a los peatones que se detienen un momento para disfrutar de su arte .\n\nLa estrategia es crear banksies , vocablo que se traduce como algo que infunde miedo en el corazón de quienes no lo saben. También es conocido como un término coloquial para una persona que realiza actividades ilegales o fraudes sencillos. Lo curioso es que estos banksies cautivan, asoman en un muro y, en ocasiones , es difícil no detenerse porque, supuestamente, es un regalo para los ojos: permiten soñar con optimismo .\n\nMedio de expresión\n\nBanksy piensa que el mundo está raro y enfermo . Por eso, los grafitis le hacen sentirse mejor consigo mismo y expresarse. “Puedes ser el dueño de la mitad de la ciudad con solo garabatear tu nombre en las paredes ”, dice. Reconoce haber sido arrestado por grafitear , pero no en los últimos años, y nunca como Banksy. “Si eres lento, te pillan. La gracia es que no te cojan, y al final eso es lo que cuenta…”\n\nLos puristas del arte reniegan de las posturas de Banksy, un a narquista completo , asociado a la cultura del mercadeo. Otros celebran su existencia porque genera simpatía y ostenta la capacidad de sorprender.\n\nEn su propuesta hay crítica al sistema . Banksy ha tenido el valor de cuestionar los límites al arte. La pregunta que plantea Banksy, el grafiteador célebre sin rostro, es: ¿Cuál es el valor del arte? Le invito a responder.",
-      "fuente": "El Comercio — Cultura",
-      "fecha": "2026-12-15"
-    },
-    {
       "id": "elcomercio-cultura-3392644faa",
       "titulo": "Un libro en la canasta navideña",
       "disciplinas": [
@@ -2909,6 +2848,19 @@
       "resumen": "Esta idea no es nueva, pero hay que actualizarla. Porque la lectura es un derecho y un deber de todos los ciudadanos.",
       "url_oficial": "https://www.elcomercio.com/tendencias/cultura/libro-canasta-navidena-fausto-segovia/",
       "contenido": "Sabemos que los niveles de lectura en el Ecuador son bajos. Las ferias de libros en Quito, Guayaquil y Cuenca son espacios ideales para fomentar el libro y la lectura, pero insuficientes porque no hay una política nacional y tampoco planes de lectura nacionales. ¡La deuda cultural es evidente!\n\nUn buen pretexto\n\nLa Navidad es un buen pretexto para promover la lectura en el país. Una canasta navideña, en este tiempo de regalos y presentes, constituye una oportunidad para incluir un producto cultural inevitable: el libro .\n\nEsta iniciativa tiene como objetivo reivindicar la importancia de la lectura como parte sustancial de la vida humana -y no solo como requerimiento escolarizado-, en la sociedad ecuatoriana. Los empresarios -grandes, medianos y pequeños-, pueden contribuir a mejorar la educación de nuestro país, al acompañar junto a productos de consumo popular una publicación que promueva la identidad nacional .\n\nAlgunos ya lo han hecho. Han colocado en las canastas navideñas folletos de la novena del Niño Dios, con villancicos y novedades de la ocasión. Pero hay que dar otros pasos.\n\nExperiencias\n\nEn Italia y España la distribución de libros de bolsillo ha llenado de alegría a los ciudadanos, y en especial a los niños y jóvenes . En el Ecuador, las cadenas de supermercados no se interesan por la cultura sino, exclusivamente, en los réditos económicos . En principio, la lógica es clara, pero no es menos cierto que invertir en libros -de buen contenido y baratos, si se imprimen en cantidades- forma parte de la responsabilidad social de todas las empresas.\n\nEn la práctica , la incorporación de uno o dos dólares, en productos de alto consumo, no afectarían al bolsillo. ¡Nadie se empobrecería! Los ejemplos son edificantes. Un empresario apasionado de la lectura, “enterró” en las sábanas un libro de bolsillo; también dentro de juguetes: cajas de muñecas, peluches, bombones, caramelos, fideos, cereales y azúcar. ¡Las sorpresas en casa fueron alucinantes!\n\nLa l iteratura ecuatoriana tiene excelentes autores de cuentos y novelas cortas que podrían servir para este propósito. Los contenidos son variados, originales y atractivos.\n\nBatalla cultural\n\nEsta es una oportunidad para insistir en el diseño y aplicación de políticas culturales, y en especial en las que se refieren al libro y la lectura. Las razones son obvias. Si el Estado no promueve la lectura a través de estrategias movilizadoras, el porcentaje de analfabetos funcionales continuará, -infelizmente- en toda la escala social. Pero el sector privado puede desarrollar proyectos de lectura —pequeños e impactantes— como los mencionados.\n\n¡La batalla cultural en materia de lectura nos concierne a todos!",
+      "fuente": "El Comercio — Cultura",
+      "fecha": "2026-12-15"
+    },
+    {
+      "id": "elcomercio-cultura-79972dd9c6",
+      "titulo": "Banksy, el GRAFITERO",
+      "disciplinas": [
+        "general"
+      ],
+      "ciudad": "Quito",
+      "resumen": "El arte urbano se ennoblece con las hazañas de un grafitero que encontró en las paredes espacios para mantenerse…oculto.",
+      "url_oficial": "https://www.elcomercio.com/tendencias/cultura/banksy-grafitero-don-correcto/",
+      "contenido": "En realidad, su técnica es el stencil : pinturas que se realizan a base de moldes con spray de colores. Banksy, el grafitero , es un referente en el mundo del arte urbano por hacer proezas en los edificios de Londres y otras ciudades del mundo, y mantenerse oculto.\n\nNació en Bristol en la década de los 70. Desde entonces su leyenda no ha parado de crecer como experto del aerosol y también del mercadeo . Admirado por la mayoría y odiado por algunos -cargados de envidia-, Banksy confiesa que “la gracia está en dedicar menos tiempo a hacer el dibujo que el que le lleva a la gente mirarlo”.\n\nImágenes subversivas\n\nLa identidad de Banksy es un misterio porque buena parte del mundo hace que así sea. Probablemente, hay varias causas. La primera es el carácter efímero de su arte, que termina por dar forma a un personaje enigmático y atractivo. Otras causas podrían ser el anonimato y la ilegalidad del grafiti.\n\nLo curioso es que muchos hablan de él porque solo han visto sus obras que son, en esencia, imágenes subversivas: emoticones sonrientes en vez de caras o asesinos disparando plátanos; ratas con taladros, monos con armas de destrucción masiva, niñas acurrucadas frente a misiles, agentes de policía paseando con elegantes perros de razas aristocráticas , o un guardia de la reina pintando el símbolo de la anarquía …\n\nLetra gruesa\n\nLos stencils de Banksy son hermosos, sobre todo los coloreados de negro, porque son ingeniosos y firmados con letra gruesa, que lo caracteriza. En ocasiones, escribe palabras sueltas, lúdicas, intensamente lúdicas , con sarcasmos, provocaciones , juegos de palabras y máximas.\n\n“Este no es lugar para tomar fotografías ”, “Por orden de la agencia nacional de la vía pública esta pared es un espacio destinado a los grafitis” … son frases escritas por Banksy en algunos monumentos emblemáticos . Y claro, al día siguiente, esos espacios aparecen pintados por otros grafitis.\n\nEl ingenio del artista ha ido de menos a más, y se ha expandido por Gran Bretaña, Europa y el mundo cultural, desde el arte callejero hasta el mundo comercial y artístico formal. Prueba de ello son sus exposiciones en galerías. La primera fue “Turf War”, un éxito.\n\nSonreír y pensar\n\nEl secreto de este artista irreverente está en provocar. Banksy es un provocador nato. Su meta es generar sonrisas y pensamientos divergentes a los peatones que se detienen un momento para disfrutar de su arte .\n\nLa estrategia es crear banksies , vocablo que se traduce como algo que infunde miedo en el corazón de quienes no lo saben. También es conocido como un término coloquial para una persona que realiza actividades ilegales o fraudes sencillos. Lo curioso es que estos banksies cautivan, asoman en un muro y, en ocasiones , es difícil no detenerse porque, supuestamente, es un regalo para los ojos: permiten soñar con optimismo .\n\nMedio de expresión\n\nBanksy piensa que el mundo está raro y enfermo . Por eso, los grafitis le hacen sentirse mejor consigo mismo y expresarse. “Puedes ser el dueño de la mitad de la ciudad con solo garabatear tu nombre en las paredes ”, dice. Reconoce haber sido arrestado por grafitear , pero no en los últimos años, y nunca como Banksy. “Si eres lento, te pillan. La gracia es que no te cojan, y al final eso es lo que cuenta…”\n\nLos puristas del arte reniegan de las posturas de Banksy, un a narquista completo , asociado a la cultura del mercadeo. Otros celebran su existencia porque genera simpatía y ostenta la capacidad de sorprender.\n\nEn su propuesta hay crítica al sistema . Banksy ha tenido el valor de cuestionar los límites al arte. La pregunta que plantea Banksy, el grafiteador célebre sin rostro, es: ¿Cuál es el valor del arte? Le invito a responder.",
       "fuente": "El Comercio — Cultura",
       "fecha": "2026-12-15"
     },
@@ -2928,106 +2880,93 @@
       "fecha": "2026-12-14"
     },
     {
-      "id": "eluniverso-cultura-8dbf1bb88b",
-      "titulo": "El rey Carlos III muestra detalles de su residencia favorita en su tradicional mensaje navideño",
+      "id": "eluniverso-cultura-c52ed8371c",
+      "titulo": "Rosalía estrena en Navidad la película de su gira mundial Lux, grabada en Miami",
       "disciplinas": [
         "general"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "El monarca británico grabó su tradicional discurso navideño en Highgrove, una mansión georgiana de Gloucestershire donde ha vivido durante más de 40 años.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/el-rey-carlos-iii-muestra-detalles-de-su-residencia-favorita-en-su-tradicional-mensaje-navideno-nota/",
-      "contenido": "Por primera vez desde que asumió el trono británico, el rey Carlos III grabó su tradicional discurso navideño en Highgrove, una mansión georgiana en Gloucestershire que tiene un significado especial para él y la reina Camila. El lugar también refleja el interés del monarca por la naturaleza y la jardinería sostenible.",
+      "resumen": "La producción, codirigida por la cantante y su hermana Pili Vila Tobella, ya está disponible en Amazon Music y Prime Video.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/musica/rosalia-estrena-en-navidad-la-pelicula-de-su-gira-mundial-lux-grabada-en-miami-nota/",
+      "contenido": "La cantante española Rosalía presentó este viernes, 25 de diciembre, una película que permite revivir el espectáculo con el que recorrió 17 países. La producción, titulada Amazon Music Presents: Rosalía-The Lux Tour-Live From Miami , ya está disponible para ver bajo demanda en todo el mundo a través de Amazon Music y Prime Video.",
       "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "eluniverso-cultura-8ac2fd4a00",
-      "titulo": "Pablo Alborán alerta sobre los riesgos de la IA y reivindica el valor humano con su nuevo disco",
-      "disciplinas": [
-        "visuales"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "El cantante español presenta 'Sinfónico', un álbum grabado con más de 200 músicos, y defiende la sanidad pública y la independencia artística.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/musica/pablo-alboran-alerta-sobre-los-riesgos-de-la-ia-y-reivindica-el-valor-humano-con-su-nuevo-disco-nota/",
-      "contenido": "En tiempos de agilizar procesos, reducir costes y buscar la perfección mediante la IA, el cantautor español Pablo Alborán se rebela este viernes con un disco “complicado, que las radios seguramente no pongan ni esté en ninguna playlist potente”, pero que busca la emoción reinterpretando sus grandes éxitos junto a más de doscientos músicos.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
-    },
-    {
-      "id": "eluniverso-cultura-be29cd9b5a",
-      "titulo": "‘Jingle Bell Rock’ hace historia en Billboard casi 70 años después de su lanzamiento",
-      "disciplinas": [
-        "musica"
-      ],
-      "ciudad": "Guayaquil",
-      "resumen": "El clásico navideño de Bobby Helms alcanzó por primera vez el primer lugar de la lista Streaming Songs.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/jingle-bell-rock-hace-historia-en-billboard-casi-70-anos-despues-de-su-lanzamiento-nota/",
-      "contenido": "La Navidad le dio un nuevo récord a Jingle Bell Rock . La canción interpretada por Bobby Helms, lanzada en 1957, alcanzó por primera vez el número uno de Streaming Songs de Billboard, casi siete décadas después de su estreno.",
-      "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
-    },
-    {
-      "id": "eluniverso-cultura-8d3a157e46",
-      "titulo": "Jombriel celebra el primer cumpleaños de su hijo Joyner en Navidad: “Nuestra Navidad más bonita”",
+      "id": "eluniverso-cultura-f035fd965b",
+      "titulo": "Milei reaviva disputa con artista pop argentina Lali: “Fue una canallada lo que hicieron con ella”, responde Pedro Rosemblat",
       "disciplinas": [
         "general"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "El artista compartió un video con varios momentos de la celebración y dedicó un emotivo mensaje al pequeño.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/jombriel-celebra-el-primer-cumpleanos-de-su-hijo-joyner-en-navidad-nuestra-navidad-mas-bonita-nota/",
-      "contenido": "El cantante ecuatoriano Jombriel celebró una fecha especial en familia: el primer cumpleaños de su hijo Joyner, quien llegó a sus vidas en Navidad. A través de sus redes sociales, el artista compartió un video con varios momentos de la celebración y dedicó un emotivo mensaje al pequeño.",
+      "resumen": "Espósito, de 35 años, se ha posicionado en los últimos tres años como una de las principales voces opositoras a Milei en el mundo del espectáculo.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/gente/milei-reaviva-disputa-con-artista-pop-argentina-lali-fue-una-canallada-lo-que-hicieron-con-ella-responde-pedro-rosemblat-nota/",
+      "contenido": "El presidente de Argentina, Javier Milei, reavivó la disputa con la artista pop argentina Lali Espósito al decir que “le va bárbaro” (excelente) desde que él llegó al Gobierno, según declaró este martes, 22 de diciembre, en una entrevista concedida a Pedro Rosemblat, marido de la cantante, en el medio digital local Gelatina.",
       "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "eluniverso-cultura-cfae0214ac",
-      "titulo": "La hija de Clint Eastwood comparte una conmovedora fotografía tras la muerte del actor",
+      "id": "eluniverso-cultura-8b69933fec",
+      "titulo": "‘Harry Potter’ en HBO Max: los dos primeros episodios revelan escenas inéditas de la infancia de Harry y su llegada a Hogwarts",
       "disciplinas": [
-        "visuales"
+        "literatura"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "Alison Eastwood publicó una imagen junto a su padre en sus historias de Instagram, luego de confirmarse el fallecimiento del legendario actor.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/la-hija-de-clint-eastwood-comparte-una-conmovedora-fotografia-tras-la-muerte-del-actor-nota/",
-      "contenido": "La muerte de Clint Eastwood dejó un profundo pesar en el mundo del cine. Tras conocerse la noticia, su hija Alison Eastwood compartió un emotivo recuerdo familiar en sus historias de Instagram.",
+      "resumen": "La nueva ‘Harry Potter y la piedra filosofal’ amplía momentos del libro de J. K. Rowling, de la infancia del protagonista a su llegada al colegio de magia.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/harry-potter-en-hbo-max-los-dos-primeros-episodios-revelan-escenas-ineditas-de-la-infancia-de-harry-y-su-llegada-a-hogwarts-nota/",
+      "contenido": "El regreso al mundo mágico de Harry Potter ya comenzó. HBO estrenó los dos primeros episodios de su nueva adaptación televisiva de Harry Potter y la piedra filosofal , una producción que retoma la historia conocida por los lectores de los libros de J. K. Rowling y los seguidores de las películas, pero incorpora escenas inéditas y desarrolla acontecimientos que anteriormente no tuvieron el mismo espacio en pantalla.",
       "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "eluniverso-cultura-2d09268e41",
-      "titulo": "Muere Salomón Guajardo, fundador y tecladista de Los Barón de Apodaca de México, a los 71 años",
+      "id": "eluniverso-cultura-2a10243ec6",
+      "titulo": "Rauw Alejandro se enoja y pide que dejen de inventar sobre su paternidad: “Una vida privada es más bonita, yo no soy influencer”",
       "disciplinas": [
-        "musica"
+        "general"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "Grupo Bronco y otras agrupaciones del género regional expresaron sus condolencias y recordaron su legado musical.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/muere-salomon-guajardo-fundador-y-tecladista-de-los-baron-de-apodaca-a-los-71-anos-nota/",
-      "contenido": "La música norteña está de luto tras el fallecimiento de Salomón Guajardo Villarreal, fundador y tecladista de Los Barón de Apodaca , quien murió a los 71 años en Nuevo León (México).",
+      "resumen": "El artista volvió a las redes sociales para reaccionar a las teorías que aún lo relacionan con la cantante Rosalía.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/gente/rauw-alejandro-se-enoja-y-pide-que-dejen-de-inventar-sobre-su-paternidad-una-vida-privada-es-mas-bonita-yo-no-soy-influencer-nota/",
+      "contenido": "Rauw Alejandro ha sorprendido a sus seguidores al confirmar que se ha convertido en padre por primera vez y presentar públicamente a su pareja, Valeria Alejandra, y al hijo que tienen en común. Una noticia que ha generado una enorme repercusión en redes sociales, donde muchos usuarios han recuperado su historia de amor con Rosalía y se han preguntado si la cantante conocía esta nueva etapa personal de su expareja. Ante las numerosas especulaciones, el artista ha decidido pronunciarse y lanzar un contundente mensaje a quienes están comentando su vida sentimental.",
       "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "eluniverso-cultura-4efe40c392",
-      "titulo": "Shakira celebra el éxito de ‘En diciembre llegaban las brisas’, la serie de Netflix filmada en su antiguo colegio",
+      "id": "eluniverso-cultura-fbbde74b0f",
+      "titulo": "Al cine en 2027: 22 títulos de ‘Avengers’ a ‘Gollum’, Scorsese, Sean Baker y Greta Gerwig",
       "disciplinas": [
         "cine"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "La producción también se convirtió en una de las más vistas de la plataforma.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/shakira-celebra-el-exito-de-en-diciembre-llegaban-las-brisas-la-serie-de-netflix-filmada-en-su-antiguo-colegio-nota/",
-      "contenido": "La cantante colombiana Shakira compartió su emoción por el éxito de En diciembre llegaban las brisas , la serie de Netflix ambientada en su ciudad natal, Barranquilla. A través de sus historias de Instagram, la artista destacó un detalle especial de la producción: algunas escenas fueron filmadas en el colegio donde estudió durante su infancia y adolescencia.",
+      "resumen": "Grandes franquicias, secuelas, cine de autor y largometrajes de animación llenan el calendario de las salas de cine de enero a diciembre.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/al-cine-en-2027-22-titulos-de-avengers-a-gollum-scorsese-sean-baker-y-greta-gerwig-nota/",
+      "contenido": "En 2027 se cumplen 50 años del primer Star Wars , que volverá a los cines en febrero en un año en el que se estrenará un nuevo largometraje de la saga, con Ryan Gosling a la cabeza, sin duda uno de los títulos más esperados.",
       "fuente": "El Universo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "eluniverso-cultura-028a2dccbe",
-      "titulo": "Georgina Rodríguez muestra la decoración navideña de su mansión en Madrid",
+      "id": "eluniverso-cultura-09d1e8927c",
+      "titulo": "Películas para disfrutar en casa durante este día de Navidad",
       "disciplinas": [
-        "visuales"
+        "cine"
       ],
       "ciudad": "Guayaquil",
-      "resumen": "La modelo e ‘influencer’ compartió fotografías de los preparativos para Nochebuena en la residencia que comparte con Cristiano Ronaldo y sus cinco hijos.",
-      "url_oficial": "https://eluniverso.com/entretenimiento/gente/georgina-rodriguez-muestra-la-decoracion-navidena-de-su-mansion-en-madrid-nota/",
-      "contenido": "La Navidad llegó a la casa de Georgina Rodríguez . La modelo compartió en su cuenta de Instagram varias fotografías de la decoración de su residencia en Madrid, donde se prepara para celebrar estas fiestas junto con el futbolista Cristiano Ronaldo y sus hijos.",
+      "resumen": "Estas fechas han sido el escenario de muchas historias del cine y la televisión.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/cine-y-television/peliculas-para-disfrutar-en-casa-durante-este-dia-de-navidad-nota/",
+      "contenido": "Navidad en nuestra cultura es un día de descanso, puesto que la celebración principal se da en la Nochebuena para esperar el nacimiento de Jesús, a diferencia del mundo anglosajón, donde las celebraciones son el mismo 25, que para nosotros es el día en que empieza el recalentado que durará una semana, y qué mejor que acompañarlo con una película navideña. Por ello, voy a mencionar cinco que tienen características diferentes y ofrecen opciones para todos.",
+      "fuente": "El Universo — Cultura",
+      "fecha": "2026-12-25"
+    },
+    {
+      "id": "eluniverso-cultura-cebb5c4be5",
+      "titulo": "Rosalía dona sus zapatillas de ballet de la gira Lux para una subasta benéfica en Navidad",
+      "disciplinas": [
+        "danza"
+      ],
+      "ciudad": "Guayaquil",
+      "resumen": "La cantante española aportó un par de sus características puntas de ballet, firmadas y dedicadas con un mensaje, a la iniciativa Cap Nen Sense Joguina.",
+      "url_oficial": "https://eluniverso.com/entretenimiento/gente/rosalia-dona-sus-zapatillas-de-ballet-de-la-gira-lux-para-una-subasta-benefica-en-navidad-nota/",
+      "contenido": "Un objeto ligado a la gira Lux de Rosalía se convirtió en parte de una iniciativa solidaria de Navidad en Barcelona (España). La cantante donó un par de sus zapatillas de ballet para la subasta benéfica Cap Nen Sense Joguina (’Ningún niño sin juguete’), organizada por la radio SER Catalunya con el propósito de reunir fondos destinados a la entrega de juguetes a niños vulnerables.",
       "fuente": "El Universo — Cultura",
       "fecha": "2026-12-24"
     },
@@ -3108,6 +3047,19 @@
       "contenido": "Lo que debes saber\n\nKendall Jenner y Jacob Elordi posaron juntos por primera vez en la gala de Los Ángeles.\n\nEl 17 de octubre, videos captaron gestos de cariño entre Jenner y el protagonista de Euphoria.\n\nTaylor Swift y Emma Chamberlain también asistieron a la Gala del Museo de la Academia 2026.\n\nKendall Jenner y Jacob Elordi dieron un nuevo paso en su relación durante la Gala del Museo de la Academia 2026, celebrada el 17 de octubre en Los Ángeles . Aunque la modelo y el actor australiano llegaron por separado para evitar la atención de las cámaras, varios videos captaron sus gestos de complicidad. Más tarde, ambos aceptaron posar juntos durante la cena del evento.\n\nLa primera fotografía oficial de Kendall Jenner y Jacob Elordi como pareja se convirtió en uno de los momentos comentados de la gala . En la imagen, la integrante del clan Kardashian-Jenner aparece sonriente mientras apoya su mano sobre la del protagonista de Euphoria , quien mantuvo sus gafas de sol puestas. La escena marcó un cambio en la discreta forma en que han manejado su relación.\n\nLos gestos que dejaron ver su relación\n\nLa pareja evitó compartir la alfombra roja al inicio de la velada. Kendall Jenner acudió con un vestido de lunares confeccionado a medida por Valentino, acompañado de zapatos a juego. Jacob Elordi, por su parte, eligió un traje negro personalizado de Bottega Veneta, firma de la que es embajador.\n\nSin embargo, una vez terminado el posado ante los fotógrafos , ambos fueron captados mientras se esperaban para ingresar al recinto . En una de las grabaciones, el actor rodeó la cintura de Jenner con el brazo, mientras ella le tomó la mano. Las imágenes ofrecieron una perspectiva distinta de la pareja, que hasta ahora había evitado confirmar públicamente su vínculo.\n\nOtro video mostró a Elordi utilizando la cámara de su teléfono para fotografiar a la modelo mientras ella posaba ante los fotógrafos . El gesto recordó una escena captada semanas antes en la Semana de la Moda de Milán, cuando el actor fue visto tomando fotografías de Jenner con una cámara analógica durante su participación en un desfile de Bottega Veneta.\n\nDe los primeros rumores a su primera foto juntos\n\nAunque la noticia de su supuesto romance comenzó a circular hace unos meses, Kendall Jenner y Jacob Elordi se conocían desde antes . Según versiones difundidas sobre su relación, ambos habrían coincidido por primera vez en 2022, durante la celebración del cumpleaños de la modelo.\n\nEl interés volvió a surgir después de que fueran vistos conversando en la gala posterior a los premios Oscar organizada por Vanity Fai r. Un mes más tarde, las fotografías de ambos en Hawái alimentaron las especulaciones sobre un posible noviazgo. Después llegaron otras apariciones en ciudades como Londres.\n\nPese a las imágenes y los encuentros registrados, ninguno de los dos se ha referido directamente a su relación en una entrevista . Por eso, la fotografía tomada durante la gala representa un nuevo capítulo en la manera en que comparten su vida privada. Hasta entonces, sus apariciones habían estado marcadas por encuentros discretos y fotografías tomadas por terceros.\n\nEntretenimiento\n\n¿Nueva pareja en Hollywood? Jacob Elordi y Kendall Jenner fueron vistos juntos en varios países\n\nArianna Molina\n\nTaylor Swift y Emma Chamberlain también destacaron en la gala\n\nLa Gala del Museo de la Academia reunió a figuras del cine, la música y la moda para apoyar la labor de la institución en la conservación y celebración del séptimo arte . Entre los homenajeados estuvieron Charlize Theron y Colman Domingo , mientras que Taylor Swift formó parte de la programación musical de la noche.\n\nLa cantante llegó con un vestido azul hielo de Dior, diseñado a medida por Jonathan Anderson, y joyas de alta joyería de Chopard . La creación sin tirantes incorporaba pliegues y un detalle de cordones en la parte delantera. Swift completó el conjunto con pendientes de platino y diamantes, un anillo de oro y una pulsera de platino con piedras preciosas.\n\nLa elección de Anderson también llamó la atención por su vínculo con la vida personal de la artista. El diseñador fue responsable del vestido de novia que Swift llevó en su boda con el jugador de fútbol americano Travis Kelce, celebrada en julio, según la información difundida sobre el enlace.\n\nEntretenimiento\n\nTaylor Swift hace historia en Billboard: su álbum supera las 100 semanas en el número uno\n\nStefania Massa\n\nEmma Chamberlain se inspiró en Winona Ryder\n\nOtra de las invitadas que llamó la atención por su propuesta de moda fue Emma Chamberlain . La creadora de contenido apostó por un vestido rojo de Giorgio Armani confeccionado a medida y un maquillaje de Armani Beauty, con una referencia al glamour del Hollywood clásico.\n\nEn declaraciones a Vogue antes de la gala, Chamberlain explicó el enfoque que buscaba para la ocasión. “Es una velada muy al estilo del Hollywood clásico”, expuso. “La fiesta posterior es en el Chateau . Da la sensación de: ‘¡Esto es Los Ángeles, nena! Esto es Hollywood’. Y lo vamos a hacer exactamente así”.\n\nLa actriz también habló de la influencia de Winona Ryder en su cambio de cabello rubio a castaño oscuro. “ Cuando pasé de rubia a morena, Winona Ryder fue una gran fuente de inspiración para mí” , afirmó. “No paraba de mirar fotos suyas, para darme ánimos y atreverme a teñirme de castaño”.\n\nPara el maquillaje, Chamberlain buscó una imagen que combinara referencias clásicas con elementos menos convencionales . “Suelo preferir un toque gótico: tengo ojeras y una forma de ojos inquietante, o lo que sea, y simplemente me gusta resaltarlo”, señaló sobre su enfoque del maquillaje en general. “Algo un poco menos bonito y un poco más inquietante en el rostro”.\n\nLa creadora, que mantiene en pausa desde abril su pódcast Anything Goes , también adelantó que trabaja en un proyecto con un enfoque independiente, en el que participa como coproductora. Aunque la gala estuvo marcada por la moda y el cine, la primera fotografía de Kendall Jenner y Jacob Elordi juntos quedó entre los momentos más comentados de la noche .\n\nEntretenimiento\n\nKylie Jenner debuta en el Victoria’s Secret Fashion Show 2026 con un Fantasy Bra de $50 millones\n\nMadelayne Iveth Lynch Lucas",
       "fuente": "Diario Expreso — Cultura",
       "fecha": "2026-10-19"
+    },
+    {
+      "id": "elmercurio-cultura-7b82f2cf1e",
+      "titulo": "¿Por qué se llaman villancicos y cómo llegaron a la Navidad ecuatoriana?",
+      "disciplinas": [
+        "musica"
+      ],
+      "ciudad": "Cuenca",
+      "resumen": "Los villancicos que acompañan las celebraciones navideñas reúnen siglos de intercambio musical entre las tradiciones europeas y los pueblos andinos. En sus melodías conviven ritmos como la tonada, el sanjuanito, el albazo y el pasacalle, además de composicione",
+      "url_oficial": "https://elmercurio.com.ec/cuenca/2026/12/25/por-que-se-llaman-villancicos-musica-navidad/",
+      "contenido": "Los villancicos que acompañan las celebraciones navideñas reúnen siglos de intercambio musical entre las tradiciones europeas y los pueblos andinos.\n\nEn sus melodías conviven ritmos como la tonada, el sanjuanito, el albazo y el pasacalle, además de composiciones en castellano y kichwa.\n\nEn Ecuador, estas canciones adquirieron características propias y pasaron a formar parte de las celebraciones familiares, las novenas y los pases del Niño.\n\n¿Cuál es el origen de los villancicos?\n\nSin embargo, su origen está lejos de la Navidad. La palabra villancico procede de ‘villa’, nombre que recibían las pequeñas poblaciones españolas, donde se componían canciones populares sobre personajes, acontecimientos y escenas de la vida cotidiana.\n\nCon el tiempo, la Iglesia incorporó estas canciones a sus celebraciones y les dio un contenido religioso, con letras dedicadas al nacimiento de Jesús y a los personajes bíblicos.\n\nJannet Alvarado, compositora, pianista y musicóloga cuencana, ubica los antecedentes de esta tradición en la música medieval española.\n\nDurante el siglo XIII, en el reinado de Alfonso X el Sabio, se recopilaron las Cantigas de Santa María, composiciones dedicadas a la Virgen.\n\nLa denominación villancico adquirió posteriormente un carácter religioso, especialmente entre los siglos XV y XVII.\n\n“Al principio eran canciones pequeñas, populares, dedicadas a diferentes personajes y acontecimientos de las villas. Después comenzaron a identificarse con las composiciones dedicadas al Niño Jesús, a la Virgen María, a José y a otros personajes bíblicos”.\n\nCon la conquista española, estas expresiones musicales llegaron a América junto con las prácticas religiosas.\n\nDurante la Colonia, el canto fue uno de los recursos empleados por los misioneros para transmitir la doctrina católica a las poblaciones indígenas.\n\n“En ese encuentro se produjo una transformación musical. Las melodías europeas incorporaron elementos de la tradición indígena, como la pentafonía, además de lenguas y formas rítmicas propias de los pueblos andinos”, explicó Alvarado.\n\n¿Qué ritmos ecuatorianos se utilizan en los villancicos?\n\nEjemplo de este intercambio son las cachuas del siglo XVIII, recopiladas por el obispo Baltasar Martínez Compañón en territorios de los actuales Ecuador, Perú y Bolivia.\n\nEn Cuenca, esta fusión dio paso a los tonos del Niño, un repertorio religioso inspirado en ritmos de Azuay, Cañar y Chimborazo.\n\nEntre las piezas de esta tradición están ‘En noche tan fría’, ‘La milicia del cielo’, ‘Gloria cantando en los cielos’ y ‘Hola Huiracocha’, esta última con referencias al encuentro entre las tradiciones cristianas y andinas.\n\nLas partituras conservadas en iglesias, viviendas y archivos de distintas ciudades permiten reconstruir parte de esta historia, en la que participaron maestros de capilla, músicos de iglesia y bandas de pueblo.\n\nEl repertorio se enriqueció con géneros ecuatorianos como el sanjuanito, el albazo, la tonada, el pasacalle, el danzante y el yumbo. Así, las composiciones conservaron su temática religiosa y adoptaron distintas estructuras musicales.\n\nHuella musical cañari\n\nEl repertorio de villancicos incorporó textos en kichwa y castellano.\n\nCanciones como ‘Belén Llactapi’ y ‘Sumak Jesus lla’ conservan esa relación entre lengua, música y religiosidad popular.\n\nJorge “Koko” Aguirre, músico, compositor y gestor cultural, trabaja en la recuperación de estas canciones en el proyecto Llacta Navidad, iniciado en 2012 junto con su agrupación Ayllu Llacta.\n\n“Queremos recuperar las canciones de nuestra tierra y dar a conocer aquellas que muchas veces quedan fuera de los repertorios navideños habituales. Hay melodías cañaris y cuencanas que merecen llegar a las nuevas generaciones”, aseguró.\n\nEntre sus composiciones están ‘Tonadita de mi corazón’, inspirada en el Pase del Niño Viajero, y ‘Estrellita de Belén’, un sanjuanito.\n\n“La palabra ‘tono’ era utilizada para referirse a una pieza musical. Nuestros abuelos decían ‘Mijo, toca un tono, un tonito o una piecita’”, recuerda.\n\nEntre las melodías vinculadas a la herencia cultural cañari e inca están ‘Jacu Mashcashun’ y ‘Diuspac Cachasca Shamunmi’, entre otras.\n\nVillancicos populares\n\nEntre las canciones más conocidas están ‘Dulce Jesús mío’, ‘Ya viene el Niñito’, ‘Claveles y rosas’ y ‘Desde el alto cielo’.\n\nMuchas de ellas de autoría anónima, alcanzaron gran difusión gracias a las interpretaciones del dúo infantil Los Pibes Trujillo y pasaron a formar parte de la memoria musical navideña de varias generaciones de ecuatorianos.\n\nLa transmisión familiar, las novenas, las misas y la enseñanza musical mantienen vigente parte de este repertorio.\n\nFernando Saquicela, músico y docente con 35 años de trayectoria, destaca el papel de las escuelas y los conservatorios.\n\n“Cuando un niño aprende nuestra música tradicional, puede interpretarla desde su propia sensibilidad y crear nuevas versiones. El trabajo de los maestros permite que estas expresiones continúen llegando a otras generaciones”, señaló.\n\nMás noticias\n\n1.521 ecuatorianos han sido inscritos con nombres inspirados en la Navidad\n\nEstos son los horarios de las misas por Navidad y Año Nuevo en la Catedral Nueva\n\n20 barrios de Cuenca preparan sus escenarios para el concurso de Años Viejos 2026. Conozca cómo participar y hasta cuándo inscribirse. https://t.co/orZPin598a pic.twitter.com/1H0sqGlwEw\n\n— Diario El Mercurio (@elmercurioec) December 24, 2026\n\nLa entrada ¿Por qué se llaman villancicos y cómo llegaron a la Navidad ecuatoriana? se publicó primero en Diario El Mercurio .",
+      "fuente": "El Mercurio — Cultura",
+      "fecha": "2026-12-25"
     },
     {
       "id": "elmercurio-cultura-8a0b335a80",
@@ -3203,56 +3155,43 @@
       "fecha": "2026-12-17"
     },
     {
-      "id": "elmercurio-cultura-a627fbebfb",
-      "titulo": "El Pase del Niño Rey recorrerá Cuenca el 5 de enero de 2027: así será la procesión",
+      "id": "elheraldo-cultura-6d663e1a5b",
+      "titulo": "Quero: Promueven sensibilización contra la violencia",
       "disciplinas": [
         "general"
       ],
-      "ciudad": "Cuenca",
-      "resumen": "El Pase del Niño Rey del Azuay recorrerá el Centro Histórico de Cuenca el martes 5 de enero de 2027, desde las 14:00. La procesión partirá del parque de San Blas y avanzará por la calle Bolívar hasta el parque Calderón, donde se escenificará el encuentro de lo",
-      "url_oficial": "https://elmercurio.com.ec/cuenca/2026/12/16/pase-del-nino-rey-cuenca-5-enero-2027/",
-      "contenido": "El Pase del Niño Rey del Azuay recorrerá el Centro Histórico de Cuenca el martes 5 de enero de 2027, desde las 14:00.\n\nLa procesión partirá del parque de San Blas y avanzará por la calle Bolívar hasta el parque Calderón, donde se escenificará el encuentro de los Reyes Magos con el rey Herodes.\n\nEl recorrido continuará hasta la iglesia del Santo Cenáculo, donde se celebrará la Eucaristía.\n\nGeovanny Lupercio, vicepresidente de los priostes del Niño Rey, indicó que esta manifestación religiosa tiene 102 años de historia.\n\n«La tradición comenzó con nuestros mayores, que durante décadas estuvieron al frente de la organización. Cuando ellos fallecieron, sus hijos y nietos asumimos esa responsabilidad para que la celebración continuara y pudiera transmitirse a las siguientes generaciones», aseguró.\n\nLa celebración está vinculada a la iglesia del Santo Cenáculo y su organización reúne a 180 priostes.\n\nLa denominación Pase del Niño Rey del Azuay permite distinguir esta manifestación de otras celebraciones con el mismo nombre, como la que se realiza en Riobamba.\n\n¿Por qué el Pase del Niño Rey se realiza el 5 de enero?\n\nEl Pase del Niño Rey del Azuay se realiza cada 5 de enero, como preparación para la Epifanía del Señor, que la Iglesia católica celebra el 6 de enero y recuerda la visita de los Reyes Magos al Niño Jesús.\n\nEl miércoles 6 de enero, los priostes participarán a las 07:00 en una misa en la iglesia del Santo Cenáculo, cuya celebración se coordinará con el arzobispo de Cuenca, monseñor Marcos Pérez.\n\nSeis meses de preparación\n\nLa organización del pase comienza en junio con las velaciones de la imagen del Niño Rey.\n\nDesde el 1 de julio, la imagen visita los hogares de las familias priostes, donde se reza el rosario y se realizan encuentros de convivencia.\n\nTres meses antes de la procesión, los organizadores convocan a una jornada comunitaria para coordinar las actividades y renovar los compromisos de participación.\n\nPara Lupercio, la preparación tiene una dimensión religiosa vinculada con la transmisión familiar de la fe.\n\n«Queremos que los niños se acerquen a esta devoción mediante su participación en el pase. Las familias encuentran en esta celebración una forma de transmitirles las enseñanzas y las prácticas religiosas que recibieron de sus padres y abuelos».\n\nEl calendario previo incluye la bendición de la chicha.\n\nParticipación de las familias\n\nEl Pase del Niño Rey está abierto a la ciudadanía.\n\nLos organizadores invitan a las familias a participar en la procesión con sus hijos, vestidos con trajes alusivos al nacimiento de Jesús.\n\nTambién pueden incorporarse grupos de danza y participantes con representaciones y vestimentas relacionadas con esta celebración religiosa.\n\nDurante el trayecto se repartirá el pan y la chicha, alimentos tradicionales del pase. (I)\n\nMás noticias\n\nEl Cisne prepara una peregrinación para recibir el 2027 junto a ‘La Churonita’\n\nEn el Parque Arqueológico Pumapungo se vivirá el Kapak Raymi Infantil\n\nLa entrada El Pase del Niño Rey recorrerá Cuenca el 5 de enero de 2027: así será la procesión se publicó primero en Diario El Mercurio .",
-      "fuente": "El Mercurio — Cultura",
-      "fecha": "2026-12-16"
+      "ciudad": "Ambato",
+      "resumen": "Con el objetivo de fomentar una cultura de respeto, igualdad y solidaridad, el personal de salud de la Oficina Técnica de Quero desarrolló varias actividades de sensibilización y prevención de […] La entrada Quero: Promueven sensibilización contra la violencia",
+      "url_oficial": "https://www.elheraldo.com.ec/quero-promueven-sensibilizacion-contra-la-violencia/",
+      "contenido": "Las campañas ayudan a tomar conciencia sobre la problemática. (Foto cortesía)\n\nCon el objetivo de fomentar una cultura de respeto, igualdad y solidaridad, el personal de salud de la Oficina Técnica de Quero desarrolló varias actividades de sensibilización y prevención de la violencia contra la mujer.\n\nEntre las acciones realizadas se llevó a cabo una caminata dirigida a la ciudadanía, mediante la cual se buscó generar conciencia sobre la importancia de reconocer, prevenir y erradicar todas las formas de violencia.\n\nDurante esta jornada se destacó la necesidad de involucrar a toda la comunidad en la construcción de entornos seguros, donde se respeten los derechos y la integridad de las mujeres.\n\nEstas iniciativas buscan fortalecer el compromiso ciudadano e institucional para promover una sociedad más justa, solidaria y libre de violencia en la provincia de Tungurahua. (I)\n\nLa entrada Quero: Promueven sensibilización contra la violencia  se publicó primero en El Heraldo .",
+      "fuente": "El Heraldo — Cultura",
+      "fecha": "2026-12-25"
     },
     {
-      "id": "elheraldo-cultura-1f3245a47b",
-      "titulo": "Investigan fallecimiento de hombre en Quero",
+      "id": "elheraldo-cultura-04c4bb4a1a",
+      "titulo": "Alegría navideña en las aulas",
       "disciplinas": [
         "musica"
       ],
       "ciudad": "Ambato",
-      "resumen": "Un hombre fue encontrado sin vida en el sector Hipolongo Cuatro Esquinas, en el cantón Quero. El hecho motivó la intervención de unidades especializadas de la Policía Nacional. De acuerdo […] La entrada Investigan fallecimiento de hombre en Quero se publicó pr",
-      "url_oficial": "https://www.elheraldo.com.ec/investigan-fallecimiento-de-hombre-en-quero/",
-      "contenido": "El cuerpo fue trasladado por Medicina Legal. (Foto El Heraldo)\n\nUn hombre fue encontrado sin vida en el sector Hipolongo Cuatro Esquinas, en el cantón Quero. El hecho motivó la intervención de unidades especializadas de la Policía Nacional.\n\nDe acuerdo con la información policial, tras recibir una alerta desde la Central de Radio, los uniformados acudieron al lugar y verificaron el fallecimiento de una persona de sexo masculino.\n\nAnte esta situación, se coordinó la presencia de agentes de la Dirección Nacional de Investigación de Delitos contra la Vida (Dinased), Criminalística y Medicina Legal, quienes ejecutaron los procedimientos técnicos correspondientes.\n\nLas unidades especializadas realizaron el levantamiento de indicios y las diligencias investigativas para determinar las circunstancias en las que se produjo el fallecimiento.\n\nSe presume que se trató de un hecho autolítico; sin embargo, los agentes analizan el caso. El cuerpo fue llevado a la morgue para los trámites de ley. (I)\n\nLa entrada Investigan fallecimiento de hombre en Quero se publicó primero en El Heraldo .",
+      "resumen": "Las instituciones educativas de la Zona 3 vivieron jornadas cargadas de emotividad y espíritu festivo. En cantones como Ambato, Baños, Chambo, Riobamba, Cumandá, Pallatanga, La Maná y Píllaro, el ambiente […] La entrada Alegría navideña en las aulas se publicó",
+      "url_oficial": "https://www.elheraldo.com.ec/alegria-navidena-en-las-aulas/",
+      "contenido": "Estudiantes de la Zona 3 participan en tradicionales actividades navideñas. (Foto El Heraldo)\n\nLas instituciones educativas de la Zona 3 vivieron jornadas cargadas de emotividad y espíritu festivo. En cantones como Ambato, Baños, Chambo, Riobamba, Cumandá, Pallatanga, La Maná y Píllaro, el ambiente escolar se transformó para dar paso a la celebración de la Navidad, uniendo a docentes, padres de familia y estudiantes en un solo abrazo de fraternidad.\n\nLa música, los juegos y las sonrisas fueron los protagonistas de estas jornadas de unión. A través de diversas actividades lúdicas, se buscó fortalecer valores fundamentales como la inclusión y la esperanza, priorizando siempre el bienestar emocional de las niñas, niños y adolescentes que forman parte del sistema educativo nacional.\n\nAdemás, tanto instituciones públicas como privadas de toda la Zona 3 de Educación organizaron programaciones especiales para despedir el año antes del receso por Navidad. Los pasillos de las escuelas y colegios se llenaron de color con decoraciones artesanales y nacimientos que reflejaban la creatividad de la comunidad educativa.\n\nEntre las actividades más destacadas se realizaron concursos de villancicos, agasajos navideños y los tradicionales Pases del Niño. En estas caminatas, los estudiantes lucieron disfraces coloridos representando a personajes bíblicos y figuras tradicionales de la cultura ecuatoriana, manteniendo vivas las costumbres locales.\n\nEn las instituciones de carácter católico, se puso un énfasis especial en el sentido espiritual de la fecha. Las celebraciones se centraron en resaltar el nacimiento de Jesús mediante representaciones teatrales y momentos de oración, fomentando un mensaje de paz y reflexión entre los asistentes.\n\nEsta efervescencia festiva marca el inicio de un merecido descanso para la comunidad estudiantil. Según el cronograma oficial, los alumnos de todos los niveles educativos salen a descanso para disfrutar del tiempo en familia y celebrar las festividades de fin de año en sus respectivos hogares.\n\nEl periodo de descanso se extenderá hasta el domingo 3 de enero, tiempo en el que las autoridades educativas esperan que los jóvenes recarguen energías para culminar con éxito el resto del ciclo escolar, alejados por unos días de las tareas y las aulas.\n\nFinalmente, el retorno a las actividades académicas está programado para el lunes 4 de enero. (I)\n\nLa entrada Alegría navideña en las aulas se publicó primero en El Heraldo .",
       "fuente": "El Heraldo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
-      "id": "elheraldo-cultura-ec351b4ae5",
-      "titulo": "Rally de Tungurahua definió a campeones del Interandino",
+      "id": "elheraldo-cultura-db69a0d7bc",
+      "titulo": "Más de 1.000 niños de Tisaleo compartieron un agasajo navideño",
       "disciplinas": [
         "musica"
       ],
       "ciudad": "Ambato",
-      "resumen": "La dupla cotopaxense conformada por Diego Tobar y Renato Bustamante se coronaron como los nuevos campeones del Campeonato Regional Interandino 2026, certamen que cerró oficialmente su temporada con la disputa […] La entrada Rally de Tungurahua definió a campeo",
-      "url_oficial": "https://www.elheraldo.com.ec/rally-de-tungurahua-definio-a-campeones-del-interandino/",
-      "contenido": "Diego Tobar y Diego Zambrano fueron los ganadores de la cuarta válida del Campeonato Regional Interandino 2026 y alcanzaron el título del certamen. (Foto Cortesia)\n\nLa dupla cotopaxense conformada por Diego Tobar y Renato Bustamante se coronaron como los nuevos campeones del Campeonato Regional Interandino 2026, certamen que cerró oficialmente su temporada con la disputa del Rally de Tungurahua, el pasado fin de semana.\n\nLa jornada final, organizada por el Tungurahua Automóvil Club, tuvo como epicentro el parque de San Antonio de Pasa y se desarrolló en conjunto con la final del Campeonato de Trepada de Montaña de Tungurahua, en una fecha doble que reunió a las dos modalidades.\n\nLos vencedores de la prueba fueron Diego Tobar y Diego Zambrano, quien actuó como reemplazo de Renato Bustamante, a bordo de un Can-Am Maverick XRS, con un tiempo de 34:38.2.Con este resultado, los representantes de Cotopaxi no solo se impusieron en la clasificación general y en la categoría UTV-T, sino que además aseguraron el título del torneo, coronando una destacada actuación a lo largo de toda la temporada.\n\nEl segundo lugar de la general fue para el capitalino Daniel Barreno, acompañado por el cotopaxense Farid Mogro, en un Volkswagen Polo 1.6, con un registro de 35:04.8. En su regreso al rally, Barreno se mostró sólido pese a estrenar vehículo y logró una rápida adaptación que le permitió quedarse con el triunfo en la categoría T3.\n\nEl tercer puesto quedó en manos de los ambateños Christian Vivas y Richard Nájera, al mando de un Chevrolet Aveo Hatchback, tras acumular un tiempo de 35:31.6, resultado que los ubicó en el segundo lugar de la categoría T3.\n\nPor segundo año consecutivo el Campeonato Regional Interandinoha ganado gran relevancia a nivel nacional, en esta edición convocó a un total de 87 tripulaciones en las competencias celebradas en cuatro provincias. (D)\n\nLa entrada Rally de Tungurahua definió a campeones del Interandino se publicó primero en El Heraldo .",
+      "resumen": "Más de 1.000 niños y niñas del cantón Tisaleo participaron en el agasajo navideño organizado en el Coliseo Cantonal, donde disfrutaron de una jornada de juegos, música, sorpresas y actividades […] La entrada Más de 1.000 niños de Tisaleo compartieron un agasaj",
+      "url_oficial": "https://www.elheraldo.com.ec/mas-de-1-000-ninos-de-tisaleo-compartieron-un-agasajo-navideno/",
+      "contenido": "Agasajo navideño a niños de Tisaleo. (Foto cortesía)\n\nMás de 1.000 niños y niñas del cantón Tisaleo participaron en el agasajo navideño organizado en el Coliseo Cantonal, donde disfrutaron de una jornada de juegos, música, sorpresas y actividades recreativas. El encuentro estuvo marcado por las sonrisas y la alegría de los pequeños, quienes compartieron momentos especiales en vísperas de Navidad.\n\nLa actividad fue organizada por el alcalde Milton Ramírez, junto a Gabriela Jiménez, reina cantonal de Tisaleo, como un espacio de integración y celebración dirigido a la niñez y sus familias. Durante la jornada también se desarrolló el Concurso de Villancicos y Shows Navideños, en el que participaron instituciones educativas y representantes de las comunidades.\n\nEl primer lugar fue para la Unidad Educativa Aníbal Salgado Ruiz, con la presentación «Duendes mágicos»; el segundo puesto correspondió a la parroquia Quinchicoto, con «Vivamos la Navidad con alegría», mientras que el tercer lugar lo obtuvo la Unidad Educativa Pichincha, con un remix de «Burrito Sabanero».\n\nLa jornada permitió fortalecer la convivencia comunitaria y mantener vivas las tradiciones navideñas, con la niñez como protagonista de una celebración que buscó llevar alegría y esperanza a las familias tisaleñas.(I)\n\nLa entrada  Más de 1.000 niños de Tisaleo compartieron un agasajo navideño se publicó primero en El Heraldo .",
       "fuente": "El Heraldo — Cultura",
-      "fecha": "2026-12-24"
-    },
-    {
-      "id": "elheraldo-cultura-6f99fda267",
-      "titulo": "Ambateño brilló en tenis universitario estadounidense",
-      "disciplinas": [
-        "teatro"
-      ],
-      "ciudad": "Ambato",
-      "resumen": "El tenista ambateño Mauricio Pinto cerró su primer semestre universitario en Young Harris con una actuación destacada en dobles, al clasificar al Regional ITA, avanzar a octavos de final y […] La entrada Ambateño brilló en tenis universitario estadounidense se",
-      "url_oficial": "https://www.elheraldo.com.ec/ambateno-brillo-en-tenis-universitario-estadounidense/",
-      "contenido": "Mauricio Pinto, tenista ambateño  cerró su primer semestre universitario en Young Harris con una actuación destacada. (Foto El Heraldo)\n\nEl tenista ambateño Mauricio Pinto cerró su primer semestre universitario en Young Harris con una actuación destacada en dobles, al clasificar al Regional ITA, avanzar a octavos de final y ubicarse en el puesto 10 del ranking regional junto al británico Finlay Whitrow.\n\nEl salto al tenis universitario de Estados Unidos no le pesó a la joven promesa ambateña  que cerró su etapa juvenil como uno de los jugadores más ganadores en Ecuador con varios títulos nacionales absolutos en diferentes categorías y múltiples logros en torneos COSAT e ITF, empezando  a hacerse un nombre en la División II de la NCAA en Estados Unidos.\n\nPinto partió a Estados Unidos para continuar su carrera académica y deportiva en la universidad privada Young Harris, en Georgia, y su primer semestre no pudo ser mejor. Tras ocho semanas de intensos torneos de la temporada de otoño, el ecuatoriano y su compañero de dobles, el británico Finlay Whitrow, lograron clasificar al torneo ITA Regional del Sureste, una de las citas más exigentes del calendario universitario.\n\nEn ese certamen, la pareja Whitrow/Pinto firmó una gran actuación y avanzó hasta los octavos de final del cuadro principal, resultado que les permitió cerrar el semestre en el puesto 10 del ranking de dobles de la región.\n\nLa magnitud del logro se entiende por el nivel de la zona. La Región Sureste del tenis universitario de División II reúne a tres conferencias consideradas entre las más fuertes a nivel nacional: la Conference Carolinas, con 15 universidades; la South Atlantic Conference, con 12; y la Peach Belt Conference, con 10. En total, 37 programas compitiendo por un lugar entre los mejores.\n\nPara Pinto, además, el mérito es doble, lo consiguió como ‘freshman’, estudiante de primer año, compitiendo directamente contra tenistas de hasta cuatro años mayores, con mucha más experiencia en el circuito universitario estadounidense, en la adaptación al ritmo académico, a las canchas y a la presión de representar a su universidad.\n\nNo es una sorpresa para quienes siguieron su proceso en Ecuador. En 2025, Pinto se consagró campeón del Campeonato Nacional Absoluto U18 en Guayaquil, título que también ganó en singles y dobles en la Copa FET 2025, antes de dar el paso que durante años había buscado, conseguir una beca universitaria en Estados Unidos.\n\nAhora, con el primer semestre superado y ya instalado entre las diez mejores parejas de su región, el ambateño apunta a consolidarse en la primavera, cuando se disputará  la temporada principal por equipos. Su objetivo inmediato será mantener el nivel en dobles y seguir sumando minutos y victorias en singles, en una etapa que recién comienza, pero que ya dejó una primera señal clara, está para competir de igual a igual en Estados Unidos. (D)\n\nLa entrada Ambateño brilló  en tenis universitario estadounidense  se publicó primero en El Heraldo .",
-      "fuente": "El Heraldo — Cultura",
-      "fecha": "2026-12-24"
+      "fecha": "2026-12-25"
     },
     {
       "id": "sensorial-voces-66c030cf11",
